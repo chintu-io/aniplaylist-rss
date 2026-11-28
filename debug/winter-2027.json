@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 55,
+  "resultCount": 57,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
-  "jsonResponses": 10,
+  "jsonResponses": 14,
   "algoliaResponses": 4,
   "hitArrays": 8,
-  "rawHits": 55,
-  "uniqueHits": 55,
-  "normalized": 55,
+  "rawHits": 57,
+  "uniqueHits": 57,
+  "normalized": 57,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 55,
+  "recordThumbnails": 57,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -445,14 +445,14 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/20e5077f3ce4a3165a36ec9ddbe2f63dc707d91f@2xl.png"
     }
   ],
-  "expectedHits": 55,
+  "expectedHits": 57,
   "expectedPages": 4,
   "receivedPages": 4,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 55,
+      "nbHits": 57,
       "hitsPerPage": 16,
       "nbPages": 4,
       "count": 16
@@ -460,7 +460,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28659,
+      "nbHits": 28661,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -468,7 +468,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 55,
+      "nbHits": 57,
       "hitsPerPage": 16,
       "nbPages": 4,
       "count": 16
@@ -476,7 +476,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28659,
+      "nbHits": 28661,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -484,7 +484,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 55,
+      "nbHits": 57,
       "hitsPerPage": 16,
       "nbPages": 4,
       "count": 16
@@ -492,7 +492,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28659,
+      "nbHits": 28661,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -500,15 +500,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 55,
+      "nbHits": 57,
       "hitsPerPage": 16,
       "nbPages": 4,
-      "count": 7
+      "count": 9
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28659,
+      "nbHits": 28661,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -1358,6 +1358,124 @@
         "1250709916",
         "67898492",
         "UCabLXblrQG4cO8F9qdd4Xsw"
+      ]
+    },
+    {
+      "id": "us_3453",
+      "anime": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+      "song": "Hatsukoi no Distortion",
+      "artist": "Straight Angeli",
+      "artistDisplay": "Straight Angeli",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/2c612ac9bba9484a437cccf264c3a0c0288d383e@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Hatsukoi no Distortion",
+        "初恋のディストーション"
+      ],
+      "animeCandidates": [
+        "Medaka Kuroiwa is Impervious to My Charms Season 2",
+        "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+        "Medakawa",
+        "My Charms Are Wasted On Kuroiwa Medaka",
+        "Kuroiwa Medaka is Proof Against My Cuteness.",
+        "黒岩メダカに私の可愛いが通じない Season2"
+      ],
+      "artistCandidates": [
+        "25880",
+        "Straight Angeli"
+      ]
+    },
+    {
+      "id": "us_3452",
+      "anime": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+      "song": "Mechachuu!!",
+      "artist": "HIMEHINA",
+      "artistDisplay": "HIMEHINA",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/2c612ac9bba9484a437cccf264c3a0c0288d383e@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mechachuu!!",
+        "メチャチュウ!!"
+      ],
+      "animeCandidates": [
+        "Medaka Kuroiwa is Impervious to My Charms Season 2",
+        "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+        "Medakawa",
+        "My Charms Are Wasted On Kuroiwa Medaka",
+        "Kuroiwa Medaka is Proof Against My Cuteness.",
+        "黒岩メダカに私の可愛いが通じない Season2"
+      ],
+      "artistCandidates": [
+        "919",
+        "HIMEHINA",
+        "5OBmR4AY53SS26qHZ4uwnq",
+        "1448678212",
+        "270016322",
+        "UCefpxej6z5EbIjMKrCgXE9w"
       ]
     },
     {
@@ -2213,127 +2331,6 @@
         "894513894",
         "9314268",
         "UCLt9CNSNa5IXGHL234HGPTw"
-      ]
-    },
-    {
-      "id": "us_3408",
-      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-      "song": "Nokoribi",
-      "artist": "ZAQ",
-      "artistDisplay": "ZAQ",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Nokoribi",
-        "残火"
-      ],
-      "animeCandidates": [
-        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-        "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
-        "Another World Munchkin: Conquering the Dungeon as the Strongest and the Fastest with Only 1 HP",
-        "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
-        "Otherworldly Munchkin"
-      ],
-      "artistCandidates": [
-        "268",
-        "ZAQ",
-        "7ntwmwm4YjHpMO1wwfoQ3T",
-        "56TyClNQ0oVZLhK2V9KhA6",
-        "937664434",
-        "94276579",
-        "3584751",
-        "190491857",
-        "UCu-J4luK77NNEJo9wobez_g"
-      ]
-    },
-    {
-      "id": "us_3407",
-      "anime": "Sakamoto Days 2nd Season",
-      "song": "Papa wa Imadani Juvenile",
-      "artist": "Creepy Nuts",
-      "artistDisplay": "Creepy Nuts",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/711ccd10b142d09552c40be0cfd55f3bc8c5bc40@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Papa wa Imadani Juvenile",
-        "パパはいまだにJuvenile"
-      ],
-      "animeCandidates": [
-        "Sakamoto Days 2nd Season",
-        "SAKAMOTO DAYS 第2期",
-        "Sakamoto Days Season 2"
-      ],
-      "artistCandidates": [
-        "8097",
-        "Creepy Nuts",
-        "0pWR7TsFhvSCnbmHDjWgrE",
-        "678140651",
-        "13046819",
-        "UC7z9phtXAFRixEvdlRhv-hg"
       ]
     }
   ],
