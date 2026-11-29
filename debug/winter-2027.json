@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 57,
+  "resultCount": 58,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 10,
   "algoliaResponses": 4,
   "hitArrays": 8,
-  "rawHits": 57,
-  "uniqueHits": 57,
-  "normalized": 57,
+  "rawHits": 58,
+  "uniqueHits": 58,
+  "normalized": 58,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 57,
+  "recordThumbnails": 58,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -261,18 +261,18 @@
       ]
     },
     {
-      "id": "us_3443",
-      "anime": "Ramen Akaneko 2nd Season",
-      "song": "Kaette Oide",
-      "artist": "Rikon Densetsu",
-      "artistDisplay": "Rikon Densetsu",
+      "id": "us_3454",
+      "anime": "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
+      "song": "Makafushigi de Gozaimasu. ~mob 2nd",
+      "artist": "Hinata Kashiwagi",
+      "artistDisplay": "Hinata Kashiwagi",
       "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
+      "kind": "TS",
+      "kindLabel": "Theme Song",
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8e189f78850a4eeec2442c7330275ea21602b9ac@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1a1a7cf10a9e7c15c6b8c198f2346fc72cfee1df@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -301,24 +301,22 @@
         "objectID"
       ],
       "titleCandidates": [
-        "Kaette Oide",
-        "帰っておいで"
+        "Makafushigi de Gozaimasu. ~mob 2nd",
+        "魔訶不思議でございます。～mob 2nd"
       ],
       "animeCandidates": [
-        "Ramen Akaneko 2nd Season",
-        "Red Cat Ramen",
-        "ラーメン赤猫 第2期",
-        "Ramen Akaneko Season 2"
+        "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
+        "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～",
+        "Mob-faced Young Lady: I Reincarnated into a Villainess in an Otome Game World, but Why Did It Turn Out Like This"
       ],
       "artistCandidates": [
-        "16138",
-        "Rikon Densetsu",
-        "離婚伝説",
-        "RIKON",
-        "1640816768",
-        "0fLlzy1mzxu6XItsSY5KN2",
-        "180678947",
-        "UCWfha3ah1QON9hU4hYg0BQA"
+        "16490",
+        "Hinata Kashiwagi",
+        "柏木ひなた",
+        "0Zlb5yFFcgmWJnj3fOhW7D",
+        "1383165099",
+        "181032457",
+        "UCsoh6usoF8WruPAaIZBO5FA"
       ]
     }
   ],
@@ -363,6 +361,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/8e189f78850a4eeec2442c7330275ea21602b9ac@2xl.jpg"
+    },
+    {
+      "id": "us_3454",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/1a1a7cf10a9e7c15c6b8c198f2346fc72cfee1df.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LKOV=Wn200R%.AIU#kIpkFa$R5x[",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1a1a7cf10a9e7c15c6b8c198f2346fc72cfee1df@2xl.jpg"
     },
     {
       "id": "us_3443",
@@ -433,26 +441,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/41a08694fd7f76f5ed1a6d91fd9f512fc4703f8e@2xl.jpg"
-    },
-    {
-      "id": "us_3427",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/20e5077f3ce4a3165a36ec9ddbe2f63dc707d91f.png",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LHODqDsSA9NZ.As;NFj]E1%2$+bJ",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/20e5077f3ce4a3165a36ec9ddbe2f63dc707d91f@2xl.png"
     }
   ],
-  "expectedHits": 57,
+  "expectedHits": 58,
   "expectedPages": 4,
   "receivedPages": 4,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 57,
+      "nbHits": 58,
       "hitsPerPage": 16,
       "nbPages": 4,
       "count": 16
@@ -460,7 +458,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -468,7 +466,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 57,
+      "nbHits": 58,
       "hitsPerPage": 16,
       "nbPages": 4,
       "count": 16
@@ -476,7 +474,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -484,7 +482,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 57,
+      "nbHits": 58,
       "hitsPerPage": 16,
       "nbPages": 4,
       "count": 16
@@ -492,7 +490,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -500,15 +498,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 57,
+      "nbHits": 58,
       "hitsPerPage": 16,
       "nbPages": 4,
-      "count": 9
+      "count": 10
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -751,6 +749,65 @@
         "0HRps5F3fAsPL6QmFCdK7a",
         "159583642",
         "UCZEjgx64nScw5olfoL1wfAw"
+      ]
+    },
+    {
+      "id": "us_3454",
+      "anime": "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
+      "song": "Makafushigi de Gozaimasu. ~mob 2nd",
+      "artist": "Hinata Kashiwagi",
+      "artistDisplay": "Hinata Kashiwagi",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1a1a7cf10a9e7c15c6b8c198f2346fc72cfee1df@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Makafushigi de Gozaimasu. ~mob 2nd",
+        "魔訶不思議でございます。～mob 2nd"
+      ],
+      "animeCandidates": [
+        "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
+        "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～",
+        "Mob-faced Young Lady: I Reincarnated into a Villainess in an Otome Game World, but Why Did It Turn Out Like This"
+      ],
+      "artistCandidates": [
+        "16490",
+        "Hinata Kashiwagi",
+        "柏木ひなた",
+        "0Zlb5yFFcgmWJnj3fOhW7D",
+        "1383165099",
+        "181032457",
+        "UCsoh6usoF8WruPAaIZBO5FA"
       ]
     },
     {
@@ -2273,64 +2330,6 @@
         "25827",
         "Satoko Shibata",
         "柴田聡子"
-      ]
-    },
-    {
-      "id": "us_3409",
-      "anime": "Shin Samurai-den Yaiba: Kaguya-hen",
-      "song": "CHASE!",
-      "artist": "CHiCO with HoneyWorks",
-      "artistDisplay": "CHiCO with HoneyWorks",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7d02c8cb292e7e1eb9c5b5399f2216993bef71cc@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "CHASE!"
-      ],
-      "animeCandidates": [
-        "Shin Samurai-den Yaiba: Kaguya-hen",
-        "真・侍伝 YAIBA かぐや編",
-        "Yaiba: Samurai Legend Season 2",
-        "Shin Samurai-den Yaiba 2nd Season"
-      ],
-      "artistCandidates": [
-        "307",
-        "CHiCO with HoneyWorks",
-        "7qpGWSiolU9E5WbkvTaMDd",
-        "894513894",
-        "9314268",
-        "UCLt9CNSNa5IXGHL234HGPTw"
       ]
     }
   ],

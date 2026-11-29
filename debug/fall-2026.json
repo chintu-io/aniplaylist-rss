@@ -403,6 +403,16 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/4ce51227ec08d3d8abb329d265054fdd36946dca@2xl.jpeg"
     },
     {
+      "id": "28272",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LHFeEFJkFc=1|en%S2#-2V$P$jw{",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg"
+    },
+    {
       "id": "28334",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/4ce51227ec08d3d8abb329d265054fdd36946dca.jpeg",
@@ -453,16 +463,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/09c3208a48b175f5686e7e276dc061af0e8055b3@2xl.jpg"
     },
     {
-      "id": "28272",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LHFeEFJkFc=1|en%S2#-2V$P$jw{",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg"
-    },
-    {
       "id": "28333",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/e23d8150e002e9e017e5bc8222bbf31e2390fe54.jpg",
@@ -488,7 +488,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -504,7 +504,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -520,7 +520,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -536,7 +536,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -552,7 +552,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -568,7 +568,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -584,7 +584,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -600,7 +600,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -616,7 +616,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -632,7 +632,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -648,7 +648,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -664,7 +664,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -680,7 +680,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -696,7 +696,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -712,7 +712,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -728,7 +728,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -744,7 +744,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28661,
+      "nbHits": 28662,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -1080,6 +1080,71 @@
         "74954644",
         "208716347",
         "UCIdyBeiGorESL-FlrE_88Lw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28272",
+      "anime": "Horror Collector",
+      "song": "Kageboushi",
+      "artist": "Shikao Suga",
+      "artistDisplay": "Shikao Suga",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
+      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kageboushi",
+        "カゲボウシ"
+      ],
+      "animeCandidates": [
+        "Horror Collector",
+        "Kyoufu Collector",
+        "恐怖コレクター"
+      ],
+      "artistCandidates": [
+        "72",
+        "Shikao Suga",
+        "スガシカオ",
+        "3sddhwNhGabYSvzYKhB7qj",
+        "202324935",
+        "4929503",
+        "UCaWq9OOi9wk961EOzugZuoA"
       ],
       "animethemesVideo": null
     },
@@ -1426,71 +1491,6 @@
         "6804625084",
         "412270362"
       ]
-    },
-    {
-      "id": "28272",
-      "anime": "Horror Collector",
-      "song": "Kageboushi",
-      "artist": "Shikao Suga",
-      "artistDisplay": "Shikao Suga",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
-      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kageboushi",
-        "カゲボウシ"
-      ],
-      "animeCandidates": [
-        "Horror Collector",
-        "Kyoufu Collector",
-        "恐怖コレクター"
-      ],
-      "artistCandidates": [
-        "72",
-        "Shikao Suga",
-        "スガシカオ",
-        "3sddhwNhGabYSvzYKhB7qj",
-        "202324935",
-        "4929503",
-        "UCaWq9OOi9wk961EOzugZuoA"
-      ],
-      "animethemesVideo": null
     },
     {
       "id": "28333",
@@ -2625,19 +2625,19 @@
       "animethemesVideo": null
     },
     {
-      "id": "28330",
-      "anime": "Onegai AiPri",
-      "song": "Onegai Telepathy",
-      "artist": "THE MADE IN TOHOKU",
-      "artistDisplay": "THE MADE IN TOHOKU",
-      "artistDisplayCount": 1,
+      "id": "28130",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Watson",
+      "artist": "Petite Meller",
+      "artistDisplay": "Petite Meller & Oslo Green",
+      "artistDisplayCount": 2,
       "kind": "ED",
       "kindLabel": "Ending",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/1Fy6rKHflo53bzo3DUetpJ",
-      "apple": "https://geo.music.apple.com/album/6809699254?i=6809699255&at=1001l384j&ct=website-onegai-aipri-ed2&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/09c3208a48b175f5686e7e276dc061af0e8055b3@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/onegai-aipri-ending-2",
+      "spotify": "https://open.spotify.com/track/2x6cIXV8np81mpKhHXNbDS",
+      "apple": "https://geo.music.apple.com/album/6823237344?i=6823237558&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -2654,7 +2654,6 @@
         "platforms",
         "preview_url",
         "song_key",
-        "song_number",
         "song_type",
         "song_type_short",
         "anime_titles",
@@ -2664,30 +2663,29 @@
         "display_artists",
         "label",
         "short_link",
-        "status",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "Onegai Telepathy",
-        "おねがいテレパシー"
+        "Watson"
       ],
       "animeCandidates": [
-        "Onegai AiPri",
-        "+Himitsu no AiPri 3rd Season",
-        "おねがいアイプリ"
+        "Cyberpunk: Edgerunners 2",
+        "サイバーパンク エッジランナーズ2",
+        "Cyberpunk Edgerunners 2"
       ],
       "artistCandidates": [
-        "19686",
-        "THE MADE IN TOHOKU",
-        "いぎなり東北産",
-        "Iginari Tohoku San",
-        "3oCvBi7xfOIEo0ZC494uV6",
-        "1586407152",
-        "345384721",
-        "UChJQ1mpVt0dV1bg4hykwk3A"
+        "23935",
+        "Petite Meller",
+        "2gUVyV9z7T6cielHCMSpvb",
+        "718238708",
+        "5299859",
+        "UCzhnTfx-ynhNr2irlAGAmRA",
+        "25653",
+        "Oslo Green",
+        "2A6l7lq3xqq2zLTOV3paBY",
+        "151888892"
       ],
       "animethemesVideo": null
     }
@@ -3266,6 +3264,13 @@
       "detailUrl": "https://aniplaylist.com/play/digimon-worlds-best-picks-ending-1"
     },
     {
+      "id": "28272",
+      "anime": "Horror Collector",
+      "song": "Kageboushi",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening"
+    },
+    {
       "id": "28334",
       "anime": "Digimon: World's Best Picks",
       "song": "SHAKARIKI!!",
@@ -3299,13 +3304,6 @@
       "song": "Negai Specialist",
       "kind": "IN",
       "detailUrl": "https://aniplaylist.com/play/onegai-aipri-insert-song-negai-specialist"
-    },
-    {
-      "id": "28272",
-      "anime": "Horror Collector",
-      "song": "Kageboushi",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening"
     },
     {
       "id": "28333",
@@ -3392,13 +3390,6 @@
       "detailUrl": "https://aniplaylist.com/play/romelia-war-chronicle-ending"
     },
     {
-      "id": "28330",
-      "anime": "Onegai AiPri",
-      "song": "Onegai Telepathy",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/onegai-aipri-ending-2"
-    },
-    {
       "id": "28130",
       "anime": "Cyberpunk: Edgerunners 2",
       "song": "Watson",
@@ -3439,6 +3430,13 @@
       "song": "Saku",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/chitose-is-in-the-ramune-bottle-part-2-opening"
+    },
+    {
+      "id": "28157",
+      "anime": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "song": "Role-Playing Life",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-ending"
     }
   ],
   "usableSamples": [
@@ -3771,6 +3769,71 @@
         "74954644",
         "208716347",
         "UCIdyBeiGorESL-FlrE_88Lw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28272",
+      "anime": "Horror Collector",
+      "song": "Kageboushi",
+      "artist": "Shikao Suga",
+      "artistDisplay": "Shikao Suga",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
+      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kageboushi",
+        "カゲボウシ"
+      ],
+      "animeCandidates": [
+        "Horror Collector",
+        "Kyoufu Collector",
+        "恐怖コレクター"
+      ],
+      "artistCandidates": [
+        "72",
+        "Shikao Suga",
+        "スガシカオ",
+        "3sddhwNhGabYSvzYKhB7qj",
+        "202324935",
+        "4929503",
+        "UCaWq9OOi9wk961EOzugZuoA"
       ],
       "animethemesVideo": null
     },
@@ -4117,71 +4180,6 @@
         "6804625084",
         "412270362"
       ]
-    },
-    {
-      "id": "28272",
-      "anime": "Horror Collector",
-      "song": "Kageboushi",
-      "artist": "Shikao Suga",
-      "artistDisplay": "Shikao Suga",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
-      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kageboushi",
-        "カゲボウシ"
-      ],
-      "animeCandidates": [
-        "Horror Collector",
-        "Kyoufu Collector",
-        "恐怖コレクター"
-      ],
-      "artistCandidates": [
-        "72",
-        "Shikao Suga",
-        "スガシカオ",
-        "3sddhwNhGabYSvzYKhB7qj",
-        "202324935",
-        "4929503",
-        "UCaWq9OOi9wk961EOzugZuoA"
-      ],
-      "animethemesVideo": null
     },
     {
       "id": "28333",
@@ -4967,73 +4965,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28330",
-      "anime": "Onegai AiPri",
-      "song": "Onegai Telepathy",
-      "artist": "THE MADE IN TOHOKU",
-      "artistDisplay": "THE MADE IN TOHOKU",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/1Fy6rKHflo53bzo3DUetpJ",
-      "apple": "https://geo.music.apple.com/album/6809699254?i=6809699255&at=1001l384j&ct=website-onegai-aipri-ed2&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/09c3208a48b175f5686e7e276dc061af0e8055b3@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/onegai-aipri-ending-2",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Onegai Telepathy",
-        "おねがいテレパシー"
-      ],
-      "animeCandidates": [
-        "Onegai AiPri",
-        "+Himitsu no AiPri 3rd Season",
-        "おねがいアイプリ"
-      ],
-      "artistCandidates": [
-        "19686",
-        "THE MADE IN TOHOKU",
-        "いぎなり東北産",
-        "Iginari Tohoku San",
-        "3oCvBi7xfOIEo0ZC494uV6",
-        "1586407152",
-        "345384721",
-        "UChJQ1mpVt0dV1bg4hykwk3A"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "28130",
       "anime": "Cyberpunk: Edgerunners 2",
       "song": "Watson",
@@ -5437,6 +5368,71 @@
         "UCPsZegYUPKEsylhuz4Qs1Aw"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28157",
+      "anime": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "song": "Role-Playing Life",
+      "artist": "Luov",
+      "artistDisplay": "Luov",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/0g8Hl3MceZMSArjHbFsQaU",
+      "apple": "https://geo.music.apple.com/album/6817182235?i=6817182238&at=1001l384j&ct=website-the-laid-off-cheat-granting-m-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6b6893ebedf1618ee8ae63d8bc0a851e77084ed9@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Role-Playing Life",
+        "ロールプレイングライフ"
+      ],
+      "animeCandidates": [
+        "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+        "Chii Fuyo",
+        "The Exiled Cheating Magician Enjoys an Unrestrained Second Life. I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?",
+        "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
+      ],
+      "artistCandidates": [
+        "25585",
+        "Luov",
+        "65qX1IKOU3lXJsZ327lCww",
+        "1800415034",
+        "306876311",
+        "UCYuWBWwRueIsp5zQqnU7YZQ"
+      ],
+      "animethemesVideo": null
     }
   ],
   "platformSamples": [
@@ -5481,6 +5477,14 @@
       "apple": "https://geo.music.apple.com/album/6831068358?i=6831068360&at=1001l384j&ct=website-digimon-worlds-best-picks-ed1&app=music"
     },
     {
+      "id": "28272",
+      "anime": "Horror Collector",
+      "song": "Kageboushi",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
+      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music"
+    },
+    {
       "id": "28334",
       "anime": "Digimon: World's Best Picks",
       "song": "SHAKARIKI!!",
@@ -5519,14 +5523,6 @@
       "kind": "IN",
       "spotify": "https://open.spotify.com/track/4hdD6f064QwTrR7nB67nH4",
       "apple": "https://geo.music.apple.com/album/6827469778?i=6827469787&at=1001l384j&ct=website-onegai-aipri-in-ep-29-31-32-33&app=music"
-    },
-    {
-      "id": "28272",
-      "anime": "Horror Collector",
-      "song": "Kageboushi",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
-      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music"
     },
     {
       "id": "28333",
@@ -5625,14 +5621,6 @@
       "apple": "https://geo.music.apple.com/album/6815536906?i=6815537162&at=1001l384j&ct=website-romelia-war-chronicle-ed&app=music"
     },
     {
-      "id": "28330",
-      "anime": "Onegai AiPri",
-      "song": "Onegai Telepathy",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/1Fy6rKHflo53bzo3DUetpJ",
-      "apple": "https://geo.music.apple.com/album/6809699254?i=6809699255&at=1001l384j&ct=website-onegai-aipri-ed2&app=music"
-    },
-    {
       "id": "28130",
       "anime": "Cyberpunk: Edgerunners 2",
       "song": "Watson",
@@ -5679,6 +5667,14 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/0BEdZNUmMEG21Wt0dGgUfc",
       "apple": "https://geo.music.apple.com/album/6806963625?i=6806963628&at=1001l384j&ct=website-chitose-is-in-the-ramune-bott-op&app=music"
+    },
+    {
+      "id": "28157",
+      "anime": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "song": "Role-Playing Life",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/0g8Hl3MceZMSArjHbFsQaU",
+      "apple": "https://geo.music.apple.com/album/6817182235?i=6817182238&at=1001l384j&ct=website-the-laid-off-cheat-granting-m-ed&app=music"
     }
   ]
 }
