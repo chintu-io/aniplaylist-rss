@@ -1759,6 +1759,63 @@
       "animethemesVideo": null
     },
     {
+      "id": "us_3455",
+      "anime": "Tougen Anki: Nikko Kegon Falls Arc",
+      "song": "Original Soundtrack",
+      "artist": "KOHTA YAMAMOTO",
+      "artistDisplay": "KOHTA YAMAMOTO",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/598e3e0ce4562d4705f2fdf76f04c586cdb38905@2xl.jpg",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "Tougen Anki: Nikko Kegon Falls Arc",
+        "Tougen Anki: Nikko Kegon no Taki-hen",
+        "桃源暗鬼 日光・華厳の滝編"
+      ],
+      "artistCandidates": [
+        "1969",
+        "KOHTA YAMAMOTO",
+        "2hE2ofc7IKD1iQ39HYU5N4",
+        "1208888794",
+        "57231332",
+        "UChsIakKCl4x73kV9lcS6H7g"
+      ]
+    },
+    {
       "id": "us_3448",
       "anime": "Tougen Anki: Nikko Kegon Falls Arc",
       "song": "LivID",
@@ -1864,68 +1921,6 @@
       ],
       "titleCandidates": [
         "Be=Live",
-        "by Nox VorteX"
-      ],
-      "animeCandidates": [
-        "Tougen Anki: Nikko Kegon Falls Arc",
-        "Tougen Anki: Nikko Kegon no Taki-hen",
-        "桃源暗鬼 日光・華厳の滝編"
-      ],
-      "artistCandidates": [
-        "1969",
-        "KOHTA YAMAMOTO",
-        "2hE2ofc7IKD1iQ39HYU5N4",
-        "1208888794",
-        "57231332",
-        "UChsIakKCl4x73kV9lcS6H7g"
-      ]
-    },
-    {
-      "id": "us_3446",
-      "anime": "Tougen Anki: Nikko Kegon Falls Arc",
-      "song": "Dis≠chord",
-      "artist": "KOHTA YAMAMOTO",
-      "artistDisplay": "KOHTA YAMAMOTO",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "9"
-      ],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/598e3e0ce4562d4705f2fdf76f04c586cdb38905@2xl.jpg",
-      "detailUrl": "",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Dis≠chord",
-        "Dischord",
         "by Nox VorteX"
       ],
       "animeCandidates": [
