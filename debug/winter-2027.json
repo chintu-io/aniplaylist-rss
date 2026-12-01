@@ -408,16 +408,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/eff3c11c29034611350289f7982b84784c96c1c6@2xl.jpeg"
     },
     {
-      "id": "27894",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L6P%O%~qIT%M_3afRjRje.ofayWB",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf@2xl.jpeg"
-    },
-    {
       "id": "28320",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05.jpg",
@@ -426,6 +416,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg"
+    },
+    {
+      "id": "27894",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L6P%O%~qIT%M_3afRjRje.ofayWB",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf@2xl.jpeg"
     },
     {
       "id": "28075",
@@ -453,7 +453,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28674,
+      "nbHits": 28688,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -469,7 +469,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28674,
+      "nbHits": 28688,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -485,7 +485,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28674,
+      "nbHits": 28688,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -501,7 +501,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28674,
+      "nbHits": 28688,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -1046,70 +1046,6 @@
       ]
     },
     {
-      "id": "27894",
-      "anime": "Inherit the Winds",
-      "song": "Jinsuke no Theme",
-      "artist": "Shigeru Kishida",
-      "artistDisplay": "Shigeru Kishida",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/2ITxTFvNQ5LkODTM1kmnXF",
-      "apple": "https://geo.music.apple.com/album/6807781215?at=1001l384j&ct=website-inherit-the-winds-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "substitute",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Jinsuke no Theme",
-        "迅助のテーマ"
-      ],
-      "animeCandidates": [
-        "Inherit the Winds",
-        "Kaze wo Tsugumono",
-        "風を継ぐもの"
-      ],
-      "artistCandidates": [
-        "1277",
-        "Shigeru Kishida",
-        "岸田繁",
-        "62TpalmxXUjLKyxJUgZt6W",
-        "219771500",
-        "4897530",
-        "UCE7UTii69j5WCDZSWgkIjiw"
-      ]
-    },
-    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
@@ -1173,6 +1109,70 @@
         "UCBX8q1IAtEBE5-ZGVdS1HbA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "27894",
+      "anime": "Inherit the Winds",
+      "song": "Jinsuke no Theme",
+      "artist": "Shigeru Kishida",
+      "artistDisplay": "Shigeru Kishida",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2ITxTFvNQ5LkODTM1kmnXF",
+      "apple": "https://geo.music.apple.com/album/6807781215?at=1001l384j&ct=website-inherit-the-winds-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "substitute",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Jinsuke no Theme",
+        "迅助のテーマ"
+      ],
+      "animeCandidates": [
+        "Inherit the Winds",
+        "Kaze wo Tsugumono",
+        "風を継ぐもの"
+      ],
+      "artistCandidates": [
+        "1277",
+        "Shigeru Kishida",
+        "岸田繁",
+        "62TpalmxXUjLKyxJUgZt6W",
+        "219771500",
+        "4897530",
+        "UCE7UTii69j5WCDZSWgkIjiw"
+      ]
     },
     {
       "id": "28075",
@@ -1430,125 +1430,6 @@
       ]
     },
     {
-      "id": "us_3444",
-      "anime": "Ramen Akaneko 2nd Season",
-      "song": "Akari.",
-      "artist": "Hana Hope",
-      "artistDisplay": "Hana Hope",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8e189f78850a4eeec2442c7330275ea21602b9ac@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Akari."
-      ],
-      "animeCandidates": [
-        "Ramen Akaneko 2nd Season",
-        "Red Cat Ramen",
-        "ラーメン赤猫 第2期",
-        "Ramen Akaneko Season 2"
-      ],
-      "artistCandidates": [
-        "14752",
-        "Hana Hope",
-        "1608461240",
-        "0HRps5F3fAsPL6QmFCdK7a",
-        "159583642",
-        "UCZEjgx64nScw5olfoL1wfAw"
-      ]
-    },
-    {
-      "id": "us_3443",
-      "anime": "Ramen Akaneko 2nd Season",
-      "song": "Kaette Oide",
-      "artist": "Rikon Densetsu",
-      "artistDisplay": "Rikon Densetsu",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8e189f78850a4eeec2442c7330275ea21602b9ac@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kaette Oide",
-        "帰っておいで"
-      ],
-      "animeCandidates": [
-        "Ramen Akaneko 2nd Season",
-        "Red Cat Ramen",
-        "ラーメン赤猫 第2期",
-        "Ramen Akaneko Season 2"
-      ],
-      "artistCandidates": [
-        "16138",
-        "Rikon Densetsu",
-        "離婚伝説",
-        "RIKON",
-        "1640816768",
-        "0fLlzy1mzxu6XItsSY5KN2",
-        "180678947",
-        "UCWfha3ah1QON9hU4hYg0BQA"
-      ]
-    },
-    {
       "id": "us_3442",
       "anime": "Mairimashita! Iruma-kun: If Episode of Mafia",
       "song": "Angura",
@@ -1668,6 +1549,129 @@
         "1599545168",
         "248520532",
         "UC3atnuaadwis0OEvtk0p_aA"
+      ]
+    },
+    {
+      "id": "us_3444",
+      "anime": "Ramen Akaneko 2nd Season",
+      "song": "Akari.",
+      "artist": "Hana Hope",
+      "artistDisplay": "Hana Hope",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8e189f78850a4eeec2442c7330275ea21602b9ac@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Akari."
+      ],
+      "animeCandidates": [
+        "Ramen Akaneko 2nd Season",
+        "Red Cat Ramen",
+        "ラーメン赤猫 第2期",
+        "Ramen Akaneko Season 2",
+        "Ramen Akaneko: Sono Ni",
+        "ラーメン赤猫 其の二"
+      ],
+      "artistCandidates": [
+        "14752",
+        "Hana Hope",
+        "1608461240",
+        "0HRps5F3fAsPL6QmFCdK7a",
+        "159583642",
+        "UCZEjgx64nScw5olfoL1wfAw"
+      ]
+    },
+    {
+      "id": "us_3443",
+      "anime": "Ramen Akaneko 2nd Season",
+      "song": "Kaette Oide",
+      "artist": "Rikon Densetsu",
+      "artistDisplay": "Rikon Densetsu",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8e189f78850a4eeec2442c7330275ea21602b9ac@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kaette Oide",
+        "帰っておいで"
+      ],
+      "animeCandidates": [
+        "Ramen Akaneko 2nd Season",
+        "Red Cat Ramen",
+        "ラーメン赤猫 第2期",
+        "Ramen Akaneko Season 2",
+        "Ramen Akaneko: Sono Ni",
+        "ラーメン赤猫 其の二"
+      ],
+      "artistCandidates": [
+        "16138",
+        "Rikon Densetsu",
+        "離婚伝説",
+        "RIKON",
+        "1640816768",
+        "0fLlzy1mzxu6XItsSY5KN2",
+        "180678947",
+        "UCWfha3ah1QON9hU4hYg0BQA"
       ]
     },
     {
@@ -2340,18 +2344,18 @@
       "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack-jokyoku-reimei"
     },
     {
-      "id": "27894",
-      "anime": "Inherit the Winds",
-      "song": "Jinsuke no Theme",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack"
-    },
-    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening"
+    },
+    {
+      "id": "27894",
+      "anime": "Inherit the Winds",
+      "song": "Jinsuke no Theme",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack"
     },
     {
       "id": "28075",
@@ -2442,70 +2446,6 @@
       ]
     },
     {
-      "id": "27894",
-      "anime": "Inherit the Winds",
-      "song": "Jinsuke no Theme",
-      "artist": "Shigeru Kishida",
-      "artistDisplay": "Shigeru Kishida",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/2ITxTFvNQ5LkODTM1kmnXF",
-      "apple": "https://geo.music.apple.com/album/6807781215?at=1001l384j&ct=website-inherit-the-winds-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "substitute",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Jinsuke no Theme",
-        "迅助のテーマ"
-      ],
-      "animeCandidates": [
-        "Inherit the Winds",
-        "Kaze wo Tsugumono",
-        "風を継ぐもの"
-      ],
-      "artistCandidates": [
-        "1277",
-        "Shigeru Kishida",
-        "岸田繁",
-        "62TpalmxXUjLKyxJUgZt6W",
-        "219771500",
-        "4897530",
-        "UCE7UTii69j5WCDZSWgkIjiw"
-      ]
-    },
-    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
@@ -2569,6 +2509,70 @@
         "UCBX8q1IAtEBE5-ZGVdS1HbA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "27894",
+      "anime": "Inherit the Winds",
+      "song": "Jinsuke no Theme",
+      "artist": "Shigeru Kishida",
+      "artistDisplay": "Shigeru Kishida",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2ITxTFvNQ5LkODTM1kmnXF",
+      "apple": "https://geo.music.apple.com/album/6807781215?at=1001l384j&ct=website-inherit-the-winds-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "substitute",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Jinsuke no Theme",
+        "迅助のテーマ"
+      ],
+      "animeCandidates": [
+        "Inherit the Winds",
+        "Kaze wo Tsugumono",
+        "風を継ぐもの"
+      ],
+      "artistCandidates": [
+        "1277",
+        "Shigeru Kishida",
+        "岸田繁",
+        "62TpalmxXUjLKyxJUgZt6W",
+        "219771500",
+        "4897530",
+        "UCE7UTii69j5WCDZSWgkIjiw"
+      ]
     },
     {
       "id": "28075",
@@ -2776,20 +2780,20 @@
       "apple": "https://geo.music.apple.com/album/6828269476?at=1001l384j&ct=website-inherit-the-winds-ost&app=music"
     },
     {
-      "id": "27894",
-      "anime": "Inherit the Winds",
-      "song": "Jinsuke no Theme",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/2ITxTFvNQ5LkODTM1kmnXF",
-      "apple": "https://geo.music.apple.com/album/6807781215?at=1001l384j&ct=website-inherit-the-winds-ost&app=music"
-    },
-    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
       "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music"
+    },
+    {
+      "id": "27894",
+      "anime": "Inherit the Winds",
+      "song": "Jinsuke no Theme",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/2ITxTFvNQ5LkODTM1kmnXF",
+      "apple": "https://geo.music.apple.com/album/6807781215?at=1001l384j&ct=website-inherit-the-winds-ost&app=music"
     },
     {
       "id": "28075",
