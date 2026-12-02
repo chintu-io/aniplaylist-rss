@@ -14432,7 +14432,7 @@
     "kind": "ED",
     "spotify": "https://open.spotify.com/track/61Cu6BEflj8wRomNNVNBDU",
     "apple": "https://geo.music.apple.com/album/6812189940?i=6812189942&at=1001l384j&ct=website-vertex-force-ed&app=music",
-    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/67051d951d04a156895ad4458f77f0141f91d873@2xl.jpg",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fe9124f90394da124768397dc59e2a91c9bf004e@2xl.jpg",
     "detailUrl": "https://aniplaylist.com/play/vertex-force-ending",
     "rawKeys": [
       "id",
@@ -14948,7 +14948,7 @@
     "episodes": [],
     "spotify": "https://open.spotify.com/track/5WgsnSfyYzL6E9QVKaOhQe",
     "apple": "https://geo.music.apple.com/album/6816051069?i=6816051079&at=1001l384j&ct=website-full-clearing-another-world-u-op&app=music",
-    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/c1ecf652495bb650f1f4dafa41a7167be3a6e4bd@2xl.jpg",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/920843ac13afa680cd970134088a72d165e2d236@2xl.jpeg",
     "detailUrl": "https://aniplaylist.com/play/full-clearing-another-world-under-a-goddess-with-zero-believers-opening",
     "season": "Fall 2026",
     "rawKeys": [
@@ -15209,7 +15209,7 @@
     "episodes": [],
     "spotify": "https://open.spotify.com/track/0Y6OVdpYzC3ratVn23bI8w",
     "apple": "https://geo.music.apple.com/album/6815637289?i=6815637292&at=1001l384j&ct=website-mission-yozakura-family-seaso-op&app=music",
-    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/226f98cd4153492c45b9be140127b9da13962a26@2xl.jpg",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/aac502f009b86505b1a456940d39f070a09572f0@2xl.jpg",
     "detailUrl": "https://aniplaylist.com/play/mission-yozakura-family-season-2-part-2-opening",
     "season": "Fall 2026",
     "rawKeys": [
@@ -22440,7 +22440,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -22956,7 +22955,7 @@
     "kindLabel": "Music Video",
     "episodes": [],
     "spotify": "https://open.spotify.com/track/0mlsATj4Ef7FmoOdZCM1Bh",
-    "apple": "https://music.apple.com/nz/album/6834199101?i=6834199103&at=1001l384j&ct=website-evergreen-mv&app=music",
+    "apple": "https://geo.music.apple.com/album/6834199101?i=6834199103&at=1001l384j&ct=website-evergreen-mv&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/71gzlnBITLPUaKRzMPNyKJAPUHVxWdB9d7CnLKhV@2xl.jpg",
     "detailUrl": "https://aniplaylist.com/play/evergreen-music-video",
     "season": "Fall 2026",
