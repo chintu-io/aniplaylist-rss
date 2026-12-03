@@ -404,16 +404,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg"
     },
     {
-      "id": "28074",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L89i}Or_0L]}R3s:%4Io18s7};Em",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
-    },
-    {
       "id": "27821",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/62f935a021ce799e1890dd2bacab33a446e03999.jpeg",
@@ -424,14 +414,14 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/62f935a021ce799e1890dd2bacab33a446e03999@2xl.jpeg"
     },
     {
-      "id": "28272",
+      "id": "28074",
       "thumbnailType": "string",
-      "thumbnail": "thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2.jpeg",
+      "thumbnail": "thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0.jpeg",
       "thumbnailHashType": "string",
-      "thumbnail_hash": "LHFeEFJkFc=1|en%S2#-2V$P$jw{",
+      "thumbnail_hash": "L89i}Or_0L]}R3s:%4Io18s7};Em",
       "blurImageType": "number",
       "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg"
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
     },
     {
       "id": "28084",
@@ -444,16 +434,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg"
     },
     {
-      "id": "28076",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/ijT6Q0TmyJ0GtQYHJZec5H8Y6GgFj5o1SPxUIk5b.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L89i}Or_0L]}R3s:%4Io18s7};Em",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/ijT6Q0TmyJ0GtQYHJZec5H8Y6GgFj5o1SPxUIk5b@2xl.jpg"
-    },
-    {
       "id": "27992",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/707fd0db5aeec803c5e71530f37d074ce87b58cb.jpg",
@@ -462,6 +442,26 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/707fd0db5aeec803c5e71530f37d074ce87b58cb@2xl.jpg"
+    },
+    {
+      "id": "us_3455",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/598e3e0ce4562d4705f2fdf76f04c586cdb38905.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L57.8yba00t:JaaIrnyF00Mvv_t7",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/598e3e0ce4562d4705f2fdf76f04c586cdb38905@2xl.jpg"
+    },
+    {
+      "id": "27905",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/b78bf209dca7474c0e429e19c89b314e025859fd.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LJK^dIpc5r4oti9GtS4n?^4:NJ$y",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/b78bf209dca7474c0e429e19c89b314e025859fd@2xl.jpg"
     }
   ],
   "expectedHits": 257,
@@ -479,7 +479,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -495,7 +495,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -511,7 +511,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -527,7 +527,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -543,7 +543,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -559,7 +559,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -575,7 +575,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -591,7 +591,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -607,7 +607,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -623,7 +623,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -639,7 +639,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -655,7 +655,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -671,7 +671,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -687,7 +687,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -703,7 +703,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -719,7 +719,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -735,7 +735,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28712,
+      "nbHits": 28716,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -1132,72 +1132,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28074",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Onogami",
-      "artist": "Megatera Zero",
-      "artistDisplay": "Megatera Zero",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3MZtGZ6btTkifywl6aPPUe",
-      "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "products",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Onogami",
-        "オノガミ"
-      ],
-      "animeCandidates": [
-        "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス"
-      ],
-      "artistCandidates": [
-        "14404",
-        "Megatera Zero",
-        "メガテラ・ゼロ",
-        "MEGATERA･ZERO",
-        "Mega Terra Zero",
-        "4I7F7bTQ9tBnRI2razDP9B",
-        "1466037690",
-        "147335922",
-        "UCe0GU9CHeC3hbvgYmzXc7OA"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
@@ -1266,19 +1200,19 @@
       "animethemesVideo": null
     },
     {
-      "id": "28272",
-      "anime": "Horror Collector",
-      "song": "Kageboushi",
-      "artist": "Shikao Suga",
-      "artistDisplay": "Shikao Suga",
+      "id": "28074",
+      "anime": "Dragon Ball Super: Beerus",
+      "song": "Onogami",
+      "artist": "Megatera Zero",
+      "artistDisplay": "Megatera Zero",
       "artistDisplayCount": 1,
       "kind": "OP",
       "kindLabel": "Opening",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
-      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening",
+      "spotify": "https://open.spotify.com/track/3MZtGZ6btTkifywl6aPPUe",
+      "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -1304,29 +1238,30 @@
         "display_artists",
         "label",
         "short_link",
-        "status",
+        "products",
         "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "Kageboushi",
-        "カゲボウシ"
+        "Onogami",
+        "オノガミ"
       ],
       "animeCandidates": [
-        "Horror Collector",
-        "Kyoufu Collector",
-        "恐怖コレクター"
+        "Dragon Ball Super: Beerus",
+        "ドラゴンボール超 ビルス"
       ],
       "artistCandidates": [
-        "72",
-        "Shikao Suga",
-        "スガシカオ",
-        "3sddhwNhGabYSvzYKhB7qj",
-        "202324935",
-        "4929503",
-        "UCaWq9OOi9wk961EOzugZuoA"
+        "14404",
+        "Megatera Zero",
+        "メガテラ・ゼロ",
+        "MEGATERA･ZERO",
+        "Mega Terra Zero",
+        "4I7F7bTQ9tBnRI2razDP9B",
+        "1466037690",
+        "147335922",
+        "UCe0GU9CHeC3hbvgYmzXc7OA"
       ],
       "animethemesVideo": null
     },
@@ -1390,70 +1325,6 @@
         "1081410768",
         "12421168",
         "UCx0PImuCTAcomS3v-cZOBDA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28076",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Kanpeki no Peki",
-      "artist": "VK Blanka",
-      "artistDisplay": "VK Blanka",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0rEmGrzWPhMd41cLn89sza",
-      "apple": "https://geo.music.apple.com/album/6817167001?i=6817167002&at=1001l384j&ct=website-dragon-ball-super-beerus-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ijT6Q0TmyJ0GtQYHJZec5H8Y6GgFj5o1SPxUIk5b@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kanpeki no Peki",
-        "完璧のペキ",
-        "Kan Peki No Peki"
-      ],
-      "animeCandidates": [
-        "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス"
-      ],
-      "artistCandidates": [
-        "498",
-        "VK Blanka",
-        "Vickeblanka",
-        "0PYPjvZaOa7bsCq26JOX8d",
-        "894895986",
-        "50322192",
-        "UCg2rvXE9x3zg01ZxyIt9DpA"
       ],
       "animethemesVideo": null
     },
@@ -1637,71 +1508,6 @@
         "635154255",
         "2643581",
         "UCNrMzBJs0ZNlRApq80pqrbA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28080",
-      "anime": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "song": "Ember Torch",
-      "artist": "sumika",
-      "artistDisplay": "sumika",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2e5c6M6EEBXb7usGUC81g3",
-      "apple": "https://geo.music.apple.com/album/6815636614?i=6815636619&at=1001l384j&ct=website-the-laid-off-cheat-granting-m-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6b6893ebedf1618ee8ae63d8bc0a851e77084ed9@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ember Torch",
-        "エンバートーチ"
-      ],
-      "animeCandidates": [
-        "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-        "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-        "Chii Fuyo",
-        "The Exiled Cheating Magician Enjoys an Unrestrained Second Life. I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?",
-        "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
-      ],
-      "artistCandidates": [
-        "1626",
-        "sumika",
-        "0ySFZq3Wd0SQUyJUzmJAeb",
-        "586120102",
-        "5200027",
-        "UCz_qp5woGr9GjmSzGbCCslA"
       ],
       "animethemesVideo": null
     },
@@ -2375,136 +2181,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28082",
-      "anime": "Magic Knight Rayearth (2026)",
-      "song": "Otome no Tsurugi",
-      "artist": "Toaka",
-      "artistDisplay": "Toaka",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0EFmTwjsSouWxuWpSpnbjh",
-      "apple": "https://geo.music.apple.com/album/6819144157?i=6819144158&at=1001l384j&ct=website-magic-knight-rayearth-2026-op1&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/magic-knight-rayearth-2026-opening-1",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Otome no Tsurugi",
-        "乙女の剣"
-      ],
-      "animeCandidates": [
-        "Magic Knight Rayearth (2026)",
-        "Mahou Kishi Rayearth",
-        "魔法騎士レイアース"
-      ],
-      "artistCandidates": [
-        "13040",
-        "Toaka",
-        "十明",
-        "0xFsJRSOYJmmuozISzreTR",
-        "1574639083",
-        "137872082",
-        "UCaBbPiMpdL5z86bWCFgCItA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "artist": "East of Eden",
-      "artistDisplay": "East of Eden",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
-      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ghost Sequence"
-      ],
-      "animeCandidates": [
-        "A Certain Dark Side's Item",
-        "Toaru Anbu no Item",
-        "Toaru Anbu no Shoujo Kyousei",
-        "とある暗部の少女共棲",
-        "A Certain Dark Item"
-      ],
-      "artistCandidates": [
-        "23856",
-        "East of Eden",
-        "East Of Eden",
-        "3lvaevDiFzsr9cUrMV8HYn",
-        "1696602595",
-        "107676",
-        "UCrGFuEGlsGSGtVmqlYlyDQg"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -2569,19 +2245,19 @@
       "animethemesVideo": null
     },
     {
-      "id": "28271",
-      "anime": "A Wild Last Boss Appeared! Season 2",
-      "song": "Yurete Skirt",
-      "artist": "Chakura",
-      "artistDisplay": "Chakura",
+      "id": "28272",
+      "anime": "Horror Collector",
+      "song": "Kageboushi",
+      "artist": "Shikao Suga",
+      "artistDisplay": "Shikao Suga",
       "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
+      "kind": "OP",
+      "kindLabel": "Opening",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
-      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/60219ecdffcc07ed67b55a7397d1d7038c0a95c4@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending",
+      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
+      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -2607,28 +2283,29 @@
         "display_artists",
         "label",
         "short_link",
+        "status",
         "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "Yurete Skirt",
-        "揺れてスカート"
+        "Kageboushi",
+        "カゲボウシ"
       ],
       "animeCandidates": [
-        "A Wild Last Boss Appeared! Season 2",
-        "野生のラスボスが現れた！ 第2期",
-        "Yasei no Last Boss ga Arawareta! 2nd Season"
+        "Horror Collector",
+        "Kyoufu Collector",
+        "恐怖コレクター"
       ],
       "artistCandidates": [
-        "24213",
-        "Chakura",
-        "ちゃくら",
-        "4y8KqtQgzRVDnQ072O7Vqr",
-        "1659156116",
-        "193022797",
-        "UCOK1WCN-6ucanL1nO0ZmimA"
+        "72",
+        "Shikao Suga",
+        "スガシカオ",
+        "3sddhwNhGabYSvzYKhB7qj",
+        "202324935",
+        "4929503",
+        "UCaWq9OOi9wk961EOzugZuoA"
       ],
       "animethemesVideo": null
     },
@@ -2694,6 +2371,345 @@
         "464569",
         "UCTq0xhLkoXLlWD58eK4sqlQ"
       ]
+    },
+    {
+      "id": "28139",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Pierwszy raz naprawdę",
+      "artist": "27.FUCKDEMONS",
+      "artistDisplay": "27.FUCKDEMONS & OLO Y",
+      "artistDisplayCount": 2,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 4)",
+      "episodes": [
+        "4"
+      ],
+      "spotify": "https://open.spotify.com/track/6YWKvhv8AmcLaC6BViYyFU",
+      "apple": "https://geo.music.apple.com/album/1707392050?i=1707392508&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-4&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-4-pierwszy-raz-naprawde",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Pierwszy raz naprawdę"
+      ],
+      "animeCandidates": [
+        "Cyberpunk: Edgerunners 2",
+        "サイバーパンク エッジランナーズ2",
+        "Cyberpunk Edgerunners 2"
+      ],
+      "artistCandidates": [
+        "25737",
+        "27.FUCKDEMONS",
+        "MAX JANKOWSKI",
+        "27.Fuckdemons",
+        "2FhI5QfUYl5iIlUog9HHEw",
+        "1491607120",
+        "81313962",
+        "UCiBAWqDmFflgbvSB0Xv4Dug",
+        "25667",
+        "OLO Y",
+        "7ISspHIxPlxgZRVrDc38p6",
+        "1707392509",
+        "230317215"
+      ]
+    },
+    {
+      "id": "27918",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Kaze no Naka wa Hashirukkyanai!",
+      "artist": "Sangatsu no Phantasia",
+      "artistDisplay": "Sangatsu no Phantasia",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2GDIKOnevhJRqw5m9glYEG",
+      "apple": "https://geo.music.apple.com/album/6833426443?i=6833426625&at=1001l384j&ct=website-even-the-student-council-has-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bd1f6671920b33e04f9eea636548370d79d4ebb9@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kaze no Naka wa Hashirukkyanai!",
+        "風の中は走るっきゃないっ！",
+        "Run, Anyway."
+      ],
+      "animeCandidates": [
+        "Even the Student Council Has Its Holes!",
+        "Seitokai ni mo Ana wa Aru!",
+        "生徒会にも穴はある！",
+        "There Is Also a Hole in the Student Organization!"
+      ],
+      "artistCandidates": [
+        "360",
+        "Sangatsu no Phantasia",
+        "三月のパンタシア",
+        "5WmX340gDNLIAyUcg4MzWN",
+        "1097659633",
+        "10665133",
+        "UChmAdYjOdnnrSA2kBMKdoYw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27911",
+      "anime": "A Tale of the Secret Saint",
+      "song": "Flare of Soul",
+      "artist": "Kaya",
+      "artistDisplay": "Kaya",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/7KRg2Gw4oWB1gumJBZQnh8",
+      "apple": "https://geo.music.apple.com/album/6816815051?i=6816815053&at=1001l384j&ct=website-a-tale-of-the-secret-saint-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/2afa92f0e75be1a945178c2c6f4fd4b22fd69301@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/a-tale-of-the-secret-saint-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Flare of Soul"
+      ],
+      "animeCandidates": [
+        "A Tale of the Secret Saint",
+        "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+        "A Tale of the Great Saint",
+        "The Reincarnated Great Saint Hides That She's a Saint",
+        "転生した大聖女は、聖女であることをひた隠す"
+      ],
+      "artistCandidates": [
+        "18892",
+        "Kaya",
+        "花耶",
+        "2G4wPei743AzBOILB49bgK",
+        "1603783766",
+        "392248501",
+        "UCd3kwxPbvd98H5JdV4Hoygw",
+        "25505",
+        "Hakuhodo DY Music & Pictures [Showgate] Channel",
+        "博報堂DY ミュージック&ピクチャーズ【Showgate】ch",
+        "UC6klcAmXIQmfAiRVyqPO--Q"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27950",
+      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "song": "Mada Uso ni Naranai",
+      "artist": "Reini",
+      "artistDisplay": "Reini",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
+      "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/54b260fc0380de62dd13287fe93e292832fe21fa@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mada Uso ni Naranai",
+        "まだ嘘にならない"
+      ],
+      "animeCandidates": [
+        "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+        "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+        "どうも、好きな人に惚れ薬を依頼された魔女です。",
+        "I'm a Witch Who's Crush Requested a Love Potion",
+        "Horemajo",
+        "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!"
+      ],
+      "artistCandidates": [
+        "24219",
+        "Reini",
+        "レイニ",
+        "1KExYvDuSlZMhkM6mLzjM6",
+        "1752611254",
+        "271898872",
+        "UC2PTQOPrZautcQGly-U6Uqw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27900",
+      "anime": "Black Clover 2nd Season",
+      "song": "Kienai Riyuu",
+      "artist": "WANIMA",
+      "artistDisplay": "WANIMA",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/1kAjMWyq8IBfh5JMhUX4Zx",
+      "apple": "https://geo.music.apple.com/album/6812683549?i=6812683552&at=1001l384j&ct=website-black-clover-2nd-season-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/black-clover-2nd-season-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kienai Riyuu",
+        "消えない理由"
+      ],
+      "animeCandidates": [
+        "Black Clover 2nd Season",
+        "ブラッククローバー 2nd season",
+        "Black Clover Season 2"
+      ],
+      "artistCandidates": [
+        "1774",
+        "WANIMA",
+        "6YqdtpUutxodni6lUD4stM",
+        "936535085",
+        "8554024",
+        "UC_SxYlf03VsYYBJTXTZj7kw",
+        "25502",
+        "TV Tokyo Anime",
+        "テレ東アニメ",
+        "UC0OXPEQRKArB_EVyFMwDbAQ"
+      ],
+      "animethemesVideo": null
     }
   ],
   "sourceMetadataSamples": [
@@ -3277,13 +3293,6 @@
       "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening"
     },
     {
-      "id": "28074",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Onogami",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening"
-    },
-    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
@@ -3291,11 +3300,11 @@
       "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-opening"
     },
     {
-      "id": "28272",
-      "anime": "Horror Collector",
-      "song": "Kageboushi",
+      "id": "28074",
+      "anime": "Dragon Ball Super: Beerus",
+      "song": "Onogami",
       "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening"
+      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening"
     },
     {
       "id": "28084",
@@ -3303,13 +3312,6 @@
       "song": "Escort",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/the-ramparts-of-ice-season-2-opening"
-    },
-    {
-      "id": "28076",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Kanpeki no Peki",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-ending"
     },
     {
       "id": "27992",
@@ -3324,13 +3326,6 @@
       "song": "Anata no Hana no Iro",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-opening"
-    },
-    {
-      "id": "28080",
-      "anime": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "song": "Ember Torch",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-opening"
     },
     {
       "id": "27958",
@@ -3403,20 +3398,6 @@
       "detailUrl": "https://aniplaylist.com/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-ending"
     },
     {
-      "id": "28082",
-      "anime": "Magic Knight Rayearth (2026)",
-      "song": "Otome no Tsurugi",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/magic-knight-rayearth-2026-opening-1"
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening"
-    },
-    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -3424,11 +3405,11 @@
       "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-ending"
     },
     {
-      "id": "28271",
-      "anime": "A Wild Last Boss Appeared! Season 2",
-      "song": "Yurete Skirt",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending"
+      "id": "28272",
+      "anime": "Horror Collector",
+      "song": "Kageboushi",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening"
     },
     {
       "id": "28147",
@@ -3443,6 +3424,41 @@
       "song": "Pierwszy raz naprawdę",
       "kind": "IN",
       "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-4-pierwszy-raz-naprawde"
+    },
+    {
+      "id": "27918",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Kaze no Naka wa Hashirukkyanai!",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-opening"
+    },
+    {
+      "id": "27911",
+      "anime": "A Tale of the Secret Saint",
+      "song": "Flare of Soul",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/a-tale-of-the-secret-saint-opening"
+    },
+    {
+      "id": "27950",
+      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "song": "Mada Uso ni Naranai",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending"
+    },
+    {
+      "id": "27900",
+      "anime": "Black Clover 2nd Season",
+      "song": "Kienai Riyuu",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/black-clover-2nd-season-opening"
+    },
+    {
+      "id": "28148",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "The Streets Are Long-Ass Gutters",
+      "kind": "IN",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-7-the-streets-are-long-ass-gutters"
     }
   ],
   "usableSamples": [
@@ -3836,72 +3852,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28074",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Onogami",
-      "artist": "Megatera Zero",
-      "artistDisplay": "Megatera Zero",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3MZtGZ6btTkifywl6aPPUe",
-      "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "products",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Onogami",
-        "オノガミ"
-      ],
-      "animeCandidates": [
-        "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス"
-      ],
-      "artistCandidates": [
-        "14404",
-        "Megatera Zero",
-        "メガテラ・ゼロ",
-        "MEGATERA･ZERO",
-        "Mega Terra Zero",
-        "4I7F7bTQ9tBnRI2razDP9B",
-        "1466037690",
-        "147335922",
-        "UCe0GU9CHeC3hbvgYmzXc7OA"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
@@ -3970,19 +3920,19 @@
       "animethemesVideo": null
     },
     {
-      "id": "28272",
-      "anime": "Horror Collector",
-      "song": "Kageboushi",
-      "artist": "Shikao Suga",
-      "artistDisplay": "Shikao Suga",
+      "id": "28074",
+      "anime": "Dragon Ball Super: Beerus",
+      "song": "Onogami",
+      "artist": "Megatera Zero",
+      "artistDisplay": "Megatera Zero",
       "artistDisplayCount": 1,
       "kind": "OP",
       "kindLabel": "Opening",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
-      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening",
+      "spotify": "https://open.spotify.com/track/3MZtGZ6btTkifywl6aPPUe",
+      "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -4008,29 +3958,30 @@
         "display_artists",
         "label",
         "short_link",
-        "status",
+        "products",
         "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "Kageboushi",
-        "カゲボウシ"
+        "Onogami",
+        "オノガミ"
       ],
       "animeCandidates": [
-        "Horror Collector",
-        "Kyoufu Collector",
-        "恐怖コレクター"
+        "Dragon Ball Super: Beerus",
+        "ドラゴンボール超 ビルス"
       ],
       "artistCandidates": [
-        "72",
-        "Shikao Suga",
-        "スガシカオ",
-        "3sddhwNhGabYSvzYKhB7qj",
-        "202324935",
-        "4929503",
-        "UCaWq9OOi9wk961EOzugZuoA"
+        "14404",
+        "Megatera Zero",
+        "メガテラ・ゼロ",
+        "MEGATERA･ZERO",
+        "Mega Terra Zero",
+        "4I7F7bTQ9tBnRI2razDP9B",
+        "1466037690",
+        "147335922",
+        "UCe0GU9CHeC3hbvgYmzXc7OA"
       ],
       "animethemesVideo": null
     },
@@ -4094,70 +4045,6 @@
         "1081410768",
         "12421168",
         "UCx0PImuCTAcomS3v-cZOBDA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28076",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Kanpeki no Peki",
-      "artist": "VK Blanka",
-      "artistDisplay": "VK Blanka",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0rEmGrzWPhMd41cLn89sza",
-      "apple": "https://geo.music.apple.com/album/6817167001?i=6817167002&at=1001l384j&ct=website-dragon-ball-super-beerus-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ijT6Q0TmyJ0GtQYHJZec5H8Y6GgFj5o1SPxUIk5b@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kanpeki no Peki",
-        "完璧のペキ",
-        "Kan Peki No Peki"
-      ],
-      "animeCandidates": [
-        "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス"
-      ],
-      "artistCandidates": [
-        "498",
-        "VK Blanka",
-        "Vickeblanka",
-        "0PYPjvZaOa7bsCq26JOX8d",
-        "894895986",
-        "50322192",
-        "UCg2rvXE9x3zg01ZxyIt9DpA"
       ],
       "animethemesVideo": null
     },
@@ -4284,71 +4171,6 @@
         "635154255",
         "2643581",
         "UCNrMzBJs0ZNlRApq80pqrbA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28080",
-      "anime": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "song": "Ember Torch",
-      "artist": "sumika",
-      "artistDisplay": "sumika",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2e5c6M6EEBXb7usGUC81g3",
-      "apple": "https://geo.music.apple.com/album/6815636614?i=6815636619&at=1001l384j&ct=website-the-laid-off-cheat-granting-m-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6b6893ebedf1618ee8ae63d8bc0a851e77084ed9@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ember Torch",
-        "エンバートーチ"
-      ],
-      "animeCandidates": [
-        "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-        "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-        "Chii Fuyo",
-        "The Exiled Cheating Magician Enjoys an Unrestrained Second Life. I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?",
-        "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
-      ],
-      "artistCandidates": [
-        "1626",
-        "sumika",
-        "0ySFZq3Wd0SQUyJUzmJAeb",
-        "586120102",
-        "5200027",
-        "UCz_qp5woGr9GjmSzGbCCslA"
       ],
       "animethemesVideo": null
     },
@@ -5022,136 +4844,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28082",
-      "anime": "Magic Knight Rayearth (2026)",
-      "song": "Otome no Tsurugi",
-      "artist": "Toaka",
-      "artistDisplay": "Toaka",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0EFmTwjsSouWxuWpSpnbjh",
-      "apple": "https://geo.music.apple.com/album/6819144157?i=6819144158&at=1001l384j&ct=website-magic-knight-rayearth-2026-op1&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/magic-knight-rayearth-2026-opening-1",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Otome no Tsurugi",
-        "乙女の剣"
-      ],
-      "animeCandidates": [
-        "Magic Knight Rayearth (2026)",
-        "Mahou Kishi Rayearth",
-        "魔法騎士レイアース"
-      ],
-      "artistCandidates": [
-        "13040",
-        "Toaka",
-        "十明",
-        "0xFsJRSOYJmmuozISzreTR",
-        "1574639083",
-        "137872082",
-        "UCaBbPiMpdL5z86bWCFgCItA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "artist": "East of Eden",
-      "artistDisplay": "East of Eden",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
-      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ghost Sequence"
-      ],
-      "animeCandidates": [
-        "A Certain Dark Side's Item",
-        "Toaru Anbu no Item",
-        "Toaru Anbu no Shoujo Kyousei",
-        "とある暗部の少女共棲",
-        "A Certain Dark Item"
-      ],
-      "artistCandidates": [
-        "23856",
-        "East of Eden",
-        "East Of Eden",
-        "3lvaevDiFzsr9cUrMV8HYn",
-        "1696602595",
-        "107676",
-        "UCrGFuEGlsGSGtVmqlYlyDQg"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -5216,19 +4908,19 @@
       "animethemesVideo": null
     },
     {
-      "id": "28271",
-      "anime": "A Wild Last Boss Appeared! Season 2",
-      "song": "Yurete Skirt",
-      "artist": "Chakura",
-      "artistDisplay": "Chakura",
+      "id": "28272",
+      "anime": "Horror Collector",
+      "song": "Kageboushi",
+      "artist": "Shikao Suga",
+      "artistDisplay": "Shikao Suga",
       "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
+      "kind": "OP",
+      "kindLabel": "Opening",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
-      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/60219ecdffcc07ed67b55a7397d1d7038c0a95c4@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending",
+      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
+      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7c0185a5d204baec58ec23824c3ca9bab11359d2@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/horror-collector-opening",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -5254,28 +4946,29 @@
         "display_artists",
         "label",
         "short_link",
+        "status",
         "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "Yurete Skirt",
-        "揺れてスカート"
+        "Kageboushi",
+        "カゲボウシ"
       ],
       "animeCandidates": [
-        "A Wild Last Boss Appeared! Season 2",
-        "野生のラスボスが現れた！ 第2期",
-        "Yasei no Last Boss ga Arawareta! 2nd Season"
+        "Horror Collector",
+        "Kyoufu Collector",
+        "恐怖コレクター"
       ],
       "artistCandidates": [
-        "24213",
-        "Chakura",
-        "ちゃくら",
-        "4y8KqtQgzRVDnQ072O7Vqr",
-        "1659156116",
-        "193022797",
-        "UCOK1WCN-6ucanL1nO0ZmimA"
+        "72",
+        "Shikao Suga",
+        "スガシカオ",
+        "3sddhwNhGabYSvzYKhB7qj",
+        "202324935",
+        "4929503",
+        "UCaWq9OOi9wk961EOzugZuoA"
       ],
       "animethemesVideo": null
     },
@@ -5411,6 +5104,338 @@
         "1707392509",
         "230317215"
       ]
+    },
+    {
+      "id": "27918",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Kaze no Naka wa Hashirukkyanai!",
+      "artist": "Sangatsu no Phantasia",
+      "artistDisplay": "Sangatsu no Phantasia",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2GDIKOnevhJRqw5m9glYEG",
+      "apple": "https://geo.music.apple.com/album/6833426443?i=6833426625&at=1001l384j&ct=website-even-the-student-council-has-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bd1f6671920b33e04f9eea636548370d79d4ebb9@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kaze no Naka wa Hashirukkyanai!",
+        "風の中は走るっきゃないっ！",
+        "Run, Anyway."
+      ],
+      "animeCandidates": [
+        "Even the Student Council Has Its Holes!",
+        "Seitokai ni mo Ana wa Aru!",
+        "生徒会にも穴はある！",
+        "There Is Also a Hole in the Student Organization!"
+      ],
+      "artistCandidates": [
+        "360",
+        "Sangatsu no Phantasia",
+        "三月のパンタシア",
+        "5WmX340gDNLIAyUcg4MzWN",
+        "1097659633",
+        "10665133",
+        "UChmAdYjOdnnrSA2kBMKdoYw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27911",
+      "anime": "A Tale of the Secret Saint",
+      "song": "Flare of Soul",
+      "artist": "Kaya",
+      "artistDisplay": "Kaya",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/7KRg2Gw4oWB1gumJBZQnh8",
+      "apple": "https://geo.music.apple.com/album/6816815051?i=6816815053&at=1001l384j&ct=website-a-tale-of-the-secret-saint-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/2afa92f0e75be1a945178c2c6f4fd4b22fd69301@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/a-tale-of-the-secret-saint-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Flare of Soul"
+      ],
+      "animeCandidates": [
+        "A Tale of the Secret Saint",
+        "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+        "A Tale of the Great Saint",
+        "The Reincarnated Great Saint Hides That She's a Saint",
+        "転生した大聖女は、聖女であることをひた隠す"
+      ],
+      "artistCandidates": [
+        "18892",
+        "Kaya",
+        "花耶",
+        "2G4wPei743AzBOILB49bgK",
+        "1603783766",
+        "392248501",
+        "UCd3kwxPbvd98H5JdV4Hoygw",
+        "25505",
+        "Hakuhodo DY Music & Pictures [Showgate] Channel",
+        "博報堂DY ミュージック&ピクチャーズ【Showgate】ch",
+        "UC6klcAmXIQmfAiRVyqPO--Q"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27950",
+      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "song": "Mada Uso ni Naranai",
+      "artist": "Reini",
+      "artistDisplay": "Reini",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
+      "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/54b260fc0380de62dd13287fe93e292832fe21fa@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mada Uso ni Naranai",
+        "まだ嘘にならない"
+      ],
+      "animeCandidates": [
+        "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+        "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+        "どうも、好きな人に惚れ薬を依頼された魔女です。",
+        "I'm a Witch Who's Crush Requested a Love Potion",
+        "Horemajo",
+        "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!"
+      ],
+      "artistCandidates": [
+        "24219",
+        "Reini",
+        "レイニ",
+        "1KExYvDuSlZMhkM6mLzjM6",
+        "1752611254",
+        "271898872",
+        "UC2PTQOPrZautcQGly-U6Uqw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27900",
+      "anime": "Black Clover 2nd Season",
+      "song": "Kienai Riyuu",
+      "artist": "WANIMA",
+      "artistDisplay": "WANIMA",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/1kAjMWyq8IBfh5JMhUX4Zx",
+      "apple": "https://geo.music.apple.com/album/6812683549?i=6812683552&at=1001l384j&ct=website-black-clover-2nd-season-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/black-clover-2nd-season-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kienai Riyuu",
+        "消えない理由"
+      ],
+      "animeCandidates": [
+        "Black Clover 2nd Season",
+        "ブラッククローバー 2nd season",
+        "Black Clover Season 2"
+      ],
+      "artistCandidates": [
+        "1774",
+        "WANIMA",
+        "6YqdtpUutxodni6lUD4stM",
+        "936535085",
+        "8554024",
+        "UC_SxYlf03VsYYBJTXTZj7kw",
+        "25502",
+        "TV Tokyo Anime",
+        "テレ東アニメ",
+        "UC0OXPEQRKArB_EVyFMwDbAQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28148",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "The Streets Are Long-Ass Gutters",
+      "artist": "Paul Leonard-Morgan",
+      "artistDisplay": "Paul Leonard-Morgan",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 7)",
+      "episodes": [
+        "7"
+      ],
+      "spotify": "https://open.spotify.com/track/6ONXD8pTP2XGNvCtwSKjsv",
+      "apple": "https://geo.music.apple.com/album/1544457960?i=1544457965&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-7&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-7-the-streets-are-long-ass-gutters",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "The Streets Are Long-Ass Gutters"
+      ],
+      "animeCandidates": [
+        "Cyberpunk: Edgerunners 2",
+        "サイバーパンク エッジランナーズ2",
+        "Cyberpunk Edgerunners 2"
+      ],
+      "artistCandidates": [
+        "13002",
+        "Paul Leonard-Morgan",
+        "0360rTDeUjEyBXaz2Ki00a",
+        "264822913",
+        "464569",
+        "UCTq0xhLkoXLlWD58eK4sqlQ"
+      ]
     }
   ],
   "platformSamples": [
@@ -5463,14 +5488,6 @@
       "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music"
     },
     {
-      "id": "28074",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Onogami",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/3MZtGZ6btTkifywl6aPPUe",
-      "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music"
-    },
-    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
@@ -5479,12 +5496,12 @@
       "apple": "https://music.apple.com/nz/album/6810484114?i=6810484116&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-op&app=music"
     },
     {
-      "id": "28272",
-      "anime": "Horror Collector",
-      "song": "Kageboushi",
+      "id": "28074",
+      "anime": "Dragon Ball Super: Beerus",
+      "song": "Onogami",
       "kind": "OP",
-      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
-      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music"
+      "spotify": "https://open.spotify.com/track/3MZtGZ6btTkifywl6aPPUe",
+      "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music"
     },
     {
       "id": "28084",
@@ -5493,14 +5510,6 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/6SN1inZu149TLU3e8Xp2a0",
       "apple": "https://geo.music.apple.com/album/6819121866?i=6819121868&at=1001l384j&ct=website-the-ramparts-of-ice-season-2-op&app=music"
-    },
-    {
-      "id": "28076",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Kanpeki no Peki",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/0rEmGrzWPhMd41cLn89sza",
-      "apple": "https://geo.music.apple.com/album/6817167001?i=6817167002&at=1001l384j&ct=website-dragon-ball-super-beerus-ed&app=music"
     },
     {
       "id": "27992",
@@ -5517,14 +5526,6 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/5olE0a1gwfOdU8umbRgPSo",
       "apple": "https://geo.music.apple.com/album/6813318544?i=6813320397&at=1001l384j&ct=website-blue-box-season-2-op&app=music"
-    },
-    {
-      "id": "28080",
-      "anime": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "song": "Ember Torch",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/2e5c6M6EEBXb7usGUC81g3",
-      "apple": "https://geo.music.apple.com/album/6815636614?i=6815636619&at=1001l384j&ct=website-the-laid-off-cheat-granting-m-op&app=music"
     },
     {
       "id": "27958",
@@ -5607,22 +5608,6 @@
       "apple": "https://geo.music.apple.com/album/6817182235?i=6817182238&at=1001l384j&ct=website-the-laid-off-cheat-granting-m-ed&app=music"
     },
     {
-      "id": "28082",
-      "anime": "Magic Knight Rayearth (2026)",
-      "song": "Otome no Tsurugi",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/0EFmTwjsSouWxuWpSpnbjh",
-      "apple": "https://geo.music.apple.com/album/6819144157?i=6819144158&at=1001l384j&ct=website-magic-knight-rayearth-2026-op1&app=music"
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
-      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music"
-    },
-    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -5631,12 +5616,12 @@
       "apple": "https://geo.music.apple.com/album/6810983447?i=6810983457&at=1001l384j&ct=website-blue-box-season-2-ed&app=music"
     },
     {
-      "id": "28271",
-      "anime": "A Wild Last Boss Appeared! Season 2",
-      "song": "Yurete Skirt",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
-      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music"
+      "id": "28272",
+      "anime": "Horror Collector",
+      "song": "Kageboushi",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/5EImHw5nygpAi74sucWv2N",
+      "apple": "https://geo.music.apple.com/album/6823516445?i=6823516446&at=1001l384j&ct=website-horror-collector-op&app=music"
     },
     {
       "id": "28147",
@@ -5653,6 +5638,46 @@
       "kind": "IN",
       "spotify": "https://open.spotify.com/track/6YWKvhv8AmcLaC6BViYyFU",
       "apple": "https://geo.music.apple.com/album/1707392050?i=1707392508&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-4&app=music"
+    },
+    {
+      "id": "27918",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Kaze no Naka wa Hashirukkyanai!",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/2GDIKOnevhJRqw5m9glYEG",
+      "apple": "https://geo.music.apple.com/album/6833426443?i=6833426625&at=1001l384j&ct=website-even-the-student-council-has-op&app=music"
+    },
+    {
+      "id": "27911",
+      "anime": "A Tale of the Secret Saint",
+      "song": "Flare of Soul",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/7KRg2Gw4oWB1gumJBZQnh8",
+      "apple": "https://geo.music.apple.com/album/6816815051?i=6816815053&at=1001l384j&ct=website-a-tale-of-the-secret-saint-op&app=music"
+    },
+    {
+      "id": "27950",
+      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "song": "Mada Uso ni Naranai",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
+      "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music"
+    },
+    {
+      "id": "27900",
+      "anime": "Black Clover 2nd Season",
+      "song": "Kienai Riyuu",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/1kAjMWyq8IBfh5JMhUX4Zx",
+      "apple": "https://geo.music.apple.com/album/6812683549?i=6812683552&at=1001l384j&ct=website-black-clover-2nd-season-op&app=music"
+    },
+    {
+      "id": "28148",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "The Streets Are Long-Ass Gutters",
+      "kind": "IN",
+      "spotify": "https://open.spotify.com/track/6ONXD8pTP2XGNvCtwSKjsv",
+      "apple": "https://geo.music.apple.com/album/1544457960?i=1544457965&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-7&app=music"
     }
   ]
 }
