@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 257,
+  "resultCount": 258,
   "animeThemesChecked": 160,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 36,
   "algoliaResponses": 17,
   "hitArrays": 34,
-  "rawHits": 257,
-  "uniqueHits": 257,
-  "normalized": 257,
+  "rawHits": 258,
+  "uniqueHits": 258,
+  "normalized": 258,
   "withSpotify": 227,
   "withApple": 229,
   "withDetailUrl": 230,
   "resolvedSpotify": 227,
-  "recordThumbnails": 257,
+  "recordThumbnails": 258,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -83,6 +83,69 @@
         "960568308",
         "77044752",
         "UC84Rm0a3gimYXPtqp5O_JRw"
+      ]
+    },
+    {
+      "id": "us_3494",
+      "anime": "The Ramparts of Ice Season 2",
+      "song": "Original Soundtrack",
+      "artist": "Kanade Sakuma",
+      "artistDisplay": "Kanade Sakuma & Natsumi Tabuchi",
+      "artistDisplayCount": 2,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "The Ramparts of Ice Season 2",
+        "Koori no Jouheki 2nd Season",
+        "氷の城壁 第2期"
+      ],
+      "artistCandidates": [
+        "8703",
+        "Kanade Sakuma",
+        "佐久間奏",
+        "1585074655",
+        "53GIPMibR7O2ak0XyKzuiC",
+        "8696",
+        "Natsumi Tabuchi",
+        "田渕夏海",
+        "1002271228",
+        "69iWHDSfFZVhJNE9aU4Okd",
+        "0PColEx87RduueoSfuznTj",
+        "71053592"
       ]
     },
     {
@@ -258,7 +321,6 @@
         "label",
         "short_link",
         "products",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
@@ -284,66 +346,6 @@
         "52711252",
         "UCssoAGLly9DaABecIZoht_g"
       ]
-    },
-    {
-      "id": "28358",
-      "anime": "Fool Night",
-      "song": "Iki",
-      "artist": "Nowlu",
-      "artistDisplay": "Nowlu",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
-      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Iki",
-        "息"
-      ],
-      "animeCandidates": [
-        "Fool Night",
-        "フールナイト"
-      ],
-      "artistCandidates": [
-        "12154",
-        "Nowlu",
-        "0TAhk9VlgZqLcM4wn5nUpO",
-        "1616530162",
-        "164981917",
-        "UCXletLKBp8lJsi7KpItRMNQ"
-      ]
     }
   ],
   "errors": [],
@@ -357,6 +359,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/71gzlnBITLPUaKRzMPNyKJAPUHVxWdB9d7CnLKhV@2xl.jpg"
+    },
+    {
+      "id": "us_3494",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LoM7[Yo~%fMy?wNGM{oJxuWBV@of",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg"
     },
     {
       "id": "28367",
@@ -457,26 +469,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/b78bf209dca7474c0e429e19c89b314e025859fd@2xl.jpg"
-    },
-    {
-      "id": "28045",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/e81c08137c426d629cfb6f95cf4ddffef13a1eea.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LACidd^-bL^,5a?d_2D*%MMwIn%1",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/e81c08137c426d629cfb6f95cf4ddffef13a1eea@2xl.jpg"
     }
   ],
-  "expectedHits": 257,
+  "expectedHits": 258,
   "expectedPages": 17,
   "receivedPages": 17,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -484,7 +486,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -492,7 +494,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -500,7 +502,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -508,7 +510,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -516,7 +518,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -524,7 +526,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -532,7 +534,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -540,7 +542,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -548,7 +550,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -556,7 +558,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -564,7 +566,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -572,7 +574,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -580,7 +582,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -588,7 +590,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -596,7 +598,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -604,7 +606,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -612,7 +614,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -620,7 +622,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -628,7 +630,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -636,7 +638,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -644,7 +646,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -652,7 +654,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -660,7 +662,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -668,7 +670,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -676,7 +678,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -684,7 +686,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -692,7 +694,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -700,7 +702,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -708,7 +710,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -716,7 +718,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -724,7 +726,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -732,15 +734,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 257,
+      "nbHits": 258,
       "hitsPerPage": 16,
       "nbPages": 17,
-      "count": 1
+      "count": 2
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28728,
+      "nbHits": 28769,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -808,6 +810,69 @@
         "960568308",
         "77044752",
         "UC84Rm0a3gimYXPtqp5O_JRw"
+      ]
+    },
+    {
+      "id": "us_3494",
+      "anime": "The Ramparts of Ice Season 2",
+      "song": "Original Soundtrack",
+      "artist": "Kanade Sakuma",
+      "artistDisplay": "Kanade Sakuma & Natsumi Tabuchi",
+      "artistDisplayCount": 2,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "The Ramparts of Ice Season 2",
+        "Koori no Jouheki 2nd Season",
+        "氷の城壁 第2期"
+      ],
+      "artistCandidates": [
+        "8703",
+        "Kanade Sakuma",
+        "佐久間奏",
+        "1585074655",
+        "53GIPMibR7O2ak0XyKzuiC",
+        "8696",
+        "Natsumi Tabuchi",
+        "田渕夏海",
+        "1002271228",
+        "69iWHDSfFZVhJNE9aU4Okd",
+        "0PColEx87RduueoSfuznTj",
+        "71053592"
       ]
     },
     {
@@ -985,7 +1050,6 @@
         "label",
         "short_link",
         "products",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
@@ -2632,71 +2696,6 @@
         "464569",
         "UCTq0xhLkoXLlWD58eK4sqlQ"
       ]
-    },
-    {
-      "id": "28050",
-      "anime": "Ranma ½ (2024) 3rd Season",
-      "song": "Kawaikunai",
-      "artist": "Yuika",
-      "artistDisplay": "Yuika",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6zYZuhJGcWzeQYWuWneYFd",
-      "apple": "https://geo.music.apple.com/album/6817307142?i=6817307148&at=1001l384j&ct=website-ranma-2024-3rd-season-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a2882c2e2a6cf9abceaf940b0ef91280980a4d05@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ranma-2024-3rd-season-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kawaikunai",
-        "かわいくない"
-      ],
-      "animeCandidates": [
-        "Ranma ½ (2024) 3rd Season",
-        "Ranma 1/2 (2024) 3rd Season",
-        "らんま1/2 第3期",
-        "Ranma ½ (2024) Season 3"
-      ],
-      "artistCandidates": [
-        "14137",
-        "Yuika",
-        "『ユイカ』",
-        "2EqaSEa0WkE59Aca9iXSYj",
-        "1572481482",
-        "1591235",
-        "UCxUDDDb_0-okM1Bj9A7iV7g"
-      ],
-      "animethemesVideo": null
     }
   ],
   "sourceMetadataSamples": [
@@ -3687,7 +3686,6 @@
         "label",
         "short_link",
         "products",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
