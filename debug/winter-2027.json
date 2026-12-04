@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 65,
+  "resultCount": 67,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 12,
   "algoliaResponses": 5,
   "hitArrays": 10,
-  "rawHits": 65,
-  "uniqueHits": 65,
-  "normalized": 65,
+  "rawHits": 67,
+  "uniqueHits": 67,
+  "normalized": 67,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 65,
+  "recordThumbnails": 67,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -371,6 +371,26 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/ff5e466f703baf23749fcfd400bb9fc282c93851@2xl.jpg"
     },
     {
+      "id": "us_3481",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LCCjz_LN00?HMd-qKOEfMdI:%Mso",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg"
+    },
+    {
+      "id": "us_3485",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/55d3da63257af54ccff34bf7bf03d1ff453e80e4.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LNK_tTI8009F~qs+S5Rjk9tlIAV@",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/55d3da63257af54ccff34bf7bf03d1ff453e80e4@2xl.jpg"
+    },
+    {
       "id": "us_3456",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/3a65729cb1f5b3936fb1b701b6fa01786c66552d.jpg",
@@ -419,36 +439,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg"
-    },
-    {
-      "id": "27894",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L6P%O%~qIT%M_3afRjRje.ofayWB",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf@2xl.jpeg"
-    },
-    {
-      "id": "28075",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/9002c8857d927eda5b925958cfd75d5176e38685.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LCH{.?oy01-o00Rk~BIVD*kC~VxZ",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/9002c8857d927eda5b925958cfd75d5176e38685@2xl.jpeg"
     }
   ],
-  "expectedHits": 65,
+  "expectedHits": 67,
   "expectedPages": 5,
   "receivedPages": 5,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 65,
+      "nbHits": 67,
       "hitsPerPage": 16,
       "nbPages": 5,
       "count": 16
@@ -456,7 +456,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28716,
+      "nbHits": 28728,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -464,7 +464,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 65,
+      "nbHits": 67,
       "hitsPerPage": 16,
       "nbPages": 5,
       "count": 16
@@ -472,7 +472,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28716,
+      "nbHits": 28728,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -480,7 +480,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 65,
+      "nbHits": 67,
       "hitsPerPage": 16,
       "nbPages": 5,
       "count": 16
@@ -488,7 +488,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28716,
+      "nbHits": 28728,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -496,7 +496,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 65,
+      "nbHits": 67,
       "hitsPerPage": 16,
       "nbPages": 5,
       "count": 16
@@ -504,7 +504,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28716,
+      "nbHits": 28728,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -512,15 +512,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 65,
+      "nbHits": 67,
       "hitsPerPage": 16,
       "nbPages": 5,
-      "count": 1
+      "count": 3
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28716,
+      "nbHits": 28728,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -820,6 +820,121 @@
         "69128312",
         "UCXW81UHV3UeWUjVMr11ov2A",
         "UCcjpUrxD6_eT09KnzIg3U3A"
+      ]
+    },
+    {
+      "id": "us_3481",
+      "anime": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "song": "Zer0 Grav1ty",
+      "artist": "Midnight Grand Orchestra",
+      "artistDisplay": "Midnight Grand Orchestra & 「••••••-」",
+      "artistDisplayCount": 2,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Zer0 Grav1ty"
+      ],
+      "animeCandidates": [
+        "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+        "モンスターストライク メラ×デス 死神と僕の異常な恋"
+      ],
+      "artistCandidates": [
+        "16528",
+        "Midnight Grand Orchestra",
+        "60lgIOOISxGcxyjX4GJeii",
+        "1615949186",
+        "380142071",
+        "UCEkx8aE2yjitVQ-5lG-xhGQ",
+        "25963",
+        "「••••••-」"
+      ]
+    },
+    {
+      "id": "us_3485",
+      "anime": "Toratsugumi: Tsugumi Project",
+      "song": "SHIMA",
+      "artist": "Mili",
+      "artistDisplay": "Mili",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/55d3da63257af54ccff34bf7bf03d1ff453e80e4@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "SHIMA"
+      ],
+      "animeCandidates": [
+        "Toratsugumi: Tsugumi Project",
+        "虎鶫 -TSUGUMI PROJECT-"
+      ],
+      "artistCandidates": [
+        "667",
+        "Mili",
+        "0K05TDnN7xPwIHDOwD2YYs",
+        "906934266",
+        "1582076517",
+        "56563392",
+        "UC-wNqHVYS82PF4mkaQb0Alg"
       ]
     },
     {
@@ -1299,6 +1414,7 @@
         "display_artists",
         "label",
         "short_link",
+        "status",
         "tags",
         "other_link_ids",
         "unreleased",
@@ -2232,126 +2348,6 @@
         "6eKxIqJFpHhwwrxNp8whZN",
         "UCI9EaE7RNDo8xhE_wyyuvOg"
       ]
-    },
-    {
-      "id": "us_3425",
-      "anime": "Historie",
-      "song": "Masshiro",
-      "artist": "Yorushika",
-      "artistDisplay": "Yorushika",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4d03ba4595b367e8eeaa94690df4360e6b21eb60@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Masshiro",
-        "真っ白"
-      ],
-      "animeCandidates": [
-        "Historie",
-        "Historié",
-        "Historie The Animation",
-        "ヒストリエ"
-      ],
-      "artistCandidates": [
-        "3396",
-        "Yorushika",
-        "ヨルシカ",
-        "4UK2Lzi6fBfUi9rpDt6cik",
-        "1250709916",
-        "67898492",
-        "UCabLXblrQG4cO8F9qdd4Xsw"
-      ]
-    },
-    {
-      "id": "us_3438",
-      "anime": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-      "song": "Silhouette Letter",
-      "artist": "SERRA",
-      "artistDisplay": "SERRA",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/aaed21210504792c6e12d699e8d4b60f4577d609@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Silhouette Letter",
-        "シルエットレター"
-      ],
-      "animeCandidates": [
-        "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-        "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
-        "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
-        "When I Reincarnated as a Chubby Villainess, For Some Reason, I'm Being Relentlessly Pursued by the Final Boss Prince!"
-      ],
-      "artistCandidates": [
-        "13710",
-        "SERRA",
-        "1636432062",
-        "2I3vpxuhRNZU69R2kGbBOk",
-        "1654700092",
-        "1588228",
-        "UCScqqj97r99OVS3XzzMhyxw"
-      ]
     }
   ],
   "sourceMetadataSamples": [],
@@ -2703,6 +2699,7 @@
         "display_artists",
         "label",
         "short_link",
+        "status",
         "tags",
         "other_link_ids",
         "unreleased",
