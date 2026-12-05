@@ -23005,9 +23005,9 @@
     "kindLabel": "Ending",
     "episodes": [],
     "spotify": "https://open.spotify.com/track/5w8z1Rsxq78CGvKtZlgY3U",
-    "apple": "https://music.apple.com/nz/album/6839489816?i=6839490114&at=1001l384j&ct=website-witch-on-the-holy-night-ed&app=music",
+    "apple": "https://geo.music.apple.com/album/6839489816?i=6839490114&at=1001l384j&ct=website-witch-on-the-holy-night-ed&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/709549471307f24e20d8a81ceb4cde48acb192cc@2xl.jpg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/witch-on-the-holy-night-ending",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -23033,9 +23033,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
       "other_link_ids",
-      "web",
       "unreleased",
       "objectID"
     ],
@@ -23056,12 +23056,14 @@
       "4Mc3zbnQx4wRb0tYg7A8sG",
       "631665100",
       "184460",
+      "UCjlifcVO6r-V5RSh3eB1lLg",
       "7380",
       "Hideyuki Fukasawa",
       "深澤秀行",
       "3cDGDsZOLwD5aBLoX0GICu",
       "316744214",
-      "1648843"
+      "1648843",
+      "UCvPmnfjGL0HPmGJxqFm6FnQ"
     ],
     "animethemesVideo": null,
     "firstSeen": "2026-12-04T21:59:10.000Z"
@@ -23077,9 +23079,9 @@
     "kindLabel": "OST",
     "episodes": [],
     "spotify": "https://open.spotify.com/album/18Gln2mPY4JFfCJDjwW5sP",
-    "apple": "https://music.apple.com/nz/album/6839489816?at=1001l384j&ct=website-witch-on-the-holy-night-ost&app=music",
+    "apple": "https://geo.music.apple.com/album/6839489816?at=1001l384j&ct=website-witch-on-the-holy-night-ost&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/cc48e652ed8d83a693bb4b8fbc63e3f592496430@2xl.jpeg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/witch-on-the-holy-night-original-soundtrack",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -23105,8 +23107,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
-      "web",
+      "other_link_ids",
       "unreleased",
       "objectID"
     ],
@@ -23126,7 +23129,9 @@
       "Hideyuki Fukasawa",
       "深澤秀行",
       "3cDGDsZOLwD5aBLoX0GICu",
-      "316744214"
+      "316744214",
+      "1648843",
+      "UCvPmnfjGL0HPmGJxqFm6FnQ"
     ],
     "firstSeen": "2026-12-04T21:59:10.000Z"
   }

@@ -3,25 +3,84 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 75,
+  "resultCount": 79,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
-  "jsonResponses": 12,
+  "jsonResponses": 14,
   "algoliaResponses": 5,
   "hitArrays": 10,
-  "rawHits": 75,
-  "uniqueHits": 75,
-  "normalized": 75,
+  "rawHits": 79,
+  "uniqueHits": 79,
+  "normalized": 79,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 75,
+  "recordThumbnails": 79,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "us_3499",
+      "anime": "Kaketa Tsuki no Mercedes",
+      "song": "Vollmond",
+      "artist": "East of Eden",
+      "artistDisplay": "East of Eden",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b71237dfba5a4a5c0d9588e479bdc03fc22ab2f8@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Vollmond"
+      ],
+      "animeCandidates": [
+        "Kaketa Tsuki no Mercedes",
+        "Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei shita kedo Suteraresou nanode Dungeon wo Seiha suru",
+        "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat",
+        "欠けた月のメルセデス～吸血鬼の貴族に転生したけど捨てられそうなのでダンジョンを制覇する～"
+      ],
+      "artistCandidates": [
+        "23856",
+        "East of Eden",
+        "East Of Eden",
+        "3lvaevDiFzsr9cUrMV8HYn",
+        "1696602595",
+        "UCrGFuEGlsGSGtVmqlYlyDQg",
+        "107676"
+      ]
+    },
     {
       "id": "us_3473",
       "anime": "Marriagetoxin 2nd Season",
@@ -144,18 +203,18 @@
       ]
     },
     {
-      "id": "us_3491",
-      "anime": "Giant Ojousama",
-      "song": "Giant Heroine",
-      "artist": "Masayoshi Ooishi",
-      "artistDisplay": "Masayoshi Ooishi",
+      "id": "us_3498",
+      "anime": "Doraemon Movie 46: Nobita no Jouki Jikansha",
+      "song": "Heart no Oku Made Sageshite yo",
+      "artist": "back number",
+      "artistDisplay": "back number",
       "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
+      "kind": "TS",
+      "kindLabel": "Theme Song",
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5bcdb88f84dfe2af0095c4e26a16dfaf74f4eb6a@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -184,104 +243,32 @@
         "objectID"
       ],
       "titleCandidates": [
-        "Giant Heroine",
-        "ジャイアントヒロイン"
+        "Heart no Oku Made Sageshite yo",
+        "ハートの奥まで探してよ"
       ],
       "animeCandidates": [
-        "Giant Ojousama",
-        "ジャイアントお嬢様",
-        "Giant Ojosama"
+        "Doraemon Movie 46: Nobita no Jouki Jikansha",
+        "映画ドラえもん のび太の蒸気時間車",
+        "Doraemon Movie 46: Nobita's Steam-Powered Time Machine"
       ],
       "artistCandidates": [
-        "242",
-        "Masayoshi Ooishi",
-        "大石昌良",
-        "オーイシマサヨシ",
-        "Masayoshi Ohishi",
-        "Masayoshi Oishi",
-        "Oishi Masayoshi",
-        "2bHO4c0aYykqvNB1dF9MFT",
-        "2NmgIfLAFl1DD1FZOY4YqC",
-        "0tLEG5ldusAX0SQm6enMYQ",
-        "17gTKeyevi8Qb08pNaesby",
-        "283505569",
-        "908870855",
-        "2DCpkbmYB8FVjI0n15MdSR",
-        "5fuEw5UqrTkW8hVAbBClv2",
-        "6490211"
+        "26014",
+        "back number"
       ]
     },
     {
-      "id": "us_3477",
-      "anime": "Isekai Douraku ni Akitara",
-      "song": "G・U・M",
-      "artist": "BREIMEN",
-      "artistDisplay": "BREIMEN",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/d47e08b8cef4ab2d6165c042e5f685e36cfd4210@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "G・U・M",
-        "GUM"
-      ],
-      "animeCandidates": [
-        "Isekai Douraku ni Akitara",
-        "異世界道楽に飽きたら",
-        "Living It Up in Another World Until I Get Bored"
-      ],
-      "artistCandidates": [
-        "16847",
-        "BREIMEN",
-        "3SasVdv6zvCEY29rst8PBU",
-        "1492198924",
-        "83095462",
-        "UCyEI0vXqS0zmHSdyYYBS79g"
-      ]
-    },
-    {
-      "id": "us_3480",
-      "anime": "Spice and Wolf: Merchant Meets the Wise Wolf Season 2",
-      "song": "Sharin",
-      "artist": "Laura day romance",
-      "artistDisplay": "Laura day romance",
+      "id": "us_3500",
+      "anime": "Kaketa Tsuki no Mercedes",
+      "song": "Tsuki no Uragawa",
+      "artist": "yanaginagi",
+      "artistDisplay": "yanaginagi",
       "artistDisplayCount": 1,
       "kind": "ED",
       "kindLabel": "Ending",
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7920260aa8008e0f6ef6fcb83ece47b791ed3e5e@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b71237dfba5a4a5c0d9588e479bdc03fc22ab2f8@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -310,26 +297,44 @@
         "objectID"
       ],
       "titleCandidates": [
-        "Sharin",
-        "車輪"
+        "Tsuki no Uragawa",
+        "月の裏側"
       ],
       "animeCandidates": [
-        "Spice and Wolf: Merchant Meets the Wise Wolf Season 2",
-        "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
-        "狼と香辛料 MERCHANT MEETS THE WISE WOLF 第2期"
+        "Kaketa Tsuki no Mercedes",
+        "Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei shita kedo Suteraresou nanode Dungeon wo Seiha suru",
+        "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat",
+        "欠けた月のメルセデス～吸血鬼の貴族に転生したけど捨てられそうなのでダンジョンを制覇する～"
       ],
       "artistCandidates": [
-        "17468",
-        "Laura day romance",
-        "19RZk1SGPSL1DChYdDQYl1",
-        "1303389435",
-        "53164022",
-        "UCFrg0aEn8dsLCzYGVSZkT1Q"
+        "1294",
+        "yanaginagi",
+        "Nagi Yanagi",
+        "Yanagi Nagi",
+        "やなぎなぎ",
+        "15MlyDyZofFYpLb5MrLKVo",
+        "455141734",
+        "0BnVB6525gvBZKJAJl0NMY",
+        "51293312",
+        "14867047",
+        "13589695",
+        "UCXvIaHuBh0mMachhMyJMMlA",
+        "0pgxn59p4IBT3K6yBHgl4J"
       ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "us_3499",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/b71237dfba5a4a5c0d9588e479bdc03fc22ab2f8.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LYDKcR%1t-Vr.Txatkt7R5jEs:WB",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/b71237dfba5a4a5c0d9588e479bdc03fc22ab2f8@2xl.jpg"
+    },
     {
       "id": "us_3473",
       "thumbnailType": "string",
@@ -349,6 +354,26 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/c2033b6f4452a96b7e37b8cffda67e0ff26f3376@2xl.jpg"
+    },
+    {
+      "id": "us_3498",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LEL|GD}}%Ov~x]HsRkyBxnTfE0s:",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f@2xl.jpg"
+    },
+    {
+      "id": "us_3500",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/b71237dfba5a4a5c0d9588e479bdc03fc22ab2f8.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LYDKcR%1t-Vr.Txatkt7R5jEs:WB",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/b71237dfba5a4a5c0d9588e479bdc03fc22ab2f8@2xl.jpg"
     },
     {
       "id": "us_3491",
@@ -419,46 +444,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg"
-    },
-    {
-      "id": "us_3489",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/2b8e2f202bdf88a94217f3b377f620bc18608051.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L5RoHnUb0S.75G{[00vjY;=~0{Ha",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/2b8e2f202bdf88a94217f3b377f620bc18608051@2xl.jpg"
-    },
-    {
-      "id": "us_3488",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/2b8e2f202bdf88a94217f3b377f620bc18608051.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L5RoHnUb0S.75G{[00vjY;=~0{Ha",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/2b8e2f202bdf88a94217f3b377f620bc18608051@2xl.jpg"
-    },
-    {
-      "id": "us_3487",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/aafc5c86852f06062544f25950a991eb75ef5c0e.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LSP5+d+QPESfI^ixR8RjTXk:Rjjq",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/aafc5c86852f06062544f25950a991eb75ef5c0e@2xl.jpg"
     }
   ],
-  "expectedHits": 75,
+  "expectedHits": 79,
   "expectedPages": 5,
   "receivedPages": 5,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 75,
+      "nbHits": 79,
       "hitsPerPage": 16,
       "nbPages": 5,
       "count": 16
@@ -466,7 +461,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28772,
+      "nbHits": 28779,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -474,7 +469,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 75,
+      "nbHits": 79,
       "hitsPerPage": 16,
       "nbPages": 5,
       "count": 16
@@ -482,7 +477,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28772,
+      "nbHits": 28779,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -490,7 +485,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 75,
+      "nbHits": 79,
       "hitsPerPage": 16,
       "nbPages": 5,
       "count": 16
@@ -498,7 +493,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28772,
+      "nbHits": 28779,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -506,7 +501,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 75,
+      "nbHits": 79,
       "hitsPerPage": 16,
       "nbPages": 5,
       "count": 16
@@ -514,7 +509,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28772,
+      "nbHits": 28779,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -522,21 +517,80 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 75,
+      "nbHits": 79,
       "hitsPerPage": 16,
       "nbPages": 5,
-      "count": 11
+      "count": 15
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28772,
+      "nbHits": 28779,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "us_3499",
+      "anime": "Kaketa Tsuki no Mercedes",
+      "song": "Vollmond",
+      "artist": "East of Eden",
+      "artistDisplay": "East of Eden",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b71237dfba5a4a5c0d9588e479bdc03fc22ab2f8@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Vollmond"
+      ],
+      "animeCandidates": [
+        "Kaketa Tsuki no Mercedes",
+        "Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei shita kedo Suteraresou nanode Dungeon wo Seiha suru",
+        "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat",
+        "欠けた月のメルセデス～吸血鬼の貴族に転生したけど捨てられそうなのでダンジョンを制覇する～"
+      ],
+      "artistCandidates": [
+        "23856",
+        "East of Eden",
+        "East Of Eden",
+        "3lvaevDiFzsr9cUrMV8HYn",
+        "1696602595",
+        "UCrGFuEGlsGSGtVmqlYlyDQg",
+        "107676"
+      ]
+    },
     {
       "id": "us_3473",
       "anime": "Marriagetoxin 2nd Season",
@@ -656,6 +710,126 @@
         "338161170",
         "7951442",
         "UCKax69FSPtSFMpYHBQVzqxg"
+      ]
+    },
+    {
+      "id": "us_3498",
+      "anime": "Doraemon Movie 46: Nobita no Jouki Jikansha",
+      "song": "Heart no Oku Made Sageshite yo",
+      "artist": "back number",
+      "artistDisplay": "back number",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Heart no Oku Made Sageshite yo",
+        "ハートの奥まで探してよ"
+      ],
+      "animeCandidates": [
+        "Doraemon Movie 46: Nobita no Jouki Jikansha",
+        "映画ドラえもん のび太の蒸気時間車",
+        "Doraemon Movie 46: Nobita's Steam-Powered Time Machine"
+      ],
+      "artistCandidates": [
+        "26014",
+        "back number"
+      ]
+    },
+    {
+      "id": "us_3500",
+      "anime": "Kaketa Tsuki no Mercedes",
+      "song": "Tsuki no Uragawa",
+      "artist": "yanaginagi",
+      "artistDisplay": "yanaginagi",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b71237dfba5a4a5c0d9588e479bdc03fc22ab2f8@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Tsuki no Uragawa",
+        "月の裏側"
+      ],
+      "animeCandidates": [
+        "Kaketa Tsuki no Mercedes",
+        "Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei shita kedo Suteraresou nanode Dungeon wo Seiha suru",
+        "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat",
+        "欠けた月のメルセデス～吸血鬼の貴族に転生したけど捨てられそうなのでダンジョンを制覇する～"
+      ],
+      "artistCandidates": [
+        "1294",
+        "yanaginagi",
+        "Nagi Yanagi",
+        "Yanagi Nagi",
+        "やなぎなぎ",
+        "15MlyDyZofFYpLb5MrLKVo",
+        "455141734",
+        "0BnVB6525gvBZKJAJl0NMY",
+        "51293312",
+        "14867047",
+        "13589695",
+        "UCXvIaHuBh0mMachhMyJMMlA",
+        "0pgxn59p4IBT3K6yBHgl4J"
       ]
     },
     {
@@ -1359,12 +1533,12 @@
       ]
     },
     {
-      "id": "us_3492",
+      "id": "us_3497",
       "anime": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
-      "song": "PULLME!",
-      "artist": "INE",
-      "artistDisplay": "INE & KAF",
-      "artistDisplayCount": 2,
+      "song": "Sekai wa Ore wo Yasumasenai",
+      "artist": "Crazy Ken Band",
+      "artistDisplay": "Crazy Ken Band",
+      "artistDisplayCount": 1,
       "kind": "OP",
       "kindLabel": "Opening",
       "episodes": [],
@@ -1399,9 +1573,8 @@
         "objectID"
       ],
       "titleCandidates": [
-        "PULLME!",
-        "プルミー！",
-        "PULL ME!"
+        "Sekai wa Ore wo Yasumasenai",
+        "世界は俺を休ませない"
       ],
       "animeCandidates": [
         "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
@@ -1411,19 +1584,13 @@
         "The Diary of a Sage Around 40 Living in Another World"
       ],
       "artistCandidates": [
-        "25969",
-        "INE",
-        "伊根",
-        "4004",
-        "KAF",
-        "花譜",
-        "2c32JruIkUyfdycHmhIph4",
-        "1503255391",
-        "5mXY04xvGDM4lvJuxeend9",
-        "12953519",
-        "150992792",
-        "1266706428",
-        "UCEXco8mY5FNYsZA-uM2i3Zw"
+        "3280",
+        "Crazy Ken Band",
+        "クレイジーケンバンド",
+        "5kIOu0jisbh3SI7gT6rgq2",
+        "74461746",
+        "4896434",
+        "UCiBI0g12TR1LTaLC1gHVDtA"
       ]
     },
     {
@@ -1539,6 +1706,72 @@
         "1692959996",
         "3283321",
         "UCgiM3HHzi11I7dodoW-uCWg"
+      ]
+    },
+    {
+      "id": "us_3492",
+      "anime": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+      "song": "PULLME!",
+      "artist": "INE",
+      "artistDisplay": "INE & KAF",
+      "artistDisplayCount": 2,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8340d04a934f440e39ab67afad73ae5a21957212@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "PULLME!",
+        "プルミー！",
+        "PULL ME!"
+      ],
+      "animeCandidates": [
+        "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+        "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+        "Gacha Girls Corps"
+      ],
+      "artistCandidates": [
+        "25969",
+        "INE",
+        "伊根",
+        "4004",
+        "KAF",
+        "花譜",
+        "2c32JruIkUyfdycHmhIph4",
+        "1503255391",
+        "5mXY04xvGDM4lvJuxeend9",
+        "12953519",
+        "150992792",
+        "1266706428",
+        "UCEXco8mY5FNYsZA-uM2i3Zw"
       ]
     },
     {
@@ -2109,237 +2342,6 @@
         "1018809796",
         "245807",
         "UC4xtxqUVx3NkNRzX5y23wOQ"
-      ]
-    },
-    {
-      "id": "us_3453",
-      "anime": "Medaka Kuroiwa is Impervious to My Charms Season 2",
-      "song": "Hatsukoi no Distortion",
-      "artist": "Straight Angeli",
-      "artistDisplay": "Straight Angeli",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/de4175cee9755c0335c591184ef62156639d681c@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Hatsukoi no Distortion",
-        "初恋のディストーション"
-      ],
-      "animeCandidates": [
-        "Medaka Kuroiwa is Impervious to My Charms Season 2",
-        "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
-        "Medakawa",
-        "My Charms Are Wasted On Kuroiwa Medaka",
-        "Kuroiwa Medaka is Proof Against My Cuteness.",
-        "黒岩メダカに私の可愛いが通じない Season2"
-      ],
-      "artistCandidates": [
-        "25880",
-        "Straight Angeli"
-      ]
-    },
-    {
-      "id": "us_3452",
-      "anime": "Medaka Kuroiwa is Impervious to My Charms Season 2",
-      "song": "Mechachuu!!",
-      "artist": "HIMEHINA",
-      "artistDisplay": "HIMEHINA",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/de4175cee9755c0335c591184ef62156639d681c@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Mechachuu!!",
-        "メチャチュウ!!"
-      ],
-      "animeCandidates": [
-        "Medaka Kuroiwa is Impervious to My Charms Season 2",
-        "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
-        "Medakawa",
-        "My Charms Are Wasted On Kuroiwa Medaka",
-        "Kuroiwa Medaka is Proof Against My Cuteness.",
-        "黒岩メダカに私の可愛いが通じない Season2"
-      ],
-      "artistCandidates": [
-        "919",
-        "HIMEHINA",
-        "5OBmR4AY53SS26qHZ4uwnq",
-        "1448678212",
-        "270016322",
-        "UCefpxej6z5EbIjMKrCgXE9w"
-      ]
-    },
-    {
-      "id": "us_3451",
-      "anime": "Isekai Douraku ni Akitara",
-      "song": "Yorimichi Sketch",
-      "artist": "Sumina Maruyama",
-      "artistDisplay": "Sumina Maruyama",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/d47e08b8cef4ab2d6165c042e5f685e36cfd4210@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Yorimichi Sketch",
-        "寄り道スケッチ"
-      ],
-      "animeCandidates": [
-        "Isekai Douraku ni Akitara",
-        "異世界道楽に飽きたら",
-        "Living It Up in Another World Until I Get Bored"
-      ],
-      "artistCandidates": [
-        "25879",
-        "Sumina Maruyama",
-        "丸山純奈"
-      ]
-    },
-    {
-      "id": "us_3450",
-      "anime": "Mobile Suit Gundam SEED Freedom Zero",
-      "song": "Yuugure o Matsu Nostalgia",
-      "artist": "See-Saw",
-      "artistDisplay": "See-Saw",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/c2033b6f4452a96b7e37b8cffda67e0ff26f3376@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Yuugure o Matsu Nostalgia",
-        "夕暮れを待つノスタルジア"
-      ],
-      "animeCandidates": [
-        "Mobile Suit Gundam SEED Freedom Zero",
-        "Kidou Senshi Gundam SEED Freedom Zero",
-        "機動戦士ガンダムSEED FREEDOM ZERO"
-      ],
-      "artistCandidates": [
-        "2226",
-        "See-Saw",
-        "7FVrkZcfwIc1ZwlQPatdUw",
-        "208184379",
-        "1844",
-        "UCCyxDuwr6apPTRCYLfnVlNA"
       ]
     }
   ],
