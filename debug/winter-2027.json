@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 79,
+  "resultCount": 81,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 14,
-  "algoliaResponses": 5,
-  "hitArrays": 10,
-  "rawHits": 79,
-  "uniqueHits": 79,
-  "normalized": 79,
+  "algoliaResponses": 6,
+  "hitArrays": 12,
+  "rawHits": 81,
+  "uniqueHits": 81,
+  "normalized": 81,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 79,
+  "recordThumbnails": 81,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -386,6 +386,26 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/5bcdb88f84dfe2af0095c4e26a16dfaf74f4eb6a@2xl.jpg"
     },
     {
+      "id": "us_3502",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/b1ddb9047f473faa0665710ba4c3added9278809.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LVLq66=^T0Oru6s~V[RqO[xsRjRn",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/b1ddb9047f473faa0665710ba4c3added9278809@2xl.jpg"
+    },
+    {
+      "id": "us_3501",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/b1ddb9047f473faa0665710ba4c3added9278809.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LVLq66=^T0Oru6s~V[RqO[xsRjRn",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/b1ddb9047f473faa0665710ba4c3added9278809@2xl.jpg"
+    },
+    {
       "id": "us_3477",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/d47e08b8cef4ab2d6165c042e5f685e36cfd4210.jpg",
@@ -424,44 +444,24 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/ff5e466f703baf23749fcfd400bb9fc282c93851@2xl.jpg"
-    },
-    {
-      "id": "us_3490",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/68aa4728af1bf62a0d370958c314fd5ac4ca073f.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LSIXw4.ncYK5~Wv2xttRM_VsRPM|",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/68aa4728af1bf62a0d370958c314fd5ac4ca073f@2xl.jpg"
-    },
-    {
-      "id": "us_3481",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LCCjz_LN00?HMd-qKOEfMdI:%Mso",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg"
     }
   ],
-  "expectedHits": 79,
-  "expectedPages": 5,
-  "receivedPages": 5,
+  "expectedHits": 81,
+  "expectedPages": 6,
+  "receivedPages": 6,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 79,
+      "nbHits": 81,
       "hitsPerPage": 16,
-      "nbPages": 5,
+      "nbPages": 6,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28779,
+      "nbHits": 28782,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -469,15 +469,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 79,
+      "nbHits": 81,
       "hitsPerPage": 16,
-      "nbPages": 5,
+      "nbPages": 6,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28779,
+      "nbHits": 28782,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -485,15 +485,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 79,
+      "nbHits": 81,
       "hitsPerPage": 16,
-      "nbPages": 5,
+      "nbPages": 6,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28779,
+      "nbHits": 28782,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -501,15 +501,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 79,
+      "nbHits": 81,
       "hitsPerPage": 16,
-      "nbPages": 5,
+      "nbPages": 6,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28779,
+      "nbHits": 28782,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -517,15 +517,31 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 79,
+      "nbHits": 81,
       "hitsPerPage": 16,
-      "nbPages": 5,
-      "count": 15
+      "nbPages": 6,
+      "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28779,
+      "nbHits": 28782,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 5,
+      "nbHits": 81,
+      "hitsPerPage": 16,
+      "nbPages": 6,
+      "count": 1
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 28782,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -898,6 +914,124 @@
         "2DCpkbmYB8FVjI0n15MdSR",
         "5fuEw5UqrTkW8hVAbBClv2",
         "6490211"
+      ]
+    },
+    {
+      "id": "us_3502",
+      "anime": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+      "song": "Akai Hood ni Goyoujin",
+      "artist": "SAK",
+      "artistDisplay": "SAK",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b1ddb9047f473faa0665710ba4c3added9278809@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Akai Hood ni Goyoujin",
+        "赤いフードにご用心"
+      ],
+      "animeCandidates": [
+        "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+        "赤ずきん、旅の途中で死体と出会う。",
+        "Red Riding Hood: A Detective Story",
+        "Little Red Riding Hood..."
+      ],
+      "artistCandidates": [
+        "19168",
+        "SAK",
+        "朔雀",
+        "0ZQ3TRg1HZ5me1m6UH7F2D",
+        "1828323583",
+        "337615501",
+        "UC0B12h-dYUDj3xsXlxysDww"
+      ]
+    },
+    {
+      "id": "us_3501",
+      "anime": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+      "song": "Trick and Treat",
+      "artist": "harmoe",
+      "artistDisplay": "harmoe",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b1ddb9047f473faa0665710ba4c3added9278809@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Trick and Treat"
+      ],
+      "animeCandidates": [
+        "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+        "赤ずきん、旅の途中で死体と出会う。",
+        "Red Riding Hood: A Detective Story",
+        "Little Red Riding Hood..."
+      ],
+      "artistCandidates": [
+        "12612",
+        "harmoe",
+        "4wegqzSv4E67Hjwsu0kpHt",
+        "1556435217",
+        "125329182",
+        "UCtm9-e-iiVBrzBZygnB5EIw"
       ]
     },
     {
@@ -2222,127 +2356,6 @@
         "UCrPe3hLA51968GwxHSZ1llw"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "us_3445",
-      "anime": "The Cat and the Dragon Season 2",
-      "song": "Natsume",
-      "artist": "Harutya",
-      "artistDisplay": "Harutya",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5f32c36518238b10bc47438250a02627f6ff4e25@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Natsume",
-        "ナツメ"
-      ],
-      "animeCandidates": [
-        "The Cat and the Dragon Season 2",
-        "Neko to Ryuu 2nd Season",
-        "猫と竜 第2期"
-      ],
-      "artistCandidates": [
-        "17591",
-        "Harutya",
-        "春茶",
-        "Harucha",
-        "565RlgvCEeBHqybr221qBs",
-        "1251887368",
-        "55152362",
-        "UCCyZBc2s46o1VY5pdxPFG5Q"
-      ]
-    },
-    {
-      "id": "us_3442",
-      "anime": "Mairimashita! Iruma-kun: If Episode of Mafia",
-      "song": "Angura",
-      "artist": "Gero",
-      "artistDisplay": "Gero",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/f0a42b5addbd6c00151bb835e000747b3939d807@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Angura",
-        "Underground",
-        "アングラ"
-      ],
-      "animeCandidates": [
-        "Mairimashita! Iruma-kun: If Episode of Mafia",
-        "Welcome to Demon School! Iruma-kun: IruMafia Edition",
-        "魔入りました!入間くん if Episode of 魔フィア"
-      ],
-      "artistCandidates": [
-        "1299",
-        "Gero",
-        "3UKIvzs7j5UeL8YpOgdieK",
-        "79Jpct0FoSLTfhljI048GD",
-        "870568455",
-        "1018809796",
-        "245807",
-        "UC4xtxqUVx3NkNRzX5y23wOQ"
-      ]
     }
   ],
   "sourceMetadataSamples": [],
