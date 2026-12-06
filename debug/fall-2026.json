@@ -238,69 +238,6 @@
       ]
     },
     {
-      "id": "28379",
-      "anime": "Evergreen",
-      "song": "Evergreen",
-      "artist": "Official HIGE DANdism",
-      "artistDisplay": "Official HIGE DANdism",
-      "artistDisplayCount": 1,
-      "kind": "MV",
-      "kindLabel": "Music Video",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0mlsATj4Ef7FmoOdZCM1Bh",
-      "apple": "https://geo.music.apple.com/album/6834199101?i=6834199103&at=1001l384j&ct=website-evergreen-mv&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/71gzlnBITLPUaKRzMPNyKJAPUHVxWdB9d7CnLKhV@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/evergreen-music-video",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Evergreen",
-        "エバーグリーン"
-      ],
-      "animeCandidates": [
-        "Evergreen",
-        "エバーグリーン"
-      ],
-      "artistCandidates": [
-        "583",
-        "Official HIGE DANdism",
-        "Official髭男dism",
-        "5Vo1hnCRmCM6M4thZCInCj",
-        "960568308",
-        "77044752",
-        "UC84Rm0a3gimYXPtqp5O_JRw"
-      ]
-    },
-    {
       "id": "us_3494",
       "anime": "The Ramparts of Ice Season 2",
       "song": "Original Soundtrack",
@@ -362,6 +299,69 @@
         "0PColEx87RduueoSfuznTj",
         "71053592"
       ]
+    },
+    {
+      "id": "28379",
+      "anime": "Evergreen",
+      "song": "Evergreen",
+      "artist": "Official HIGE DANdism",
+      "artistDisplay": "Official HIGE DANdism",
+      "artistDisplayCount": 1,
+      "kind": "MV",
+      "kindLabel": "Music Video",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/0mlsATj4Ef7FmoOdZCM1Bh",
+      "apple": "https://geo.music.apple.com/album/6834199101?i=6834199103&at=1001l384j&ct=website-evergreen-mv&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/71gzlnBITLPUaKRzMPNyKJAPUHVxWdB9d7CnLKhV@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/evergreen-music-video",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Evergreen",
+        "エバーグリーン"
+      ],
+      "animeCandidates": [
+        "Evergreen",
+        "エバーグリーン"
+      ],
+      "artistCandidates": [
+        "583",
+        "Official HIGE DANdism",
+        "Official髭男dism",
+        "5Vo1hnCRmCM6M4thZCInCj",
+        "960568308",
+        "77044752",
+        "UC84Rm0a3gimYXPtqp5O_JRw"
+      ]
     }
   ],
   "errors": [],
@@ -397,16 +397,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/e23d8150e002e9e017e5bc8222bbf31e2390fe54@2xl.jpg"
     },
     {
-      "id": "28379",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/71gzlnBITLPUaKRzMPNyKJAPUHVxWdB9d7CnLKhV.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LHIEeG0MqsHq07w;%fx_~S$PIqr=",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/71gzlnBITLPUaKRzMPNyKJAPUHVxWdB9d7CnLKhV@2xl.jpg"
-    },
-    {
       "id": "us_3494",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873.jpg",
@@ -415,6 +405,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg"
+    },
+    {
+      "id": "28379",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/71gzlnBITLPUaKRzMPNyKJAPUHVxWdB9d7CnLKhV.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LHIEeG0MqsHq07w;%fx_~S$PIqr=",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/71gzlnBITLPUaKRzMPNyKJAPUHVxWdB9d7CnLKhV@2xl.jpg"
     },
     {
       "id": "28085",
@@ -502,7 +502,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -518,7 +518,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -534,7 +534,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -550,7 +550,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -566,7 +566,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -582,7 +582,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -598,7 +598,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -614,7 +614,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -630,7 +630,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -646,7 +646,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -662,7 +662,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -678,7 +678,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -694,7 +694,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -710,7 +710,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -726,7 +726,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -742,7 +742,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -758,7 +758,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28782,
+      "nbHits": 28787,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -982,69 +982,6 @@
       ]
     },
     {
-      "id": "28379",
-      "anime": "Evergreen",
-      "song": "Evergreen",
-      "artist": "Official HIGE DANdism",
-      "artistDisplay": "Official HIGE DANdism",
-      "artistDisplayCount": 1,
-      "kind": "MV",
-      "kindLabel": "Music Video",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0mlsATj4Ef7FmoOdZCM1Bh",
-      "apple": "https://geo.music.apple.com/album/6834199101?i=6834199103&at=1001l384j&ct=website-evergreen-mv&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/71gzlnBITLPUaKRzMPNyKJAPUHVxWdB9d7CnLKhV@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/evergreen-music-video",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Evergreen",
-        "エバーグリーン"
-      ],
-      "animeCandidates": [
-        "Evergreen",
-        "エバーグリーン"
-      ],
-      "artistCandidates": [
-        "583",
-        "Official HIGE DANdism",
-        "Official髭男dism",
-        "5Vo1hnCRmCM6M4thZCInCj",
-        "960568308",
-        "77044752",
-        "UC84Rm0a3gimYXPtqp5O_JRw"
-      ]
-    },
-    {
       "id": "us_3494",
       "anime": "The Ramparts of Ice Season 2",
       "song": "Original Soundtrack",
@@ -1105,6 +1042,69 @@
         "69iWHDSfFZVhJNE9aU4Okd",
         "0PColEx87RduueoSfuznTj",
         "71053592"
+      ]
+    },
+    {
+      "id": "28379",
+      "anime": "Evergreen",
+      "song": "Evergreen",
+      "artist": "Official HIGE DANdism",
+      "artistDisplay": "Official HIGE DANdism",
+      "artistDisplayCount": 1,
+      "kind": "MV",
+      "kindLabel": "Music Video",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/0mlsATj4Ef7FmoOdZCM1Bh",
+      "apple": "https://geo.music.apple.com/album/6834199101?i=6834199103&at=1001l384j&ct=website-evergreen-mv&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/71gzlnBITLPUaKRzMPNyKJAPUHVxWdB9d7CnLKhV@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/evergreen-music-video",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Evergreen",
+        "エバーグリーン"
+      ],
+      "animeCandidates": [
+        "Evergreen",
+        "エバーグリーン"
+      ],
+      "artistCandidates": [
+        "583",
+        "Official HIGE DANdism",
+        "Official髭男dism",
+        "5Vo1hnCRmCM6M4thZCInCj",
+        "960568308",
+        "77044752",
+        "UC84Rm0a3gimYXPtqp5O_JRw"
       ]
     },
     {
@@ -2071,74 +2071,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28367",
-      "anime": "Tougen Anki: Nikko Kegon Falls Arc",
-      "song": "Dis≠chord",
-      "artist": "KOHTA YAMAMOTO",
-      "artistDisplay": "KOHTA YAMAMOTO",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "9"
-      ],
-      "spotify": "https://open.spotify.com/track/5CqEadNhJQFHOKwUjPmPXM",
-      "apple": "https://geo.music.apple.com/album/6835278956?i=6835279391&at=1001l384j&ct=website-tougen-anki-nikko-kegon-ed-ep-9&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/598e3e0ce4562d4705f2fdf76f04c586cdb38905@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/tougen-anki-nikko-kegon-falls-arc-ending-ep-9",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "substitute",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Dis≠chord",
-        "Dischord"
-      ],
-      "animeCandidates": [
-        "Tougen Anki: Nikko Kegon Falls Arc",
-        "Tougen Anki: Nikko Kegon no Taki-hen",
-        "桃源暗鬼 日光・華厳の滝編"
-      ],
-      "artistCandidates": [
-        "1969",
-        "KOHTA YAMAMOTO",
-        "2hE2ofc7IKD1iQ39HYU5N4",
-        "1208888794",
-        "57231332",
-        "UChsIakKCl4x73kV9lcS6H7g"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -2733,6 +2665,71 @@
         "1534682693",
         "109350802",
         "UCLI_vItz-HMYnbh1OmKCD6w"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27979",
+      "anime": "Nia Liston: The Merciless Maiden",
+      "song": "RESPAWN!!",
+      "artist": "Tsunomaki Watame",
+      "artistDisplay": "Tsunomaki Watame",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/0PNkniK6K47YBy4QpmM1nG",
+      "apple": "https://geo.music.apple.com/album/6813373403?i=6813373404&at=1001l384j&ct=website-nia-liston-the-merciless-maid-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/de376ae890066838bfa7ac09ebf8952a7c85ddf0@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/nia-liston-the-merciless-maiden-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "RESPAWN!!",
+        "リスポーン!!"
+      ],
+      "animeCandidates": [
+        "Nia Liston: The Merciless Maiden",
+        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+        "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
+      ],
+      "artistCandidates": [
+        "12291",
+        "Tsunomaki Watame",
+        "角巻わため",
+        "Watame Tsunomaki",
+        "68609MOnEU86kVyMf26JnM",
+        "1535893459",
+        "110211102",
+        "UCX2NCyh8ipCoydn1iKWyM_Q"
       ],
       "animethemesVideo": null
     }
@@ -3402,13 +3399,6 @@
       "detailUrl": "https://aniplaylist.com/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-ending"
     },
     {
-      "id": "28367",
-      "anime": "Tougen Anki: Nikko Kegon Falls Arc",
-      "song": "Dis≠chord",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/tougen-anki-nikko-kegon-falls-arc-ending-ep-9"
-    },
-    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -3484,6 +3474,13 @@
       "song": "Original Soundtrack",
       "kind": "OST",
       "detailUrl": "https://aniplaylist.com/play/tokyo-revengers-war-of-the-three-titan-arc-original-soundtrack"
+    },
+    {
+      "id": "28367",
+      "anime": "Tougen Anki: Nikko Kegon Falls Arc",
+      "song": "Dis≠chord",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/tougen-anki-nikko-kegon-falls-arc-ending-ep-9"
     }
   ],
   "usableSamples": [
@@ -4673,74 +4670,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28367",
-      "anime": "Tougen Anki: Nikko Kegon Falls Arc",
-      "song": "Dis≠chord",
-      "artist": "KOHTA YAMAMOTO",
-      "artistDisplay": "KOHTA YAMAMOTO",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "9"
-      ],
-      "spotify": "https://open.spotify.com/track/5CqEadNhJQFHOKwUjPmPXM",
-      "apple": "https://geo.music.apple.com/album/6835278956?i=6835279391&at=1001l384j&ct=website-tougen-anki-nikko-kegon-ed-ep-9&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/598e3e0ce4562d4705f2fdf76f04c586cdb38905@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/tougen-anki-nikko-kegon-falls-arc-ending-ep-9",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "substitute",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Dis≠chord",
-        "Dischord"
-      ],
-      "animeCandidates": [
-        "Tougen Anki: Nikko Kegon Falls Arc",
-        "Tougen Anki: Nikko Kegon no Taki-hen",
-        "桃源暗鬼 日光・華厳の滝編"
-      ],
-      "artistCandidates": [
-        "1969",
-        "KOHTA YAMAMOTO",
-        "2hE2ofc7IKD1iQ39HYU5N4",
-        "1208888794",
-        "57231332",
-        "UChsIakKCl4x73kV9lcS6H7g"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -5467,6 +5396,73 @@
         "118070312",
         "UCryC22FtgLGUvq5kk2ckvlA"
       ]
+    },
+    {
+      "id": "28367",
+      "anime": "Tougen Anki: Nikko Kegon Falls Arc",
+      "song": "Dis≠chord",
+      "artist": "KOHTA YAMAMOTO",
+      "artistDisplay": "KOHTA YAMAMOTO",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "9"
+      ],
+      "spotify": "https://open.spotify.com/track/5CqEadNhJQFHOKwUjPmPXM",
+      "apple": "https://geo.music.apple.com/album/6835278956?i=6835279391&at=1001l384j&ct=website-tougen-anki-nikko-kegon-ed-ep-9&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/598e3e0ce4562d4705f2fdf76f04c586cdb38905@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/tougen-anki-nikko-kegon-falls-arc-ending-ep-9",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "substitute",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Dis≠chord",
+        "Dischord"
+      ],
+      "animeCandidates": [
+        "Tougen Anki: Nikko Kegon Falls Arc",
+        "Tougen Anki: Nikko Kegon no Taki-hen",
+        "桃源暗鬼 日光・華厳の滝編"
+      ],
+      "artistCandidates": [
+        "1969",
+        "KOHTA YAMAMOTO",
+        "2hE2ofc7IKD1iQ39HYU5N4",
+        "1208888794",
+        "57231332",
+        "UChsIakKCl4x73kV9lcS6H7g"
+      ],
+      "animethemesVideo": null
     }
   ],
   "platformSamples": [
@@ -5615,14 +5611,6 @@
       "apple": "https://geo.music.apple.com/album/6817182235?i=6817182238&at=1001l384j&ct=website-the-laid-off-cheat-granting-m-ed&app=music"
     },
     {
-      "id": "28367",
-      "anime": "Tougen Anki: Nikko Kegon Falls Arc",
-      "song": "Dis≠chord",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/5CqEadNhJQFHOKwUjPmPXM",
-      "apple": "https://geo.music.apple.com/album/6835278956?i=6835279391&at=1001l384j&ct=website-tougen-anki-nikko-kegon-ed-ep-9&app=music"
-    },
-    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -5709,6 +5697,14 @@
       "kind": "OST",
       "spotify": "https://open.spotify.com/album/4Hi5b3quDrK9wjT6SKOSUZ",
       "apple": "https://geo.music.apple.com/album/6827479496?at=1001l384j&ct=website-tokyo-revengers-war-of-the-t-ost&app=music"
+    },
+    {
+      "id": "28367",
+      "anime": "Tougen Anki: Nikko Kegon Falls Arc",
+      "song": "Dis≠chord",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/5CqEadNhJQFHOKwUjPmPXM",
+      "apple": "https://geo.music.apple.com/album/6835278956?i=6835279391&at=1001l384j&ct=website-tougen-anki-nikko-kegon-ed-ep-9&app=music"
     }
   ]
 }
