@@ -3,25 +3,157 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 260,
-  "animeThemesChecked": 161,
+  "resultCount": 262,
+  "animeThemesChecked": 162,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 36,
   "algoliaResponses": 17,
   "hitArrays": 34,
-  "rawHits": 260,
-  "uniqueHits": 260,
-  "normalized": 260,
-  "withSpotify": 229,
-  "withApple": 231,
-  "withDetailUrl": 232,
-  "resolvedSpotify": 229,
-  "recordThumbnails": 260,
+  "rawHits": 262,
+  "uniqueHits": 262,
+  "normalized": 262,
+  "withSpotify": 231,
+  "withApple": 233,
+  "withDetailUrl": 234,
+  "resolvedSpotify": 231,
+  "recordThumbnails": 262,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "28464",
+      "anime": "Spare Me, Great Lord! Season 3",
+      "song": "Original Soundtrack",
+      "artist": "Tencent Anime and Comics",
+      "artistDisplay": "Tencent Anime and Comics",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/6n18i9hXsrNxa0Os6ndw1b",
+      "apple": "https://geo.music.apple.com/album/6836239775?at=1001l384j&ct=website-spare-me-great-lord-season-3-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/121811fbde562f25a1f782e5de56d5cf272359d6@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spare-me-great-lord-season-3-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "《大王饶命3》动画原声大碟"
+      ],
+      "animeCandidates": [
+        "Spare Me, Great Lord! Season 3",
+        "Da Wang Rao Ming 3",
+        "大王饶命 第三季",
+        "Spare Me, Great Lord! 3rd Season",
+        "Master's Mercy 3"
+      ],
+      "artistCandidates": [
+        "18664",
+        "Tencent Anime and Comics",
+        "腾讯动漫",
+        "592UEgbXEWcP52hBUastHA",
+        "1857578293",
+        "243275871",
+        "UCeQK9bbUtft0MLHKrspRsmw"
+      ]
+    },
+    {
+      "id": "28463",
+      "anime": "Spare Me, Great Lord! Season 3",
+      "song": "Xin Tiao De Pian Cha",
+      "artist": "Shymie",
+      "artistDisplay": "Shymie",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/4W1uHuxzv0YPQ3mjNiodGb",
+      "apple": "https://geo.music.apple.com/album/6836490758?i=6836490759&at=1001l384j&ct=website-spare-me-great-lord-season-3-ed2&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/059bb66cb3a1835fa9744dd4c33732200a59cf8f@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spare-me-great-lord-season-3-ending-2",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Xin Tiao De Pian Cha",
+        "心跳的偏差"
+      ],
+      "animeCandidates": [
+        "Spare Me, Great Lord! Season 3",
+        "Da Wang Rao Ming 3",
+        "大王饶命 第三季",
+        "Spare Me, Great Lord! 3rd Season",
+        "Master's Mercy 3"
+      ],
+      "artistCandidates": [
+        "26047",
+        "Shymie",
+        "6wgXnXemcD2nCnYB658e2Y",
+        "1857579409",
+        "180761247",
+        "UCDvZifpzQXbraQYBWiWbG7w"
+      ]
+    },
     {
       "id": "28447",
       "anime": "Witch on the Holy Night",
@@ -236,141 +368,30 @@
         "中島怜",
         "7pQmC6NNs7KvWfrYKmqPbo"
       ]
-    },
-    {
-      "id": "us_3518",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Original Soundtrack",
-      "artist": "Tomoki Kikuya",
-      "artistDisplay": "Tomoki Kikuya",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbd963588fc4cd1b5646237c064bd087c2fa3ef4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "オリジナルサウンドトラック"
-      ],
-      "animeCandidates": [
-        "Even the Student Council Has Its Holes!",
-        "Seitokai ni mo Ana wa Aru!",
-        "生徒会にも穴はある！",
-        "There Is Also a Hole in the Student Organization!"
-      ],
-      "artistCandidates": [
-        "4476",
-        "Tomoki Kikuya",
-        "菊谷知樹",
-        "7uvQhdA2z9b5Azlk46U4I0",
-        "1559947679",
-        "266649199",
-        "1531978002",
-        "7zsxu3RPbAIUibMpjFW4ZI",
-        "7166596",
-        "5971138",
-        "UCj2Jo7mHXjld4_CQGWbYAqw",
-        "UCmesJhsTti4gFqEKdTUMkng"
-      ]
-    },
-    {
-      "id": "28085",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Kumo o Nuke Kazashimo e Watashi dake",
-      "artist": "Yorushika",
-      "artistDisplay": "Yorushika",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
-      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kumo o Nuke Kazashimo e Watashi dake",
-        "雲を抜け風下へ私だけ",
-        "Beyond the Clouds, Only Me Downwind"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries Season 3",
-        "Kusuriya no Hitorigoto 3rd Season",
-        "The Pharmacist's Monologue",
-        "Drugstore Soliloquy",
-        "薬屋のひとりごと 第3期"
-      ],
-      "artistCandidates": [
-        "3396",
-        "Yorushika",
-        "ヨルシカ",
-        "4UK2Lzi6fBfUi9rpDt6cik",
-        "1250709916",
-        "67898492",
-        "UCabLXblrQG4cO8F9qdd4Xsw"
-      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "28464",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/121811fbde562f25a1f782e5de56d5cf272359d6.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LQPro#-|y9tM?tx-M*f5??RiaiH_",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/121811fbde562f25a1f782e5de56d5cf272359d6@2xl.jpeg"
+    },
+    {
+      "id": "28463",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/059bb66cb3a1835fa9744dd4c33732200a59cf8f.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L5M?+300q;~DI$0OAQS[00_4^,_L",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/059bb66cb3a1835fa9744dd4c33732200a59cf8f@2xl.jpeg"
+    },
     {
       "id": "28447",
       "thumbnailType": "string",
@@ -470,36 +491,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/b78bf209dca7474c0e429e19c89b314e025859fd@2xl.jpg"
-    },
-    {
-      "id": "28045",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/e81c08137c426d629cfb6f95cf4ddffef13a1eea.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LACidd^-bL^,5a?d_2D*%MMwIn%1",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/e81c08137c426d629cfb6f95cf4ddffef13a1eea@2xl.jpg"
-    },
-    {
-      "id": "28130",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/611deec5a26819ffd4f563a6f112f6689439e064.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LUKI}2y?[urr~Cpw%2NF$+tRNZrX",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg"
     }
   ],
-  "expectedHits": 260,
+  "expectedHits": 262,
   "expectedPages": 17,
   "receivedPages": 17,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -507,7 +508,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -515,7 +516,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -523,7 +524,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -531,7 +532,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -539,7 +540,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -547,7 +548,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -555,7 +556,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -563,7 +564,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -571,7 +572,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -579,7 +580,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -587,7 +588,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -595,7 +596,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -603,7 +604,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -611,7 +612,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -619,7 +620,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -627,7 +628,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -635,7 +636,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -643,7 +644,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -651,7 +652,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -659,7 +660,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -667,7 +668,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -675,7 +676,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -683,7 +684,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -691,7 +692,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -699,7 +700,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -707,7 +708,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -715,7 +716,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -723,7 +724,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -731,7 +732,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -739,7 +740,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -747,7 +748,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -755,21 +756,154 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 260,
+      "nbHits": 262,
       "hitsPerPage": 16,
       "nbPages": 17,
-      "count": 4
+      "count": 6
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28806,
+      "nbHits": 28808,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "28464",
+      "anime": "Spare Me, Great Lord! Season 3",
+      "song": "Original Soundtrack",
+      "artist": "Tencent Anime and Comics",
+      "artistDisplay": "Tencent Anime and Comics",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/6n18i9hXsrNxa0Os6ndw1b",
+      "apple": "https://geo.music.apple.com/album/6836239775?at=1001l384j&ct=website-spare-me-great-lord-season-3-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/121811fbde562f25a1f782e5de56d5cf272359d6@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spare-me-great-lord-season-3-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "《大王饶命3》动画原声大碟"
+      ],
+      "animeCandidates": [
+        "Spare Me, Great Lord! Season 3",
+        "Da Wang Rao Ming 3",
+        "大王饶命 第三季",
+        "Spare Me, Great Lord! 3rd Season",
+        "Master's Mercy 3"
+      ],
+      "artistCandidates": [
+        "18664",
+        "Tencent Anime and Comics",
+        "腾讯动漫",
+        "592UEgbXEWcP52hBUastHA",
+        "1857578293",
+        "243275871",
+        "UCeQK9bbUtft0MLHKrspRsmw"
+      ]
+    },
+    {
+      "id": "28463",
+      "anime": "Spare Me, Great Lord! Season 3",
+      "song": "Xin Tiao De Pian Cha",
+      "artist": "Shymie",
+      "artistDisplay": "Shymie",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/4W1uHuxzv0YPQ3mjNiodGb",
+      "apple": "https://geo.music.apple.com/album/6836490758?i=6836490759&at=1001l384j&ct=website-spare-me-great-lord-season-3-ed2&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/059bb66cb3a1835fa9744dd4c33732200a59cf8f@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spare-me-great-lord-season-3-ending-2",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Xin Tiao De Pian Cha",
+        "心跳的偏差"
+      ],
+      "animeCandidates": [
+        "Spare Me, Great Lord! Season 3",
+        "Da Wang Rao Ming 3",
+        "大王饶命 第三季",
+        "Spare Me, Great Lord! 3rd Season",
+        "Master's Mercy 3"
+      ],
+      "artistCandidates": [
+        "26047",
+        "Shymie",
+        "6wgXnXemcD2nCnYB658e2Y",
+        "1857579409",
+        "180761247",
+        "UCDvZifpzQXbraQYBWiWbG7w"
+      ],
+      "animethemesVideo": null
+    },
     {
       "id": "28447",
       "anime": "Witch on the Holy Night",
@@ -2626,134 +2760,6 @@
         "0PColEx87RduueoSfuznTj",
         "71053592"
       ]
-    },
-    {
-      "id": "28147",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "There's Gonna Be A Parade!",
-      "artist": "Paul Leonard-Morgan",
-      "artistDisplay": "Paul Leonard-Morgan",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 7)",
-      "episodes": [
-        "7"
-      ],
-      "spotify": "https://open.spotify.com/track/79u5Z1b8JZp5CbQDdD4MQi",
-      "apple": "https://geo.music.apple.com/album/1544457960?i=1544458092&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-7&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-7-theres-gonna-be-a-parade",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "There's Gonna Be A Parade!"
-      ],
-      "animeCandidates": [
-        "Cyberpunk: Edgerunners 2",
-        "サイバーパンク エッジランナーズ2",
-        "Cyberpunk Edgerunners 2"
-      ],
-      "artistCandidates": [
-        "13002",
-        "Paul Leonard-Morgan",
-        "0360rTDeUjEyBXaz2Ki00a",
-        "264822913",
-        "464569",
-        "UCTq0xhLkoXLlWD58eK4sqlQ"
-      ]
-    },
-    {
-      "id": "28050",
-      "anime": "Ranma ½ (2024) 3rd Season",
-      "song": "Kawaikunai",
-      "artist": "Yuika",
-      "artistDisplay": "Yuika",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6zYZuhJGcWzeQYWuWneYFd",
-      "apple": "https://geo.music.apple.com/album/6817307142?i=6817307148&at=1001l384j&ct=website-ranma-2024-3rd-season-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a2882c2e2a6cf9abceaf940b0ef91280980a4d05@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ranma-2024-3rd-season-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kawaikunai",
-        "かわいくない"
-      ],
-      "animeCandidates": [
-        "Ranma ½ (2024) 3rd Season",
-        "Ranma 1/2 (2024) 3rd Season",
-        "らんま1/2 第3期",
-        "Ranma ½ (2024) Season 3"
-      ],
-      "artistCandidates": [
-        "14137",
-        "Yuika",
-        "『ユイカ』",
-        "2EqaSEa0WkE59Aca9iXSYj",
-        "1572481482",
-        "1591235",
-        "UCxUDDDb_0-okM1Bj9A7iV7g"
-      ],
-      "animethemesVideo": null
     }
   ],
   "sourceMetadataSamples": [
@@ -3026,7 +3032,8 @@
           "links": [
             "0FWjVS3rnr70HEuhNl0JjR",
             "1607448030",
-            "194055247"
+            "194055247",
+            "UC1LpUkuPpAwDSzfxAJKLs8w"
           ]
         },
         {
@@ -3053,25 +3060,13 @@
             "152723662",
             "UCb_AAajmhTBJDjrLKceVwaw"
           ]
-        },
-        {
-          "id": 23520,
-          "names": [
-            "Otoha",
-            "乙葉",
-            "otoha"
-          ],
-          "links": [
-            "UC1LpUkuPpAwDSzfxAJKLs8w"
-          ]
         }
       ],
       "rawDisplayArtists": [
         "GROTESQQQUE",
         "otoha",
         "Shiina Natsukawa",
-        "Runaar",
-        "Otoha"
+        "Runaar"
       ],
       "type": "track",
       "song_type": "Insert",
@@ -3295,6 +3290,20 @@
   ],
   "detailUrlSamples": [
     {
+      "id": "28464",
+      "anime": "Spare Me, Great Lord! Season 3",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/spare-me-great-lord-season-3-original-soundtrack"
+    },
+    {
+      "id": "28463",
+      "anime": "Spare Me, Great Lord! Season 3",
+      "song": "Xin Tiao De Pian Cha",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/spare-me-great-lord-season-3-ending-2"
+    },
+    {
       "id": "28447",
       "anime": "Witch on the Holy Night",
       "song": "Original Soundtrack",
@@ -3489,23 +3498,142 @@
       "song": "Kawaikunai",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/ranma-2024-3rd-season-ending"
-    },
-    {
-      "id": "28149",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Urban Downunder",
-      "kind": "IN",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-8-urban-downunder"
-    },
-    {
-      "id": "28145",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Been Good To Know Ya",
-      "kind": "IN",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-7-been-good-to-know-ya"
     }
   ],
   "usableSamples": [
+    {
+      "id": "28464",
+      "anime": "Spare Me, Great Lord! Season 3",
+      "song": "Original Soundtrack",
+      "artist": "Tencent Anime and Comics",
+      "artistDisplay": "Tencent Anime and Comics",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/6n18i9hXsrNxa0Os6ndw1b",
+      "apple": "https://geo.music.apple.com/album/6836239775?at=1001l384j&ct=website-spare-me-great-lord-season-3-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/121811fbde562f25a1f782e5de56d5cf272359d6@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spare-me-great-lord-season-3-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "《大王饶命3》动画原声大碟"
+      ],
+      "animeCandidates": [
+        "Spare Me, Great Lord! Season 3",
+        "Da Wang Rao Ming 3",
+        "大王饶命 第三季",
+        "Spare Me, Great Lord! 3rd Season",
+        "Master's Mercy 3"
+      ],
+      "artistCandidates": [
+        "18664",
+        "Tencent Anime and Comics",
+        "腾讯动漫",
+        "592UEgbXEWcP52hBUastHA",
+        "1857578293",
+        "243275871",
+        "UCeQK9bbUtft0MLHKrspRsmw"
+      ]
+    },
+    {
+      "id": "28463",
+      "anime": "Spare Me, Great Lord! Season 3",
+      "song": "Xin Tiao De Pian Cha",
+      "artist": "Shymie",
+      "artistDisplay": "Shymie",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/4W1uHuxzv0YPQ3mjNiodGb",
+      "apple": "https://geo.music.apple.com/album/6836490758?i=6836490759&at=1001l384j&ct=website-spare-me-great-lord-season-3-ed2&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/059bb66cb3a1835fa9744dd4c33732200a59cf8f@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spare-me-great-lord-season-3-ending-2",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Xin Tiao De Pian Cha",
+        "心跳的偏差"
+      ],
+      "animeCandidates": [
+        "Spare Me, Great Lord! Season 3",
+        "Da Wang Rao Ming 3",
+        "大王饶命 第三季",
+        "Spare Me, Great Lord! 3rd Season",
+        "Master's Mercy 3"
+      ],
+      "artistCandidates": [
+        "26047",
+        "Shymie",
+        "6wgXnXemcD2nCnYB658e2Y",
+        "1857579409",
+        "180761247",
+        "UCDvZifpzQXbraQYBWiWbG7w"
+      ],
+      "animethemesVideo": null
+    },
     {
       "id": "28447",
       "anime": "Witch on the Holy Night",
@@ -5362,137 +5490,25 @@
         "UCxUDDDb_0-okM1Bj9A7iV7g"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28149",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Urban Downunder",
-      "artist": "Marcin Przybyłowicz",
-      "artistDisplay": "Marcin Przybyłowicz",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 8)",
-      "episodes": [
-        "8"
-      ],
-      "spotify": "https://open.spotify.com/track/7mjzeZGdQ16nLZAPLf3qGh",
-      "apple": "https://geo.music.apple.com/album/1544457960?i=1544458110&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-8&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-8-urban-downunder",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Urban Downunder"
-      ],
-      "animeCandidates": [
-        "Cyberpunk: Edgerunners 2",
-        "サイバーパンク エッジランナーズ2",
-        "Cyberpunk Edgerunners 2"
-      ],
-      "artistCandidates": [
-        "12974",
-        "Marcin Przybyłowicz",
-        "Marcin Przybylowicz",
-        "07vycW8ICLf5hKb22PFWXw",
-        "446646984",
-        "4956203",
-        "UCmMzqlRl2b3KDWAv691S-AA"
-      ]
-    },
-    {
-      "id": "28145",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Been Good To Know Ya",
-      "artist": "Marcin Przybyłowicz",
-      "artistDisplay": "Marcin Przybyłowicz",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 7)",
-      "episodes": [
-        "7"
-      ],
-      "spotify": "https://open.spotify.com/track/136sgok7ZeYKnzzfgM3DBk",
-      "apple": "https://geo.music.apple.com/album/1544457960?i=1544458148&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-7&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-7-been-good-to-know-ya",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Been Good To Know Ya"
-      ],
-      "animeCandidates": [
-        "Cyberpunk: Edgerunners 2",
-        "サイバーパンク エッジランナーズ2",
-        "Cyberpunk Edgerunners 2"
-      ],
-      "artistCandidates": [
-        "12974",
-        "Marcin Przybyłowicz",
-        "Marcin Przybylowicz",
-        "07vycW8ICLf5hKb22PFWXw",
-        "446646984",
-        "4956203",
-        "UCmMzqlRl2b3KDWAv691S-AA"
-      ]
     }
   ],
   "platformSamples": [
+    {
+      "id": "28464",
+      "anime": "Spare Me, Great Lord! Season 3",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/6n18i9hXsrNxa0Os6ndw1b",
+      "apple": "https://geo.music.apple.com/album/6836239775?at=1001l384j&ct=website-spare-me-great-lord-season-3-ost&app=music"
+    },
+    {
+      "id": "28463",
+      "anime": "Spare Me, Great Lord! Season 3",
+      "song": "Xin Tiao De Pian Cha",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/4W1uHuxzv0YPQ3mjNiodGb",
+      "apple": "https://geo.music.apple.com/album/6836490758?i=6836490759&at=1001l384j&ct=website-spare-me-great-lord-season-3-ed2&app=music"
+    },
     {
       "id": "28447",
       "anime": "Witch on the Holy Night",
@@ -5716,22 +5732,6 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/6zYZuhJGcWzeQYWuWneYFd",
       "apple": "https://geo.music.apple.com/album/6817307142?i=6817307148&at=1001l384j&ct=website-ranma-2024-3rd-season-ed&app=music"
-    },
-    {
-      "id": "28149",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Urban Downunder",
-      "kind": "IN",
-      "spotify": "https://open.spotify.com/track/7mjzeZGdQ16nLZAPLf3qGh",
-      "apple": "https://geo.music.apple.com/album/1544457960?i=1544458110&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-8&app=music"
-    },
-    {
-      "id": "28145",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Been Good To Know Ya",
-      "kind": "IN",
-      "spotify": "https://open.spotify.com/track/136sgok7ZeYKnzzfgM3DBk",
-      "apple": "https://geo.music.apple.com/album/1544457960?i=1544458148&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-7&app=music"
     }
   ]
 }

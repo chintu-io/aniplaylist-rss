@@ -34,7 +34,7 @@
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5a857f3fb4b5ce47d82fd3290c2f49e867547f24@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -82,175 +82,6 @@
       ]
     },
     {
-      "id": "us_3515",
-      "anime": "Cardfight!! Vanguard Veil Lift",
-      "song": "Believe in my existence",
-      "artist": "RAISE A SUILEN",
-      "artistDisplay": "RAISE A SUILEN",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/42a3344c20adfe7d1d6c2d8d3868ef197322529d@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Believe in my existence"
-      ],
-      "animeCandidates": [
-        "Cardfight!! Vanguard Veil Lift",
-        "カードファイト!! ヴァンガード ベールリフト"
-      ],
-      "artistCandidates": [
-        "1205",
-        "RAISE A SUILEN",
-        "6zPsF3A9PvZ4s0NG6z76up",
-        "1444590736",
-        "80876312",
-        "UC6HBeGmc_k9pjjpkbLBrZKA"
-      ]
-    },
-    {
-      "id": "us_3517",
-      "anime": "The Fledgling Demon Lord's Starter Shop",
-      "song": "Chou Kaisei Continue!!",
-      "artist": "Oozora Subaru",
-      "artistDisplay": "Oozora Subaru",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/efec2c7e1b77fd7f205f05e00a208cdf5a73bad7@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Chou Kaisei Continue!!",
-        "超快晴コンティニュー！！"
-      ],
-      "animeCandidates": [
-        "The Fledgling Demon Lord's Starter Shop",
-        "Sudachi no Maoujou",
-        "すだちの魔王城"
-      ],
-      "artistCandidates": [
-        "26029",
-        "Oozora Subaru",
-        "大空スバル"
-      ]
-    },
-    {
-      "id": "us_3514",
-      "anime": "Cardfight!! Vanguard Veil Lift",
-      "song": "Silveil",
-      "artist": "FAKE TYPE.",
-      "artistDisplay": "FAKE TYPE.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/42a3344c20adfe7d1d6c2d8d3868ef197322529d@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Silveil",
-        "シルベール"
-      ],
-      "animeCandidates": [
-        "Cardfight!! Vanguard Veil Lift",
-        "カードファイト!! ヴァンガード ベールリフト"
-      ],
-      "artistCandidates": [
-        "12290",
-        "FAKE TYPE.",
-        "FAKE TYPE",
-        "3wvCMqwyJachksGLF0kjMJ",
-        "890315054",
-        "121363622",
-        "UC6xrX65hmPyL1BV_OmmEb3w"
-      ]
-    },
-    {
       "id": "us_3519",
       "anime": "Because I, the True Saint, was Banished, that Country is Done For!",
       "song": "Inori Uta",
@@ -262,7 +93,7 @@
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5a857f3fb4b5ce47d82fd3290c2f49e867547f24@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -309,347 +140,6 @@
         "12320406",
         "UCsZe6WFbxwaUw-oqo3GBUGA"
       ]
-    }
-  ],
-  "errors": [],
-  "thumbnailFieldSamples": [
-    {
-      "id": "us_3520",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/5a857f3fb4b5ce47d82fd3290c2f49e867547f24.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LXK_{_R5I-o~UHXQkXjEx|NHsojG",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/5a857f3fb4b5ce47d82fd3290c2f49e867547f24@2xl.jpg"
-    },
-    {
-      "id": "us_3515",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/42a3344c20adfe7d1d6c2d8d3868ef197322529d.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LGFZ4^009Yoz~SnoE1D$Ng%LIVMz",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/42a3344c20adfe7d1d6c2d8d3868ef197322529d@2xl.jpg"
-    },
-    {
-      "id": "us_3517",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/efec2c7e1b77fd7f205f05e00a208cdf5a73bad7.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LhIFoLS$NL$xCAt7ogjEs?nhWES~",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/efec2c7e1b77fd7f205f05e00a208cdf5a73bad7@2xl.jpg"
-    },
-    {
-      "id": "us_3514",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/42a3344c20adfe7d1d6c2d8d3868ef197322529d.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LGFZ4^009Yoz~SnoE1D$Ng%LIVMz",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/42a3344c20adfe7d1d6c2d8d3868ef197322529d@2xl.jpg"
-    },
-    {
-      "id": "us_3519",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/5a857f3fb4b5ce47d82fd3290c2f49e867547f24.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LXK_{_R5I-o~UHXQkXjEx|NHsojG",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/5a857f3fb4b5ce47d82fd3290c2f49e867547f24@2xl.jpg"
-    },
-    {
-      "id": "us_3516",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/efec2c7e1b77fd7f205f05e00a208cdf5a73bad7.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LhIFoLS$NL$xCAt7ogjEs?nhWES~",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/efec2c7e1b77fd7f205f05e00a208cdf5a73bad7@2xl.jpg"
-    },
-    {
-      "id": "us_3506",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/829dbb34b66a8943b4f34b42d81dfe2afc164088.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LNI63wb;lu$~-#IUI[xp%InoIWrw",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/829dbb34b66a8943b4f34b42d81dfe2afc164088@2xl.jpg"
-    },
-    {
-      "id": "us_3503",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/68aa4728af1bf62a0d370958c314fd5ac4ca073f.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LSIXw4.ncYK5~Wv2xttRM_VsRPM|",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/68aa4728af1bf62a0d370958c314fd5ac4ca073f@2xl.jpg"
-    },
-    {
-      "id": "us_3502",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/b35b22ac0f0fc98c84f93d42104c5b95a45d2acb.webp",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LVLgke=^T0Oru6s~V[RqO[xsRjRn",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/b35b22ac0f0fc98c84f93d42104c5b95a45d2acb@2xl.webp"
-    },
-    {
-      "id": "us_3501",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/b35b22ac0f0fc98c84f93d42104c5b95a45d2acb.webp",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LVLgke=^T0Oru6s~V[RqO[xsRjRn",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/b35b22ac0f0fc98c84f93d42104c5b95a45d2acb@2xl.webp"
-    },
-    {
-      "id": "us_3500",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/a68666ae97c247147488f1f3e482503245fb5c49.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LCCG.U.TR4DhMdROMvx^4TWZo$n~",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/a68666ae97c247147488f1f3e482503245fb5c49@2xl.jpg"
-    },
-    {
-      "id": "us_3499",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/a68666ae97c247147488f1f3e482503245fb5c49.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LCCG.U.TR4DhMdROMvx^4TWZo$n~",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/a68666ae97c247147488f1f3e482503245fb5c49@2xl.jpg"
-    }
-  ],
-  "expectedHits": 89,
-  "expectedPages": 6,
-  "receivedPages": 6,
-  "hitMeta": [
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 89,
-      "hitsPerPage": 16,
-      "nbPages": 6,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28806,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 1,
-      "nbHits": 89,
-      "hitsPerPage": 16,
-      "nbPages": 6,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28806,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 2,
-      "nbHits": 89,
-      "hitsPerPage": 16,
-      "nbPages": 6,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28806,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 3,
-      "nbHits": 89,
-      "hitsPerPage": 16,
-      "nbPages": 6,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28806,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 4,
-      "nbHits": 89,
-      "hitsPerPage": 16,
-      "nbPages": 6,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28806,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 5,
-      "nbHits": 89,
-      "hitsPerPage": 16,
-      "nbPages": 6,
-      "count": 9
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28806,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    }
-  ],
-  "normalizedSamples": [
-    {
-      "id": "us_3520",
-      "anime": "Because I, the True Saint, was Banished, that Country is Done For!",
-      "song": "Hi no Ataru Basho",
-      "artist": "Eliane (CV: Masumi Tazawa)",
-      "artistDisplay": "Eliane (CV: Masumi Tazawa) & Nigel (CV: Taku Yashiro)",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5a857f3fb4b5ce47d82fd3290c2f49e867547f24@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Hi no Ataru Basho",
-        "日のあたる場所"
-      ],
-      "animeCandidates": [
-        "Because I, the True Saint, was Banished, that Country is Done For!",
-        "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
-        "真の聖女である私は追放されました。だからこの国はもう終わりです",
-        "Even Though I was the Real Saint, I was Exiled—Which Means my Country is Over"
-      ],
-      "artistCandidates": [
-        "26030",
-        "Eliane (CV: Masumi Tazawa)",
-        "エリアーヌ (cv.田澤茉純)",
-        "26031",
-        "Nigel (CV: Taku Yashiro)",
-        "ナイジェル (cv.八代拓)"
-      ]
-    },
-    {
-      "id": "us_3515",
-      "anime": "Cardfight!! Vanguard Veil Lift",
-      "song": "Believe in my existence",
-      "artist": "RAISE A SUILEN",
-      "artistDisplay": "RAISE A SUILEN",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/42a3344c20adfe7d1d6c2d8d3868ef197322529d@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Believe in my existence"
-      ],
-      "animeCandidates": [
-        "Cardfight!! Vanguard Veil Lift",
-        "カードファイト!! ヴァンガード ベールリフト"
-      ],
-      "artistCandidates": [
-        "1205",
-        "RAISE A SUILEN",
-        "6zPsF3A9PvZ4s0NG6z76up",
-        "1444590736",
-        "80876312",
-        "UC6HBeGmc_k9pjjpkbLBrZKA"
-      ]
     },
     {
       "id": "us_3517",
@@ -663,7 +153,7 @@
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/efec2c7e1b77fd7f205f05e00a208cdf5a73bad7@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/09dbd6ecac6a914468510408e2cda5861383256e@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -704,124 +194,6 @@
         "26029",
         "Oozora Subaru",
         "大空スバル"
-      ]
-    },
-    {
-      "id": "us_3514",
-      "anime": "Cardfight!! Vanguard Veil Lift",
-      "song": "Silveil",
-      "artist": "FAKE TYPE.",
-      "artistDisplay": "FAKE TYPE.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/42a3344c20adfe7d1d6c2d8d3868ef197322529d@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Silveil",
-        "シルベール"
-      ],
-      "animeCandidates": [
-        "Cardfight!! Vanguard Veil Lift",
-        "カードファイト!! ヴァンガード ベールリフト"
-      ],
-      "artistCandidates": [
-        "12290",
-        "FAKE TYPE.",
-        "FAKE TYPE",
-        "3wvCMqwyJachksGLF0kjMJ",
-        "890315054",
-        "121363622",
-        "UC6xrX65hmPyL1BV_OmmEb3w"
-      ]
-    },
-    {
-      "id": "us_3519",
-      "anime": "Because I, the True Saint, was Banished, that Country is Done For!",
-      "song": "Inori Uta",
-      "artist": "H△G",
-      "artistDisplay": "H△G",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5a857f3fb4b5ce47d82fd3290c2f49e867547f24@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Inori Uta",
-        "祈りうた"
-      ],
-      "animeCandidates": [
-        "Because I, the True Saint, was Banished, that Country is Done For!",
-        "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
-        "真の聖女である私は追放されました。だからこの国はもう終わりです",
-        "Even Though I was the Real Saint, I was Exiled—Which Means my Country is Over"
-      ],
-      "artistCandidates": [
-        "3237",
-        "H△G",
-        "HAG",
-        "7GsiDAKduqD0ezEeOWeldb",
-        "1060172245",
-        "12320406",
-        "UCsZe6WFbxwaUw-oqo3GBUGA"
       ]
     },
     {
@@ -836,7 +208,7 @@
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/efec2c7e1b77fd7f205f05e00a208cdf5a73bad7@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/09dbd6ecac6a914468510408e2cda5861383256e@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -881,6 +253,635 @@
         "1439039177",
         "52662242",
         "UCz3WrhUL022J3PILUmOTE7Q"
+      ]
+    },
+    {
+      "id": "us_3515",
+      "anime": "Cardfight!! Vanguard Veil Lift",
+      "song": "Believe in my existence",
+      "artist": "RAISE A SUILEN",
+      "artistDisplay": "RAISE A SUILEN",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4@2xl.png",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Believe in my existence"
+      ],
+      "animeCandidates": [
+        "Cardfight!! Vanguard Veil Lift",
+        "カードファイト!! ヴァンガード ベールリフト"
+      ],
+      "artistCandidates": [
+        "1205",
+        "RAISE A SUILEN",
+        "6zPsF3A9PvZ4s0NG6z76up",
+        "1444590736",
+        "80876312",
+        "UC6HBeGmc_k9pjjpkbLBrZKA"
+      ]
+    }
+  ],
+  "errors": [],
+  "thumbnailFieldSamples": [
+    {
+      "id": "us_3520",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LFPGQ.^$HsRk=~In-;In}8SiOsM{",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2@2xl.jpg"
+    },
+    {
+      "id": "us_3519",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LFPGQ.^$HsRk=~In-;In}8SiOsM{",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2@2xl.jpg"
+    },
+    {
+      "id": "us_3517",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/09dbd6ecac6a914468510408e2cda5861383256e.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LfNwD-w1kst1?[TIr;nlk9t1kDNL",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/09dbd6ecac6a914468510408e2cda5861383256e@2xl.jpg"
+    },
+    {
+      "id": "us_3516",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/09dbd6ecac6a914468510408e2cda5861383256e.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LfNwD-w1kst1?[TIr;nlk9t1kDNL",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/09dbd6ecac6a914468510408e2cda5861383256e@2xl.jpg"
+    },
+    {
+      "id": "us_3515",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4.png",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LJEf]D008^tk_LV|H?IUFh%KR4M|",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4@2xl.png"
+    },
+    {
+      "id": "us_3514",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4.png",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LJEf]D008^tk_LV|H?IUFh%KR4M|",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4@2xl.png"
+    },
+    {
+      "id": "us_3506",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/829dbb34b66a8943b4f34b42d81dfe2afc164088.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LNI63wb;lu$~-#IUI[xp%InoIWrw",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/829dbb34b66a8943b4f34b42d81dfe2afc164088@2xl.jpg"
+    },
+    {
+      "id": "us_3503",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/a93d2f1fef621db3686995ea9d89f6673bd66781.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LgI|%r}[wIx]aLV@RPbFX8NaNGRj",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/a93d2f1fef621db3686995ea9d89f6673bd66781@2xl.jpg"
+    },
+    {
+      "id": "us_3500",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/a68666ae97c247147488f1f3e482503245fb5c49.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LCCG.U.TR4DhMdROMvx^4TWZo$n~",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/a68666ae97c247147488f1f3e482503245fb5c49@2xl.jpg"
+    },
+    {
+      "id": "us_3499",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/a68666ae97c247147488f1f3e482503245fb5c49.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LCCG.U.TR4DhMdROMvx^4TWZo$n~",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/a68666ae97c247147488f1f3e482503245fb5c49@2xl.jpg"
+    },
+    {
+      "id": "us_3498",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LEL|GD}}%Ov~x]HsRkyBxnTfE0s:",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f@2xl.jpg"
+    },
+    {
+      "id": "28315",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/eff3c11c29034611350289f7982b84784c96c1c6.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L6P%O%~qIT%M~WayRjRjjYj]ayWB",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/eff3c11c29034611350289f7982b84784c96c1c6@2xl.jpeg"
+    }
+  ],
+  "expectedHits": 89,
+  "expectedPages": 6,
+  "receivedPages": 6,
+  "hitMeta": [
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 89,
+      "hitsPerPage": 16,
+      "nbPages": 6,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 28808,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 1,
+      "nbHits": 89,
+      "hitsPerPage": 16,
+      "nbPages": 6,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 28808,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 2,
+      "nbHits": 89,
+      "hitsPerPage": 16,
+      "nbPages": 6,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 28808,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 3,
+      "nbHits": 89,
+      "hitsPerPage": 16,
+      "nbPages": 6,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 28808,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 4,
+      "nbHits": 89,
+      "hitsPerPage": 16,
+      "nbPages": 6,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 28808,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 5,
+      "nbHits": 89,
+      "hitsPerPage": 16,
+      "nbPages": 6,
+      "count": 9
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 28808,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    }
+  ],
+  "normalizedSamples": [
+    {
+      "id": "us_3520",
+      "anime": "Because I, the True Saint, was Banished, that Country is Done For!",
+      "song": "Hi no Ataru Basho",
+      "artist": "Eliane (CV: Masumi Tazawa)",
+      "artistDisplay": "Eliane (CV: Masumi Tazawa) & Nigel (CV: Taku Yashiro)",
+      "artistDisplayCount": 2,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Hi no Ataru Basho",
+        "日のあたる場所"
+      ],
+      "animeCandidates": [
+        "Because I, the True Saint, was Banished, that Country is Done For!",
+        "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
+        "真の聖女である私は追放されました。だからこの国はもう終わりです",
+        "Even Though I was the Real Saint, I was Exiled—Which Means my Country is Over"
+      ],
+      "artistCandidates": [
+        "26030",
+        "Eliane (CV: Masumi Tazawa)",
+        "エリアーヌ (cv.田澤茉純)",
+        "26031",
+        "Nigel (CV: Taku Yashiro)",
+        "ナイジェル (cv.八代拓)"
+      ]
+    },
+    {
+      "id": "us_3519",
+      "anime": "Because I, the True Saint, was Banished, that Country is Done For!",
+      "song": "Inori Uta",
+      "artist": "H△G",
+      "artistDisplay": "H△G",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Inori Uta",
+        "祈りうた"
+      ],
+      "animeCandidates": [
+        "Because I, the True Saint, was Banished, that Country is Done For!",
+        "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
+        "真の聖女である私は追放されました。だからこの国はもう終わりです",
+        "Even Though I was the Real Saint, I was Exiled—Which Means my Country is Over"
+      ],
+      "artistCandidates": [
+        "3237",
+        "H△G",
+        "HAG",
+        "7GsiDAKduqD0ezEeOWeldb",
+        "1060172245",
+        "12320406",
+        "UCsZe6WFbxwaUw-oqo3GBUGA"
+      ]
+    },
+    {
+      "id": "us_3517",
+      "anime": "The Fledgling Demon Lord's Starter Shop",
+      "song": "Chou Kaisei Continue!!",
+      "artist": "Oozora Subaru",
+      "artistDisplay": "Oozora Subaru",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/09dbd6ecac6a914468510408e2cda5861383256e@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Chou Kaisei Continue!!",
+        "超快晴コンティニュー！！"
+      ],
+      "animeCandidates": [
+        "The Fledgling Demon Lord's Starter Shop",
+        "Sudachi no Maoujou",
+        "すだちの魔王城"
+      ],
+      "artistCandidates": [
+        "26029",
+        "Oozora Subaru",
+        "大空スバル"
+      ]
+    },
+    {
+      "id": "us_3516",
+      "anime": "The Fledgling Demon Lord's Starter Shop",
+      "song": "Seishun Youbi",
+      "artist": "Mega Shinnosuke",
+      "artistDisplay": "Mega Shinnosuke",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/09dbd6ecac6a914468510408e2cda5861383256e@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Seishun Youbi",
+        "青春曜日"
+      ],
+      "animeCandidates": [
+        "The Fledgling Demon Lord's Starter Shop",
+        "Sudachi no Maoujou",
+        "すだちの魔王城"
+      ],
+      "artistCandidates": [
+        "18587",
+        "Mega Shinnosuke",
+        "メガシンノスケ",
+        "72owWXEwmyfKq3ajrajPAN",
+        "1439039177",
+        "52662242",
+        "UCz3WrhUL022J3PILUmOTE7Q"
+      ]
+    },
+    {
+      "id": "us_3515",
+      "anime": "Cardfight!! Vanguard Veil Lift",
+      "song": "Believe in my existence",
+      "artist": "RAISE A SUILEN",
+      "artistDisplay": "RAISE A SUILEN",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4@2xl.png",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Believe in my existence"
+      ],
+      "animeCandidates": [
+        "Cardfight!! Vanguard Veil Lift",
+        "カードファイト!! ヴァンガード ベールリフト"
+      ],
+      "artistCandidates": [
+        "1205",
+        "RAISE A SUILEN",
+        "6zPsF3A9PvZ4s0NG6z76up",
+        "1444590736",
+        "80876312",
+        "UC6HBeGmc_k9pjjpkbLBrZKA"
+      ]
+    },
+    {
+      "id": "us_3514",
+      "anime": "Cardfight!! Vanguard Veil Lift",
+      "song": "Silveil",
+      "artist": "FAKE TYPE.",
+      "artistDisplay": "FAKE TYPE.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4@2xl.png",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Silveil",
+        "シルベール"
+      ],
+      "animeCandidates": [
+        "Cardfight!! Vanguard Veil Lift",
+        "カードファイト!! ヴァンガード ベールリフト"
+      ],
+      "artistCandidates": [
+        "12290",
+        "FAKE TYPE.",
+        "FAKE TYPE",
+        "3wvCMqwyJachksGLF0kjMJ",
+        "890315054",
+        "121363622",
+        "UC6xrX65hmPyL1BV_OmmEb3w"
       ]
     },
     {
@@ -939,7 +940,8 @@
         "音羽-otoha-",
         "0FWjVS3rnr70HEuhNl0JjR",
         "1607448030",
-        "194055247"
+        "194055247",
+        "UC1LpUkuPpAwDSzfxAJKLs8w"
       ]
     },
     {
@@ -954,7 +956,7 @@
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/68aa4728af1bf62a0d370958c314fd5ac4ca073f@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a93d2f1fef621db3686995ea9d89f6673bd66781@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -997,124 +999,6 @@
         "1451293443",
         "91021012",
         "UCcM2nwYSXoS0pRpljTefmpg"
-      ]
-    },
-    {
-      "id": "us_3502",
-      "anime": "Red Riding Hood: A Detective Story",
-      "song": "Akai Hood ni Goyoujin",
-      "artist": "SAK",
-      "artistDisplay": "SAK",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b35b22ac0f0fc98c84f93d42104c5b95a45d2acb@2xl.webp",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Akai Hood ni Goyoujin",
-        "赤いフードにご用心"
-      ],
-      "animeCandidates": [
-        "Red Riding Hood: A Detective Story",
-        "Akazukin, Tabi no Tochuu de Shitai to Deau.",
-        "赤ずきん、旅の途中で死体と出会う。",
-        "Little Red Riding Hood..."
-      ],
-      "artistCandidates": [
-        "19168",
-        "SAK",
-        "朔雀",
-        "0ZQ3TRg1HZ5me1m6UH7F2D",
-        "1828323583",
-        "337615501",
-        "UC0B12h-dYUDj3xsXlxysDww"
-      ]
-    },
-    {
-      "id": "us_3501",
-      "anime": "Red Riding Hood: A Detective Story",
-      "song": "Trick and Treat",
-      "artist": "harmoe",
-      "artistDisplay": "harmoe",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b35b22ac0f0fc98c84f93d42104c5b95a45d2acb@2xl.webp",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Trick and Treat"
-      ],
-      "animeCandidates": [
-        "Red Riding Hood: A Detective Story",
-        "Akazukin, Tabi no Tochuu de Shitai to Deau.",
-        "赤ずきん、旅の途中で死体と出会う。",
-        "Little Red Riding Hood..."
-      ],
-      "artistCandidates": [
-        "12612",
-        "harmoe",
-        "4wegqzSv4E67Hjwsu0kpHt",
-        "1556435217",
-        "125329182",
-        "UCtm9-e-iiVBrzBZygnB5EIw"
       ]
     },
     {
@@ -1551,6 +1435,124 @@
       "animethemesVideo": null
     },
     {
+      "id": "us_3502",
+      "anime": "Red Riding Hood: A Detective Story",
+      "song": "Akai Hood ni Goyoujin",
+      "artist": "SAK",
+      "artistDisplay": "SAK",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9a8077b2333c1c27f96e775ca219e9df090c0b73@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Akai Hood ni Goyoujin",
+        "赤いフードにご用心"
+      ],
+      "animeCandidates": [
+        "Red Riding Hood: A Detective Story",
+        "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+        "赤ずきん、旅の途中で死体と出会う。",
+        "Little Red Riding Hood..."
+      ],
+      "artistCandidates": [
+        "19168",
+        "SAK",
+        "朔雀",
+        "0ZQ3TRg1HZ5me1m6UH7F2D",
+        "1828323583",
+        "337615501",
+        "UC0B12h-dYUDj3xsXlxysDww"
+      ]
+    },
+    {
+      "id": "us_3501",
+      "anime": "Red Riding Hood: A Detective Story",
+      "song": "Trick and Treat",
+      "artist": "harmoe",
+      "artistDisplay": "harmoe",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9a8077b2333c1c27f96e775ca219e9df090c0b73@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Trick and Treat"
+      ],
+      "animeCandidates": [
+        "Red Riding Hood: A Detective Story",
+        "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+        "赤ずきん、旅の途中で死体と出会う。",
+        "Little Red Riding Hood..."
+      ],
+      "artistCandidates": [
+        "12612",
+        "harmoe",
+        "4wegqzSv4E67Hjwsu0kpHt",
+        "1556435217",
+        "125329182",
+        "UCtm9-e-iiVBrzBZygnB5EIw"
+      ]
+    },
+    {
       "id": "27894",
       "anime": "Inherit the Winds",
       "song": "Jinsuke no Theme",
@@ -1745,59 +1747,6 @@
         "1281384242",
         "13290779",
         "UCnZK-AT0Yrx8uXcFRqUy87g"
-      ]
-    },
-    {
-      "id": "us_3490",
-      "anime": "Murciélago",
-      "song": "CRUSH'EM ALL",
-      "artist": "EMNW",
-      "artistDisplay": "EMNW",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/68aa4728af1bf62a0d370958c314fd5ac4ca073f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "CRUSH'EM ALL"
-      ],
-      "animeCandidates": [
-        "Murciélago",
-        "ムルシエラゴ",
-        "Murcielago"
-      ],
-      "artistCandidates": [
-        "25968",
-        "EMNW"
       ]
     },
     {
@@ -2093,72 +2042,6 @@
       ]
     },
     {
-      "id": "us_3492",
-      "anime": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-      "song": "PULLME!",
-      "artist": "INE",
-      "artistDisplay": "INE & KAF",
-      "artistDisplayCount": 2,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8340d04a934f440e39ab67afad73ae5a21957212@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "PULLME!",
-        "プルミー！",
-        "PULL ME!"
-      ],
-      "animeCandidates": [
-        "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-        "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
-        "Gacha Girls Corps"
-      ],
-      "artistCandidates": [
-        "25969",
-        "INE",
-        "伊根",
-        "4004",
-        "KAF",
-        "花譜",
-        "2c32JruIkUyfdycHmhIph4",
-        "1503255391",
-        "5mXY04xvGDM4lvJuxeend9",
-        "12953519",
-        "150992792",
-        "1266706428",
-        "UCEXco8mY5FNYsZA-uM2i3Zw"
-      ]
-    },
-    {
       "id": "us_3486",
       "anime": "Mobile Suit Gundam SEED Freedom Zero",
       "song": "Reverse",
@@ -2222,6 +2105,125 @@
         "338161170",
         "7951442",
         "UCKax69FSPtSFMpYHBQVzqxg"
+      ]
+    },
+    {
+      "id": "us_3490",
+      "anime": "Murciélago",
+      "song": "CRUSH'EM ALL",
+      "artist": "EMNW",
+      "artistDisplay": "EMNW",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a93d2f1fef621db3686995ea9d89f6673bd66781@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "CRUSH'EM ALL"
+      ],
+      "animeCandidates": [
+        "Murciélago",
+        "ムルシエラゴ",
+        "Murcielago"
+      ],
+      "artistCandidates": [
+        "25968",
+        "EMNW"
+      ]
+    },
+    {
+      "id": "us_3492",
+      "anime": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+      "song": "PULLME!",
+      "artist": "INE",
+      "artistDisplay": "INE & KAF",
+      "artistDisplayCount": 2,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18198b75d24f9ad843953ef6367f1abc1f4e651f@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "PULLME!",
+        "プルミー！",
+        "PULL ME!"
+      ],
+      "animeCandidates": [
+        "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+        "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+        "Gacha Girls Corps"
+      ],
+      "artistCandidates": [
+        "25969",
+        "INE",
+        "伊根",
+        "4004",
+        "KAF",
+        "花譜",
+        "2c32JruIkUyfdycHmhIph4",
+        "1503255391",
+        "5mXY04xvGDM4lvJuxeend9",
+        "12953519",
+        "150992792",
+        "1266706428",
+        "UCEXco8mY5FNYsZA-uM2i3Zw"
       ]
     },
     {
