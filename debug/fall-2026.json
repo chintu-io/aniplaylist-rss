@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 262,
+  "resultCount": 263,
   "animeThemesChecked": 162,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 36,
   "algoliaResponses": 17,
   "hitArrays": 34,
-  "rawHits": 262,
-  "uniqueHits": 262,
-  "normalized": 262,
+  "rawHits": 263,
+  "uniqueHits": 263,
+  "normalized": 263,
   "withSpotify": 231,
   "withApple": 233,
   "withDetailUrl": 234,
   "resolvedSpotify": 231,
-  "recordThumbnails": 262,
+  "recordThumbnails": 263,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -293,23 +293,19 @@
       ]
     },
     {
-      "id": "28306",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Pitch Black",
-      "artist": "STELLATUS",
-      "artistDisplay": "STELLATUS, Nao Toyama, Rei Nakashima & Nonoka Oobuchi",
-      "artistDisplayCount": 4,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 1, 3, 5)",
-      "episodes": [
-        "1",
-        "3",
-        "5"
-      ],
-      "spotify": "https://open.spotify.com/track/6AnrEALoY9WbXVIgykDsvM",
-      "apple": "https://geo.music.apple.com/album/6826103456?i=6826103457&at=1001l384j&ct=website-dark-machine-the-ani-in-ep-1-3-5&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e23d8150e002e9e017e5bc8222bbf31e2390fe54@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-insert-song-pitch-black",
+      "id": "us_3518",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Original Soundtrack",
+      "artist": "Tomoki Kikuya",
+      "artistDisplay": "Tomoki Kikuya",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbd963588fc4cd1b5646237c064bd087c2fa3ef4@2xl.jpg",
+      "detailUrl": "",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -322,11 +318,7 @@
         "updated_at",
         "season",
         "artists",
-        "links",
-        "platforms",
-        "preview_url",
         "song_key",
-        "episodes",
         "song_type",
         "song_type_short",
         "anime_titles",
@@ -334,39 +326,35 @@
         "thumbnail_hash",
         "blur_image",
         "display_artists",
-        "label",
         "short_link",
-        "status",
         "tags",
-        "other_link_ids",
+        "web",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "Pitch Black"
+        "Original Soundtrack",
+        "オリジナルサウンドトラック"
       ],
       "animeCandidates": [
-        "DARK MACHINE: The Animation",
-        "DARK MACHINE -The Animation-",
-        "DARK MACHINE THE ANIMATION"
+        "Even the Student Council Has Its Holes!",
+        "Seitokai ni mo Ana wa Aru!",
+        "生徒会にも穴はある！",
+        "There Is Also a Hole in the Student Organization!"
       ],
       "artistCandidates": [
-        "25813",
-        "STELLATUS",
-        "5Gc2maIYuCIBabPMzIy24T",
-        "6823022818",
-        "424920641",
-        "2231",
-        "Nao Toyama",
-        "東山奈央",
-        "Nao Touyama",
-        "Nao Tōyama",
-        "5FQ4vbNwpE1wFGoOPecJB9",
-        "UCiyiF5Kf2BAXmi8Ae-VOl3w",
-        "14465",
-        "Rei Nakashima",
-        "中島怜",
-        "7pQmC6NNs7KvWfrYKmqPbo"
+        "4476",
+        "Tomoki Kikuya",
+        "菊谷知樹",
+        "7uvQhdA2z9b5Azlk46U4I0",
+        "1559947679",
+        "266649199",
+        "1531978002",
+        "7zsxu3RPbAIUibMpjFW4ZI",
+        "7166596",
+        "5971138",
+        "UCj2Jo7mHXjld4_CQGWbYAqw",
+        "UCmesJhsTti4gFqEKdTUMkng"
       ]
     }
   ],
@@ -413,16 +401,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/709549471307f24e20d8a81ceb4cde48acb192cc@2xl.jpg"
     },
     {
-      "id": "28306",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/e23d8150e002e9e017e5bc8222bbf31e2390fe54.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LHEM%tS64Ujb?wW=IAoMDgjck7n~",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/e23d8150e002e9e017e5bc8222bbf31e2390fe54@2xl.jpg"
-    },
-    {
       "id": "us_3518",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/bbd963588fc4cd1b5646237c064bd087c2fa3ef4.jpg",
@@ -433,6 +411,16 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/bbd963588fc4cd1b5646237c064bd087c2fa3ef4@2xl.jpg"
     },
     {
+      "id": "28358",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L7BM=4-;004:01IU_2?a~qjbIBR+",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
+    },
+    {
       "id": "28085",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82.jpg",
@@ -441,6 +429,26 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg"
+    },
+    {
+      "id": "us_3525",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/fca5234a102fbcd96489b441c4ce2aeb2a419240.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L7IgQ3v}01IU00$j~BM{Q7xZ=Xni",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/fca5234a102fbcd96489b441c4ce2aeb2a419240@2xl.jpg"
+    },
+    {
+      "id": "28306",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/e23d8150e002e9e017e5bc8222bbf31e2390fe54.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LHEM%tS64Ujb?wW=IAoMDgjck7n~",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/e23d8150e002e9e017e5bc8222bbf31e2390fe54@2xl.jpg"
     },
     {
       "id": "27821",
@@ -463,44 +471,24 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
     },
     {
-      "id": "28084",
+      "id": "27900",
       "thumbnailType": "string",
-      "thumbnail": "thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873.jpg",
+      "thumbnail": "thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b.jpeg",
       "thumbnailHashType": "string",
-      "thumbnail_hash": "LoM7[Yo~%fMy?wNGM{oJxuWBV@of",
+      "thumbnail_hash": "L79$IS3CO@}a1c,DniJ73A{},tKO",
       "blurImageType": "number",
       "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg"
-    },
-    {
-      "id": "27992",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/707fd0db5aeec803c5e71530f37d074ce87b58cb.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LLDcdT~DwJ-i_Ms=M|t3R+R*SwRS",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/707fd0db5aeec803c5e71530f37d074ce87b58cb@2xl.jpg"
-    },
-    {
-      "id": "27905",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/b78bf209dca7474c0e429e19c89b314e025859fd.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LJK^dIpc5r4oti9GtS4n?^4:NJ$y",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/b78bf209dca7474c0e429e19c89b314e025859fd@2xl.jpg"
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg"
     }
   ],
-  "expectedHits": 262,
+  "expectedHits": 263,
   "expectedPages": 17,
   "receivedPages": 17,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -508,7 +496,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -516,7 +504,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -524,7 +512,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -532,7 +520,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -540,7 +528,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -548,7 +536,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -556,7 +544,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -564,7 +552,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -572,7 +560,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -580,7 +568,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -588,7 +576,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -596,7 +584,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -604,7 +592,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -612,7 +600,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -620,7 +608,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -628,7 +616,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -636,7 +624,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -644,7 +632,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -652,7 +640,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -660,7 +648,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -668,7 +656,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -676,7 +664,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -684,7 +672,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -692,7 +680,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -700,7 +688,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -708,7 +696,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -716,7 +704,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -724,7 +712,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -732,7 +720,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -740,7 +728,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -748,7 +736,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -756,15 +744,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 262,
+      "nbHits": 263,
       "hitsPerPage": 16,
       "nbPages": 17,
-      "count": 6
+      "count": 7
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -1044,6 +1032,255 @@
       "animethemesVideo": null
     },
     {
+      "id": "us_3518",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Original Soundtrack",
+      "artist": "Tomoki Kikuya",
+      "artistDisplay": "Tomoki Kikuya",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbd963588fc4cd1b5646237c064bd087c2fa3ef4@2xl.jpg",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "オリジナルサウンドトラック"
+      ],
+      "animeCandidates": [
+        "Even the Student Council Has Its Holes!",
+        "Seitokai ni mo Ana wa Aru!",
+        "生徒会にも穴はある！",
+        "There Is Also a Hole in the Student Organization!"
+      ],
+      "artistCandidates": [
+        "4476",
+        "Tomoki Kikuya",
+        "菊谷知樹",
+        "7uvQhdA2z9b5Azlk46U4I0",
+        "1559947679",
+        "266649199",
+        "1531978002",
+        "7zsxu3RPbAIUibMpjFW4ZI",
+        "7166596",
+        "5971138",
+        "UCj2Jo7mHXjld4_CQGWbYAqw",
+        "UCmesJhsTti4gFqEKdTUMkng"
+      ]
+    },
+    {
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "artist": "Nowlu",
+      "artistDisplay": "Nowlu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
+      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Iki",
+        "息"
+      ],
+      "animeCandidates": [
+        "Fool Night",
+        "フールナイト"
+      ],
+      "artistCandidates": [
+        "12154",
+        "Nowlu",
+        "0TAhk9VlgZqLcM4wn5nUpO",
+        "1616530162",
+        "164981917",
+        "UCXletLKBp8lJsi7KpItRMNQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28085",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Kumo o Nuke Kazashimo e Watashi dake",
+      "artist": "Yorushika",
+      "artistDisplay": "Yorushika",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
+      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kumo o Nuke Kazashimo e Watashi dake",
+        "雲を抜け風下へ私だけ",
+        "Beyond the Clouds, Only Me Downwind"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "The Pharmacist's Monologue",
+        "Drugstore Soliloquy",
+        "薬屋のひとりごと 第3期"
+      ],
+      "artistCandidates": [
+        "3396",
+        "Yorushika",
+        "ヨルシカ",
+        "4UK2Lzi6fBfUi9rpDt6cik",
+        "1250709916",
+        "67898492",
+        "UCabLXblrQG4cO8F9qdd4Xsw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "us_3525",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "artist": "Girls Archives.",
+      "artistDisplay": "Girls Archives.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fca5234a102fbcd96489b441c4ce2aeb2a419240@2xl.jpg",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "ZendaiMimon"
+      ],
+      "animeCandidates": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "artistCandidates": [
+        "23749",
+        "Girls Archives.",
+        "4iAzYOFlBDA9cIJtwWF97h",
+        "6793339708",
+        "407244782",
+        "UCvxRTtOaZuGIWt9tlapDSuA"
+      ]
+    },
+    {
       "id": "28306",
       "anime": "DARK MACHINE: The Animation",
       "song": "Pitch Black",
@@ -1119,138 +1356,6 @@
         "中島怜",
         "7pQmC6NNs7KvWfrYKmqPbo"
       ]
-    },
-    {
-      "id": "us_3518",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Original Soundtrack",
-      "artist": "Tomoki Kikuya",
-      "artistDisplay": "Tomoki Kikuya",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbd963588fc4cd1b5646237c064bd087c2fa3ef4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "オリジナルサウンドトラック"
-      ],
-      "animeCandidates": [
-        "Even the Student Council Has Its Holes!",
-        "Seitokai ni mo Ana wa Aru!",
-        "生徒会にも穴はある！",
-        "There Is Also a Hole in the Student Organization!"
-      ],
-      "artistCandidates": [
-        "4476",
-        "Tomoki Kikuya",
-        "菊谷知樹",
-        "7uvQhdA2z9b5Azlk46U4I0",
-        "1559947679",
-        "266649199",
-        "1531978002",
-        "7zsxu3RPbAIUibMpjFW4ZI",
-        "7166596",
-        "5971138",
-        "UCj2Jo7mHXjld4_CQGWbYAqw",
-        "UCmesJhsTti4gFqEKdTUMkng"
-      ]
-    },
-    {
-      "id": "28085",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Kumo o Nuke Kazashimo e Watashi dake",
-      "artist": "Yorushika",
-      "artistDisplay": "Yorushika",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
-      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kumo o Nuke Kazashimo e Watashi dake",
-        "雲を抜け風下へ私だけ",
-        "Beyond the Clouds, Only Me Downwind"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries Season 3",
-        "Kusuriya no Hitorigoto 3rd Season",
-        "The Pharmacist's Monologue",
-        "Drugstore Soliloquy",
-        "薬屋のひとりごと 第3期"
-      ],
-      "artistCandidates": [
-        "3396",
-        "Yorushika",
-        "ヨルシカ",
-        "4UK2Lzi6fBfUi9rpDt6cik",
-        "1250709916",
-        "67898492",
-        "UCabLXblrQG4cO8F9qdd4Xsw"
-      ],
-      "animethemesVideo": null
     },
     {
       "id": "27821",
@@ -1386,6 +1491,136 @@
       "animethemesVideo": null
     },
     {
+      "id": "27900",
+      "anime": "Black Clover 2nd Season",
+      "song": "Kienai Riyuu",
+      "artist": "WANIMA",
+      "artistDisplay": "WANIMA",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/1kAjMWyq8IBfh5JMhUX4Zx",
+      "apple": "https://geo.music.apple.com/album/6812683549?i=6812683552&at=1001l384j&ct=website-black-clover-2nd-season-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/black-clover-2nd-season-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kienai Riyuu",
+        "消えない理由"
+      ],
+      "animeCandidates": [
+        "Black Clover 2nd Season",
+        "ブラッククローバー 2nd season",
+        "Black Clover Season 2"
+      ],
+      "artistCandidates": [
+        "1774",
+        "WANIMA",
+        "6YqdtpUutxodni6lUD4stM",
+        "936535085",
+        "8554024",
+        "UC_SxYlf03VsYYBJTXTZj7kw",
+        "25502",
+        "TV Tokyo Anime",
+        "テレ東アニメ",
+        "UC0OXPEQRKArB_EVyFMwDbAQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27870",
+      "anime": "The Ramparts of Ice Season 2",
+      "song": "Hanakage",
+      "artist": "Superfly",
+      "artistDisplay": "Superfly",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3ggbBGIGIjY8B5mJATYFpF",
+      "apple": "https://geo.music.apple.com/album/6813041853?i=6813042539&at=1001l384j&ct=website-the-ramparts-of-ice-season-2-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-ramparts-of-ice-season-2-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Hanakage",
+        "花蔭"
+      ],
+      "animeCandidates": [
+        "The Ramparts of Ice Season 2",
+        "Koori no Jouheki 2nd Season",
+        "氷の城壁 第2期"
+      ],
+      "artistCandidates": [
+        "372",
+        "Superfly",
+        "5M8AXrOifBT8elkLKbGPQZ",
+        "150974880",
+        "142878",
+        "UCarJ-jLDuyHOlRXzIcqL4oQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "28084",
       "anime": "The Ramparts of Ice Season 2",
       "song": "Escort",
@@ -1445,6 +1680,66 @@
         "1081410768",
         "12421168",
         "UCx0PImuCTAcomS3v-cZOBDA"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28357",
+      "anime": "Fool Night",
+      "song": "Shake! spit out",
+      "artist": "Tempalay",
+      "artistDisplay": "Tempalay",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/7JwSY9czYqzYpLiz3oQtep",
+      "apple": "https://geo.music.apple.com/album/6832440634?i=6832440635&at=1001l384j&ct=website-fool-night-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Shake! spit out"
+      ],
+      "animeCandidates": [
+        "Fool Night",
+        "フールナイト"
+      ],
+      "artistCandidates": [
+        "13788",
+        "Tempalay",
+        "5IlQkA8Lq4X0dOWHBumeJP",
+        "1041632537",
+        "9488316",
+        "UCfbzpFkr-Idf7e4TdLudMEQ"
       ],
       "animethemesVideo": null
     },
@@ -1634,6 +1929,75 @@
         "388343274",
         "1043542",
         "UCtlXP5iI7TgKj_BI636L8Qw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27823",
+      "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+      "song": "Shinu ka Ikiru ka",
+      "artist": "Yuki Chiba",
+      "artistDisplay": "Yuki Chiba",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/7vdZztyuzNX1joqkbhWBxX",
+      "apple": "https://geo.music.apple.com/album/6809991313?i=6809991318&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e401524581656fa101348307b5daabc8550975f7@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Shinu ka Ikiru ka",
+        "死ぬか生きるか",
+        "Shinukaikiruka"
+      ],
+      "animeCandidates": [
+        "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+        "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd - 3rd STAGE",
+        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd - 3rd STAGE",
+        "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+        "SBR",
+        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE"
+      ],
+      "artistCandidates": [
+        "24741",
+        "Yuki Chiba",
+        "千葉雄喜",
+        "6Qhgat07PNOdnJSnCXJigu",
+        "1727997785",
+        "1337238",
+        "UCnPf2oZPzg_pxf6RzjUoCgw"
       ],
       "animethemesVideo": null
     },
@@ -1971,6 +2335,73 @@
       "animethemesVideo": null
     },
     {
+      "id": "27895",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "AIYOU",
+      "artist": "Eve",
+      "artistDisplay": "Eve",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/1f7KBWNrO9RivlTCfzlOi7",
+      "apple": "https://geo.music.apple.com/album/6833893324?i=6833893325&at=1001l384j&ct=website-the-apothecary-diaries-season-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "AIYOU"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "The Pharmacist's Monologue",
+        "Drugstore Soliloquy",
+        "薬屋のひとりごと 第3期"
+      ],
+      "artistCandidates": [
+        "1376",
+        "Eve",
+        "58oPVy7oihAEXE0Ott6JOf",
+        "1080967231",
+        "69128312",
+        "UCcjpUrxD6_eT09KnzIg3U3A",
+        "24642",
+        "TOHO animation",
+        "UC14Yc2Qv92DMuyNRlHvpo2Q"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -2168,73 +2599,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "27900",
-      "anime": "Black Clover 2nd Season",
-      "song": "Kienai Riyuu",
-      "artist": "WANIMA",
-      "artistDisplay": "WANIMA",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/1kAjMWyq8IBfh5JMhUX4Zx",
-      "apple": "https://geo.music.apple.com/album/6812683549?i=6812683552&at=1001l384j&ct=website-black-clover-2nd-season-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/black-clover-2nd-season-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kienai Riyuu",
-        "消えない理由"
-      ],
-      "animeCandidates": [
-        "Black Clover 2nd Season",
-        "ブラッククローバー 2nd season",
-        "Black Clover Season 2"
-      ],
-      "artistCandidates": [
-        "1774",
-        "WANIMA",
-        "6YqdtpUutxodni6lUD4stM",
-        "936535085",
-        "8554024",
-        "UC_SxYlf03VsYYBJTXTZj7kw",
-        "25502",
-        "TV Tokyo Anime",
-        "テレ東アニメ",
-        "UC0OXPEQRKArB_EVyFMwDbAQ"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "28076",
       "anime": "Dragon Ball Super: Beerus",
       "song": "Kanpeki no Peki",
@@ -2369,397 +2733,6 @@
         "409596672"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "27940",
-      "anime": "Ao Ashi Season 2",
-      "song": "Triangle",
-      "artist": "Ai Higuchi",
-      "artistDisplay": "Ai Higuchi",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
-      "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e3f333b6a543fc5234d1113bdffe4a3f6b67cebe@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Triangle",
-        "トライアングル"
-      ],
-      "animeCandidates": [
-        "Ao Ashi Season 2",
-        "アオアシ Season2",
-        "Aoashi Season 2"
-      ],
-      "artistCandidates": [
-        "712",
-        "Ai Higuchi",
-        "ヒグチアイ",
-        "4GxWcui9BlMJH9VOOK5wav",
-        "328815944",
-        "46988452",
-        "UC8aw_ot8rVqpwRoN_DGkSTA",
-        "25509",
-        "ShoPro Anime Channel",
-        "ShoProアニメチャンネル",
-        "UC-cXutYzvqARF5wNKx1KCNA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "artist": "Tsuneo Imahori",
-      "artistDisplay": "Tsuneo Imahori",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "10"
-      ],
-      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
-      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Leaving the City"
-      ],
-      "animeCandidates": [
-        "Cyberpunk: Edgerunners 2",
-        "サイバーパンク エッジランナーズ2",
-        "Cyberpunk Edgerunners 2"
-      ],
-      "artistCandidates": [
-        "1837",
-        "Tsuneo Imahori",
-        "今堀恒雄",
-        "5pfYZjQ34Czl0aQcWxQSmp",
-        "370520870",
-        "11976226",
-        "UC7RtDBi02SYEqSUKn2Qf3Uw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28060",
-      "anime": "Firefly Wedding",
-      "song": "Yumegokochi",
-      "artist": "TOOBOE",
-      "artistDisplay": "TOOBOE",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3i3FrUmNLW2C7Kg3d1teK2",
-      "apple": "https://geo.music.apple.com/album/6810941092?i=6810941097&at=1001l384j&ct=website-firefly-wedding-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e81c08137c426d629cfb6f95cf4ddffef13a1eea@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/firefly-wedding-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Yumegokochi",
-        "夢心地"
-      ],
-      "animeCandidates": [
-        "Firefly Wedding",
-        "Hotaru no Yomeiri",
-        "ホタルの嫁入り",
-        "Les Noces des Lucioles"
-      ],
-      "artistCandidates": [
-        "13175",
-        "TOOBOE",
-        "0HZLpOSMHpalBlUnONhynN",
-        "1534682693",
-        "109350802",
-        "UCLI_vItz-HMYnbh1OmKCD6w"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "27979",
-      "anime": "Nia Liston: The Merciless Maiden",
-      "song": "RESPAWN!!",
-      "artist": "Tsunomaki Watame",
-      "artistDisplay": "Tsunomaki Watame",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0PNkniK6K47YBy4QpmM1nG",
-      "apple": "https://geo.music.apple.com/album/6813373403?i=6813373404&at=1001l384j&ct=website-nia-liston-the-merciless-maid-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/de376ae890066838bfa7ac09ebf8952a7c85ddf0@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/nia-liston-the-merciless-maiden-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "RESPAWN!!",
-        "リスポーン!!"
-      ],
-      "animeCandidates": [
-        "Nia Liston: The Merciless Maiden",
-        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
-        "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
-      ],
-      "artistCandidates": [
-        "12291",
-        "Tsunomaki Watame",
-        "角巻わため",
-        "Watame Tsunomaki",
-        "68609MOnEU86kVyMf26JnM",
-        "1535893459",
-        "110211102",
-        "UCX2NCyh8ipCoydn1iKWyM_Q"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28312",
-      "anime": "Tokyo Revengers: War of the Three Titan Arc",
-      "song": "Original Soundtrack",
-      "artist": "Hiroaki Tsutsumi",
-      "artistDisplay": "Hiroaki Tsutsumi",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/4Hi5b3quDrK9wjT6SKOSUZ",
-      "apple": "https://geo.music.apple.com/album/6827479496?at=1001l384j&ct=website-tokyo-revengers-war-of-the-t-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/87d1da6c3e33f75ee83b673a5681f65ffebf0662@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/tokyo-revengers-war-of-the-three-titan-arc-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "TVアニメ『東京リベンジャーズ』三天戦争編 オリジナル・サウンドトラック"
-      ],
-      "animeCandidates": [
-        "Tokyo Revengers: War of the Three Titan Arc",
-        "Tokyo Revengers: Santen Sensou-hen",
-        "東京リベンジャーズ 三天戦争編",
-        "Tokyo Revengers: War of the Three Titans Arc"
-      ],
-      "artistCandidates": [
-        "1024",
-        "Hiroaki Tsutsumi",
-        "堤博明",
-        "堤 博明",
-        "4uXJgaCc1GtHWtFq8CmPmQ",
-        "977896275",
-        "118070312",
-        "UCryC22FtgLGUvq5kk2ckvlA"
-      ]
-    },
-    {
-      "id": "us_3494",
-      "anime": "The Ramparts of Ice Season 2",
-      "song": "Original Soundtrack",
-      "artist": "Kanade Sakuma",
-      "artistDisplay": "Kanade Sakuma & Natsumi Tabuchi",
-      "artistDisplayCount": 2,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg",
-      "detailUrl": "",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack"
-      ],
-      "animeCandidates": [
-        "The Ramparts of Ice Season 2",
-        "Koori no Jouheki 2nd Season",
-        "氷の城壁 第2期"
-      ],
-      "artistCandidates": [
-        "8703",
-        "Kanade Sakuma",
-        "佐久間奏",
-        "1585074655",
-        "53GIPMibR7O2ak0XyKzuiC",
-        "8696",
-        "Natsumi Tabuchi",
-        "田渕夏海",
-        "1002271228",
-        "69iWHDSfFZVhJNE9aU4Okd",
-        "0PColEx87RduueoSfuznTj",
-        "71053592"
-      ]
     }
   ],
   "sourceMetadataSamples": [
@@ -3318,11 +3291,11 @@
       "detailUrl": "https://aniplaylist.com/play/witch-on-the-holy-night-ending"
     },
     {
-      "id": "28306",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Pitch Black",
-      "kind": "IN",
-      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-insert-song-pitch-black"
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-ending"
     },
     {
       "id": "28085",
@@ -3330,6 +3303,13 @@
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening"
+    },
+    {
+      "id": "28306",
+      "anime": "DARK MACHINE: The Animation",
+      "song": "Pitch Black",
+      "kind": "IN",
+      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-insert-song-pitch-black"
     },
     {
       "id": "27821",
@@ -3346,11 +3326,32 @@
       "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening"
     },
     {
+      "id": "27900",
+      "anime": "Black Clover 2nd Season",
+      "song": "Kienai Riyuu",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/black-clover-2nd-season-opening"
+    },
+    {
+      "id": "27870",
+      "anime": "The Ramparts of Ice Season 2",
+      "song": "Hanakage",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/the-ramparts-of-ice-season-2-ending"
+    },
+    {
       "id": "28084",
       "anime": "The Ramparts of Ice Season 2",
       "song": "Escort",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/the-ramparts-of-ice-season-2-opening"
+    },
+    {
+      "id": "28357",
+      "anime": "Fool Night",
+      "song": "Shake! spit out",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-opening"
     },
     {
       "id": "27992",
@@ -3372,6 +3373,13 @@
       "song": "Period",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/firefly-wedding-opening"
+    },
+    {
+      "id": "27823",
+      "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+      "song": "Shinu ka Ikiru ka",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-ending"
     },
     {
       "id": "28130",
@@ -3409,6 +3417,13 @@
       "detailUrl": "https://aniplaylist.com/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-ending"
     },
     {
+      "id": "27895",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "AIYOU",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-ending"
+    },
+    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -3428,13 +3443,6 @@
       "song": "Mada Uso ni Naranai",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending"
-    },
-    {
-      "id": "27900",
-      "anime": "Black Clover 2nd Season",
-      "song": "Kienai Riyuu",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/black-clover-2nd-season-opening"
     },
     {
       "id": "28076",
@@ -3463,41 +3471,6 @@
       "song": "Leaving the City",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10"
-    },
-    {
-      "id": "28060",
-      "anime": "Firefly Wedding",
-      "song": "Yumegokochi",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/firefly-wedding-ending"
-    },
-    {
-      "id": "27979",
-      "anime": "Nia Liston: The Merciless Maiden",
-      "song": "RESPAWN!!",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/nia-liston-the-merciless-maiden-opening"
-    },
-    {
-      "id": "28312",
-      "anime": "Tokyo Revengers: War of the Three Titan Arc",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/tokyo-revengers-war-of-the-three-titan-arc-original-soundtrack"
-    },
-    {
-      "id": "28147",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "There's Gonna Be A Parade!",
-      "kind": "IN",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-7-theres-gonna-be-a-parade"
-    },
-    {
-      "id": "28050",
-      "anime": "Ranma ½ (2024) 3rd Season",
-      "song": "Kawaikunai",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/ranma-2024-3rd-season-ending"
     }
   ],
   "usableSamples": [
@@ -3774,6 +3747,134 @@
       "animethemesVideo": null
     },
     {
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "artist": "Nowlu",
+      "artistDisplay": "Nowlu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
+      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Iki",
+        "息"
+      ],
+      "animeCandidates": [
+        "Fool Night",
+        "フールナイト"
+      ],
+      "artistCandidates": [
+        "12154",
+        "Nowlu",
+        "0TAhk9VlgZqLcM4wn5nUpO",
+        "1616530162",
+        "164981917",
+        "UCXletLKBp8lJsi7KpItRMNQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28085",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Kumo o Nuke Kazashimo e Watashi dake",
+      "artist": "Yorushika",
+      "artistDisplay": "Yorushika",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
+      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kumo o Nuke Kazashimo e Watashi dake",
+        "雲を抜け風下へ私だけ",
+        "Beyond the Clouds, Only Me Downwind"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "The Pharmacist's Monologue",
+        "Drugstore Soliloquy",
+        "薬屋のひとりごと 第3期"
+      ],
+      "artistCandidates": [
+        "3396",
+        "Yorushika",
+        "ヨルシカ",
+        "4UK2Lzi6fBfUi9rpDt6cik",
+        "1250709916",
+        "67898492",
+        "UCabLXblrQG4cO8F9qdd4Xsw"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "28306",
       "anime": "DARK MACHINE: The Animation",
       "song": "Pitch Black",
@@ -3849,73 +3950,6 @@
         "中島怜",
         "7pQmC6NNs7KvWfrYKmqPbo"
       ]
-    },
-    {
-      "id": "28085",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Kumo o Nuke Kazashimo e Watashi dake",
-      "artist": "Yorushika",
-      "artistDisplay": "Yorushika",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
-      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kumo o Nuke Kazashimo e Watashi dake",
-        "雲を抜け風下へ私だけ",
-        "Beyond the Clouds, Only Me Downwind"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries Season 3",
-        "Kusuriya no Hitorigoto 3rd Season",
-        "The Pharmacist's Monologue",
-        "Drugstore Soliloquy",
-        "薬屋のひとりごと 第3期"
-      ],
-      "artistCandidates": [
-        "3396",
-        "Yorushika",
-        "ヨルシカ",
-        "4UK2Lzi6fBfUi9rpDt6cik",
-        "1250709916",
-        "67898492",
-        "UCabLXblrQG4cO8F9qdd4Xsw"
-      ],
-      "animethemesVideo": null
     },
     {
       "id": "27821",
@@ -4051,6 +4085,136 @@
       "animethemesVideo": null
     },
     {
+      "id": "27900",
+      "anime": "Black Clover 2nd Season",
+      "song": "Kienai Riyuu",
+      "artist": "WANIMA",
+      "artistDisplay": "WANIMA",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/1kAjMWyq8IBfh5JMhUX4Zx",
+      "apple": "https://geo.music.apple.com/album/6812683549?i=6812683552&at=1001l384j&ct=website-black-clover-2nd-season-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/black-clover-2nd-season-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kienai Riyuu",
+        "消えない理由"
+      ],
+      "animeCandidates": [
+        "Black Clover 2nd Season",
+        "ブラッククローバー 2nd season",
+        "Black Clover Season 2"
+      ],
+      "artistCandidates": [
+        "1774",
+        "WANIMA",
+        "6YqdtpUutxodni6lUD4stM",
+        "936535085",
+        "8554024",
+        "UC_SxYlf03VsYYBJTXTZj7kw",
+        "25502",
+        "TV Tokyo Anime",
+        "テレ東アニメ",
+        "UC0OXPEQRKArB_EVyFMwDbAQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27870",
+      "anime": "The Ramparts of Ice Season 2",
+      "song": "Hanakage",
+      "artist": "Superfly",
+      "artistDisplay": "Superfly",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3ggbBGIGIjY8B5mJATYFpF",
+      "apple": "https://geo.music.apple.com/album/6813041853?i=6813042539&at=1001l384j&ct=website-the-ramparts-of-ice-season-2-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-ramparts-of-ice-season-2-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Hanakage",
+        "花蔭"
+      ],
+      "animeCandidates": [
+        "The Ramparts of Ice Season 2",
+        "Koori no Jouheki 2nd Season",
+        "氷の城壁 第2期"
+      ],
+      "artistCandidates": [
+        "372",
+        "Superfly",
+        "5M8AXrOifBT8elkLKbGPQZ",
+        "150974880",
+        "142878",
+        "UCarJ-jLDuyHOlRXzIcqL4oQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "28084",
       "anime": "The Ramparts of Ice Season 2",
       "song": "Escort",
@@ -4110,6 +4274,66 @@
         "1081410768",
         "12421168",
         "UCx0PImuCTAcomS3v-cZOBDA"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28357",
+      "anime": "Fool Night",
+      "song": "Shake! spit out",
+      "artist": "Tempalay",
+      "artistDisplay": "Tempalay",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/7JwSY9czYqzYpLiz3oQtep",
+      "apple": "https://geo.music.apple.com/album/6832440634?i=6832440635&at=1001l384j&ct=website-fool-night-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Shake! spit out"
+      ],
+      "animeCandidates": [
+        "Fool Night",
+        "フールナイト"
+      ],
+      "artistCandidates": [
+        "13788",
+        "Tempalay",
+        "5IlQkA8Lq4X0dOWHBumeJP",
+        "1041632537",
+        "9488316",
+        "UCfbzpFkr-Idf7e4TdLudMEQ"
       ],
       "animethemesVideo": null
     },
@@ -4299,6 +4523,75 @@
         "388343274",
         "1043542",
         "UCtlXP5iI7TgKj_BI636L8Qw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27823",
+      "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+      "song": "Shinu ka Ikiru ka",
+      "artist": "Yuki Chiba",
+      "artistDisplay": "Yuki Chiba",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/7vdZztyuzNX1joqkbhWBxX",
+      "apple": "https://geo.music.apple.com/album/6809991313?i=6809991318&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e401524581656fa101348307b5daabc8550975f7@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Shinu ka Ikiru ka",
+        "死ぬか生きるか",
+        "Shinukaikiruka"
+      ],
+      "animeCandidates": [
+        "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+        "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd - 3rd STAGE",
+        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd - 3rd STAGE",
+        "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+        "SBR",
+        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE"
+      ],
+      "artistCandidates": [
+        "24741",
+        "Yuki Chiba",
+        "千葉雄喜",
+        "6Qhgat07PNOdnJSnCXJigu",
+        "1727997785",
+        "1337238",
+        "UCnPf2oZPzg_pxf6RzjUoCgw"
       ],
       "animethemesVideo": null
     },
@@ -4636,6 +4929,73 @@
       "animethemesVideo": null
     },
     {
+      "id": "27895",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "AIYOU",
+      "artist": "Eve",
+      "artistDisplay": "Eve",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/1f7KBWNrO9RivlTCfzlOi7",
+      "apple": "https://geo.music.apple.com/album/6833893324?i=6833893325&at=1001l384j&ct=website-the-apothecary-diaries-season-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "AIYOU"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "The Pharmacist's Monologue",
+        "Drugstore Soliloquy",
+        "薬屋のひとりごと 第3期"
+      ],
+      "artistCandidates": [
+        "1376",
+        "Eve",
+        "58oPVy7oihAEXE0Ott6JOf",
+        "1080967231",
+        "69128312",
+        "UCcjpUrxD6_eT09KnzIg3U3A",
+        "24642",
+        "TOHO animation",
+        "UC14Yc2Qv92DMuyNRlHvpo2Q"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -4829,73 +5189,6 @@
         "1752611254",
         "271898872",
         "UC2PTQOPrZautcQGly-U6Uqw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "27900",
-      "anime": "Black Clover 2nd Season",
-      "song": "Kienai Riyuu",
-      "artist": "WANIMA",
-      "artistDisplay": "WANIMA",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/1kAjMWyq8IBfh5JMhUX4Zx",
-      "apple": "https://geo.music.apple.com/album/6812683549?i=6812683552&at=1001l384j&ct=website-black-clover-2nd-season-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/black-clover-2nd-season-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kienai Riyuu",
-        "消えない理由"
-      ],
-      "animeCandidates": [
-        "Black Clover 2nd Season",
-        "ブラッククローバー 2nd season",
-        "Black Clover Season 2"
-      ],
-      "artistCandidates": [
-        "1774",
-        "WANIMA",
-        "6YqdtpUutxodni6lUD4stM",
-        "936535085",
-        "8554024",
-        "UC_SxYlf03VsYYBJTXTZj7kw",
-        "25502",
-        "TV Tokyo Anime",
-        "テレ東アニメ",
-        "UC0OXPEQRKArB_EVyFMwDbAQ"
       ],
       "animethemesVideo": null
     },
@@ -5168,328 +5461,6 @@
         "UC7RtDBi02SYEqSUKn2Qf3Uw"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28060",
-      "anime": "Firefly Wedding",
-      "song": "Yumegokochi",
-      "artist": "TOOBOE",
-      "artistDisplay": "TOOBOE",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3i3FrUmNLW2C7Kg3d1teK2",
-      "apple": "https://geo.music.apple.com/album/6810941092?i=6810941097&at=1001l384j&ct=website-firefly-wedding-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e81c08137c426d629cfb6f95cf4ddffef13a1eea@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/firefly-wedding-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Yumegokochi",
-        "夢心地"
-      ],
-      "animeCandidates": [
-        "Firefly Wedding",
-        "Hotaru no Yomeiri",
-        "ホタルの嫁入り",
-        "Les Noces des Lucioles"
-      ],
-      "artistCandidates": [
-        "13175",
-        "TOOBOE",
-        "0HZLpOSMHpalBlUnONhynN",
-        "1534682693",
-        "109350802",
-        "UCLI_vItz-HMYnbh1OmKCD6w"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "27979",
-      "anime": "Nia Liston: The Merciless Maiden",
-      "song": "RESPAWN!!",
-      "artist": "Tsunomaki Watame",
-      "artistDisplay": "Tsunomaki Watame",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0PNkniK6K47YBy4QpmM1nG",
-      "apple": "https://geo.music.apple.com/album/6813373403?i=6813373404&at=1001l384j&ct=website-nia-liston-the-merciless-maid-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/de376ae890066838bfa7ac09ebf8952a7c85ddf0@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/nia-liston-the-merciless-maiden-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "RESPAWN!!",
-        "リスポーン!!"
-      ],
-      "animeCandidates": [
-        "Nia Liston: The Merciless Maiden",
-        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
-        "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
-      ],
-      "artistCandidates": [
-        "12291",
-        "Tsunomaki Watame",
-        "角巻わため",
-        "Watame Tsunomaki",
-        "68609MOnEU86kVyMf26JnM",
-        "1535893459",
-        "110211102",
-        "UCX2NCyh8ipCoydn1iKWyM_Q"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28312",
-      "anime": "Tokyo Revengers: War of the Three Titan Arc",
-      "song": "Original Soundtrack",
-      "artist": "Hiroaki Tsutsumi",
-      "artistDisplay": "Hiroaki Tsutsumi",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/4Hi5b3quDrK9wjT6SKOSUZ",
-      "apple": "https://geo.music.apple.com/album/6827479496?at=1001l384j&ct=website-tokyo-revengers-war-of-the-t-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/87d1da6c3e33f75ee83b673a5681f65ffebf0662@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/tokyo-revengers-war-of-the-three-titan-arc-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "TVアニメ『東京リベンジャーズ』三天戦争編 オリジナル・サウンドトラック"
-      ],
-      "animeCandidates": [
-        "Tokyo Revengers: War of the Three Titan Arc",
-        "Tokyo Revengers: Santen Sensou-hen",
-        "東京リベンジャーズ 三天戦争編",
-        "Tokyo Revengers: War of the Three Titans Arc"
-      ],
-      "artistCandidates": [
-        "1024",
-        "Hiroaki Tsutsumi",
-        "堤博明",
-        "堤 博明",
-        "4uXJgaCc1GtHWtFq8CmPmQ",
-        "977896275",
-        "118070312",
-        "UCryC22FtgLGUvq5kk2ckvlA"
-      ]
-    },
-    {
-      "id": "28147",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "There's Gonna Be A Parade!",
-      "artist": "Paul Leonard-Morgan",
-      "artistDisplay": "Paul Leonard-Morgan",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 7)",
-      "episodes": [
-        "7"
-      ],
-      "spotify": "https://open.spotify.com/track/79u5Z1b8JZp5CbQDdD4MQi",
-      "apple": "https://geo.music.apple.com/album/1544457960?i=1544458092&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-7&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-insert-song-ep-7-theres-gonna-be-a-parade",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "There's Gonna Be A Parade!"
-      ],
-      "animeCandidates": [
-        "Cyberpunk: Edgerunners 2",
-        "サイバーパンク エッジランナーズ2",
-        "Cyberpunk Edgerunners 2"
-      ],
-      "artistCandidates": [
-        "13002",
-        "Paul Leonard-Morgan",
-        "0360rTDeUjEyBXaz2Ki00a",
-        "264822913",
-        "464569",
-        "UCTq0xhLkoXLlWD58eK4sqlQ"
-      ]
-    },
-    {
-      "id": "28050",
-      "anime": "Ranma ½ (2024) 3rd Season",
-      "song": "Kawaikunai",
-      "artist": "Yuika",
-      "artistDisplay": "Yuika",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6zYZuhJGcWzeQYWuWneYFd",
-      "apple": "https://geo.music.apple.com/album/6817307142?i=6817307148&at=1001l384j&ct=website-ranma-2024-3rd-season-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a2882c2e2a6cf9abceaf940b0ef91280980a4d05@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ranma-2024-3rd-season-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kawaikunai",
-        "かわいくない"
-      ],
-      "animeCandidates": [
-        "Ranma ½ (2024) 3rd Season",
-        "Ranma 1/2 (2024) 3rd Season",
-        "らんま1/2 第3期",
-        "Ranma ½ (2024) Season 3"
-      ],
-      "artistCandidates": [
-        "14137",
-        "Yuika",
-        "『ユイカ』",
-        "2EqaSEa0WkE59Aca9iXSYj",
-        "1572481482",
-        "1591235",
-        "UCxUDDDb_0-okM1Bj9A7iV7g"
-      ],
-      "animethemesVideo": null
     }
   ],
   "platformSamples": [
@@ -5526,12 +5497,12 @@
       "apple": "https://geo.music.apple.com/album/6839489816?i=6839490114&at=1001l384j&ct=website-witch-on-the-holy-night-ed&app=music"
     },
     {
-      "id": "28306",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Pitch Black",
-      "kind": "IN",
-      "spotify": "https://open.spotify.com/track/6AnrEALoY9WbXVIgykDsvM",
-      "apple": "https://geo.music.apple.com/album/6826103456?i=6826103457&at=1001l384j&ct=website-dark-machine-the-ani-in-ep-1-3-5&app=music"
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
+      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music"
     },
     {
       "id": "28085",
@@ -5540,6 +5511,14 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
       "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music"
+    },
+    {
+      "id": "28306",
+      "anime": "DARK MACHINE: The Animation",
+      "song": "Pitch Black",
+      "kind": "IN",
+      "spotify": "https://open.spotify.com/track/6AnrEALoY9WbXVIgykDsvM",
+      "apple": "https://geo.music.apple.com/album/6826103456?i=6826103457&at=1001l384j&ct=website-dark-machine-the-ani-in-ep-1-3-5&app=music"
     },
     {
       "id": "27821",
@@ -5558,12 +5537,36 @@
       "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music"
     },
     {
+      "id": "27900",
+      "anime": "Black Clover 2nd Season",
+      "song": "Kienai Riyuu",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/1kAjMWyq8IBfh5JMhUX4Zx",
+      "apple": "https://geo.music.apple.com/album/6812683549?i=6812683552&at=1001l384j&ct=website-black-clover-2nd-season-op&app=music"
+    },
+    {
+      "id": "27870",
+      "anime": "The Ramparts of Ice Season 2",
+      "song": "Hanakage",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/3ggbBGIGIjY8B5mJATYFpF",
+      "apple": "https://geo.music.apple.com/album/6813041853?i=6813042539&at=1001l384j&ct=website-the-ramparts-of-ice-season-2-ed&app=music"
+    },
+    {
       "id": "28084",
       "anime": "The Ramparts of Ice Season 2",
       "song": "Escort",
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/6SN1inZu149TLU3e8Xp2a0",
       "apple": "https://geo.music.apple.com/album/6819121866?i=6819121868&at=1001l384j&ct=website-the-ramparts-of-ice-season-2-op&app=music"
+    },
+    {
+      "id": "28357",
+      "anime": "Fool Night",
+      "song": "Shake! spit out",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/7JwSY9czYqzYpLiz3oQtep",
+      "apple": "https://geo.music.apple.com/album/6832440634?i=6832440635&at=1001l384j&ct=website-fool-night-op&app=music"
     },
     {
       "id": "27992",
@@ -5588,6 +5591,14 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/60TwNB7uyKHsm8zpuCSaR0",
       "apple": "https://geo.music.apple.com/album/6818025909?i=6818025910&at=1001l384j&ct=website-firefly-wedding-op&app=music"
+    },
+    {
+      "id": "27823",
+      "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+      "song": "Shinu ka Ikiru ka",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/7vdZztyuzNX1joqkbhWBxX",
+      "apple": "https://geo.music.apple.com/album/6809991313?i=6809991318&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-ed&app=music"
     },
     {
       "id": "28130",
@@ -5630,6 +5641,14 @@
       "apple": "https://geo.music.apple.com/album/6817182235?i=6817182238&at=1001l384j&ct=website-the-laid-off-cheat-granting-m-ed&app=music"
     },
     {
+      "id": "27895",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "AIYOU",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/1f7KBWNrO9RivlTCfzlOi7",
+      "apple": "https://geo.music.apple.com/album/6833893324?i=6833893325&at=1001l384j&ct=website-the-apothecary-diaries-season-ed&app=music"
+    },
+    {
       "id": "27956",
       "anime": "Blue Box Season 2",
       "song": "blue in",
@@ -5652,14 +5671,6 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
       "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music"
-    },
-    {
-      "id": "27900",
-      "anime": "Black Clover 2nd Season",
-      "song": "Kienai Riyuu",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/1kAjMWyq8IBfh5JMhUX4Zx",
-      "apple": "https://geo.music.apple.com/album/6812683549?i=6812683552&at=1001l384j&ct=website-black-clover-2nd-season-op&app=music"
     },
     {
       "id": "28076",
@@ -5692,46 +5703,6 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
       "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music"
-    },
-    {
-      "id": "28060",
-      "anime": "Firefly Wedding",
-      "song": "Yumegokochi",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/3i3FrUmNLW2C7Kg3d1teK2",
-      "apple": "https://geo.music.apple.com/album/6810941092?i=6810941097&at=1001l384j&ct=website-firefly-wedding-ed&app=music"
-    },
-    {
-      "id": "27979",
-      "anime": "Nia Liston: The Merciless Maiden",
-      "song": "RESPAWN!!",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/0PNkniK6K47YBy4QpmM1nG",
-      "apple": "https://geo.music.apple.com/album/6813373403?i=6813373404&at=1001l384j&ct=website-nia-liston-the-merciless-maid-op&app=music"
-    },
-    {
-      "id": "28312",
-      "anime": "Tokyo Revengers: War of the Three Titan Arc",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/4Hi5b3quDrK9wjT6SKOSUZ",
-      "apple": "https://geo.music.apple.com/album/6827479496?at=1001l384j&ct=website-tokyo-revengers-war-of-the-t-ost&app=music"
-    },
-    {
-      "id": "28147",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "There's Gonna Be A Parade!",
-      "kind": "IN",
-      "spotify": "https://open.spotify.com/track/79u5Z1b8JZp5CbQDdD4MQi",
-      "apple": "https://geo.music.apple.com/album/1544457960?i=1544458092&at=1001l384j&ct=website-cyberpunk-edgerunners-2-in-ep-7&app=music"
-    },
-    {
-      "id": "28050",
-      "anime": "Ranma ½ (2024) 3rd Season",
-      "song": "Kawaikunai",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/6zYZuhJGcWzeQYWuWneYFd",
-      "apple": "https://geo.music.apple.com/album/6817307142?i=6817307148&at=1001l384j&ct=website-ranma-2024-3rd-season-ed&app=music"
     }
   ]
 }

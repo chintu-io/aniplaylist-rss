@@ -3,25 +3,195 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 89,
+  "resultCount": 92,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 14,
   "algoliaResponses": 6,
   "hitArrays": 12,
-  "rawHits": 89,
-  "uniqueHits": 89,
-  "normalized": 89,
+  "rawHits": 92,
+  "uniqueHits": 92,
+  "normalized": 92,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 89,
+  "recordThumbnails": 92,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "us_3526",
+      "anime": "Josemaru",
+      "song": "Hatarakitakunai",
+      "artist": "Josemaru",
+      "artistDisplay": "Josemaru",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/c105fe9c0e9c27f4934db34a14588d84a0836c44@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Hatarakitakunai",
+        "はたらきたくない"
+      ],
+      "animeCandidates": [
+        "Josemaru",
+        "じょせまる"
+      ],
+      "artistCandidates": [
+        "26053",
+        "Josemaru",
+        "じょせまる"
+      ]
+    },
+    {
+      "id": "us_3524",
+      "anime": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+      "song": "revive",
+      "artist": "Mori Calliope",
+      "artistDisplay": "Mori Calliope",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28d5f3f00ab8d9fe557195fee08a11d31fc5ae9a@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "revive"
+      ],
+      "animeCandidates": [
+        "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+        "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+        "Until the Chore Granting Sorcerer Realized His Strongest",
+        "雑用付与術師が自分の最強に気付くまで"
+      ],
+      "artistCandidates": [
+        "12480",
+        "Mori Calliope",
+        "森 カリオペ",
+        "1PhE6rv0146ZTQosoPDjk8",
+        "1536368549",
+        "119362592",
+        "UCT6fzkIIQuAQIiJK3tt-keg"
+      ]
+    },
+    {
+      "id": "us_3521",
+      "anime": "Bless",
+      "song": "Bunshakaraka",
+      "artist": "tuki.",
+      "artistDisplay": "tuki.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9ccaece579ac0b7b9a0d9bef38efcbfa9d3ce56c@2xl.webp",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Bunshakaraka",
+        "ぶんしゃからか"
+      ],
+      "animeCandidates": [
+        "Bless",
+        "ブレス"
+      ],
+      "artistCandidates": [
+        "16058",
+        "tuki.",
+        "1Y5vJqABeI6QI6R95EDV6o",
+        "1706278800",
+        "229176215",
+        "UCtrbtNbdI4jwRQPG35Mtn2A"
+      ]
+    },
     {
       "id": "us_3520",
       "anime": "Because I, the True Saint, was Banished, that Country is Done For!",
@@ -140,180 +310,40 @@
         "12320406",
         "UCsZe6WFbxwaUw-oqo3GBUGA"
       ]
-    },
-    {
-      "id": "us_3517",
-      "anime": "The Fledgling Demon Lord's Starter Shop",
-      "song": "Chou Kaisei Continue!!",
-      "artist": "Oozora Subaru",
-      "artistDisplay": "Oozora Subaru",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/09dbd6ecac6a914468510408e2cda5861383256e@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Chou Kaisei Continue!!",
-        "超快晴コンティニュー！！"
-      ],
-      "animeCandidates": [
-        "The Fledgling Demon Lord's Starter Shop",
-        "Sudachi no Maoujou",
-        "すだちの魔王城"
-      ],
-      "artistCandidates": [
-        "26029",
-        "Oozora Subaru",
-        "大空スバル"
-      ]
-    },
-    {
-      "id": "us_3516",
-      "anime": "The Fledgling Demon Lord's Starter Shop",
-      "song": "Seishun Youbi",
-      "artist": "Mega Shinnosuke",
-      "artistDisplay": "Mega Shinnosuke",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/09dbd6ecac6a914468510408e2cda5861383256e@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Seishun Youbi",
-        "青春曜日"
-      ],
-      "animeCandidates": [
-        "The Fledgling Demon Lord's Starter Shop",
-        "Sudachi no Maoujou",
-        "すだちの魔王城"
-      ],
-      "artistCandidates": [
-        "18587",
-        "Mega Shinnosuke",
-        "メガシンノスケ",
-        "72owWXEwmyfKq3ajrajPAN",
-        "1439039177",
-        "52662242",
-        "UCz3WrhUL022J3PILUmOTE7Q"
-      ]
-    },
-    {
-      "id": "us_3515",
-      "anime": "Cardfight!! Vanguard Veil Lift",
-      "song": "Believe in my existence",
-      "artist": "RAISE A SUILEN",
-      "artistDisplay": "RAISE A SUILEN",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4@2xl.png",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Believe in my existence"
-      ],
-      "animeCandidates": [
-        "Cardfight!! Vanguard Veil Lift",
-        "カードファイト!! ヴァンガード ベールリフト"
-      ],
-      "artistCandidates": [
-        "1205",
-        "RAISE A SUILEN",
-        "6zPsF3A9PvZ4s0NG6z76up",
-        "1444590736",
-        "80876312",
-        "UC6HBeGmc_k9pjjpkbLBrZKA"
-      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "us_3526",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/c105fe9c0e9c27f4934db34a14588d84a0836c44.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LEO4uIIA~V9t0.%Mx[t7%$E100aK",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/c105fe9c0e9c27f4934db34a14588d84a0836c44@2xl.jpg"
+    },
+    {
+      "id": "us_3524",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/28d5f3f00ab8d9fe557195fee08a11d31fc5ae9a.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LFB|sXrq0OIB02R-~p%L-:s*t7ai",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/28d5f3f00ab8d9fe557195fee08a11d31fc5ae9a@2xl.jpg"
+    },
+    {
+      "id": "us_3521",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/9ccaece579ac0b7b9a0d9bef38efcbfa9d3ce56c.webp",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L7BO$%ozMdgL05ofM2V[*Kjr_Ki{",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/9ccaece579ac0b7b9a0d9bef38efcbfa9d3ce56c@2xl.webp"
+    },
     {
       "id": "us_3520",
       "thumbnailType": "string",
@@ -403,46 +433,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/a68666ae97c247147488f1f3e482503245fb5c49@2xl.jpg"
-    },
-    {
-      "id": "us_3499",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/a68666ae97c247147488f1f3e482503245fb5c49.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LCCG.U.TR4DhMdROMvx^4TWZo$n~",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/a68666ae97c247147488f1f3e482503245fb5c49@2xl.jpg"
-    },
-    {
-      "id": "us_3498",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LEL|GD}}%Ov~x]HsRkyBxnTfE0s:",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f@2xl.jpg"
-    },
-    {
-      "id": "28315",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/eff3c11c29034611350289f7982b84784c96c1c6.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L6P%O%~qIT%M~WayRjRjjYj]ayWB",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/eff3c11c29034611350289f7982b84784c96c1c6@2xl.jpeg"
     }
   ],
-  "expectedHits": 89,
+  "expectedHits": 92,
   "expectedPages": 6,
   "receivedPages": 6,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 89,
+      "nbHits": 92,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -450,7 +450,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -458,7 +458,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 89,
+      "nbHits": 92,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -466,7 +466,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -474,7 +474,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 89,
+      "nbHits": 92,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -482,7 +482,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -490,7 +490,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 89,
+      "nbHits": 92,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -498,7 +498,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -506,7 +506,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 89,
+      "nbHits": 92,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -514,7 +514,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -522,21 +522,191 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 89,
+      "nbHits": 92,
       "hitsPerPage": 16,
       "nbPages": 6,
-      "count": 9
+      "count": 12
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28808,
+      "nbHits": 28813,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "us_3526",
+      "anime": "Josemaru",
+      "song": "Hatarakitakunai",
+      "artist": "Josemaru",
+      "artistDisplay": "Josemaru",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/c105fe9c0e9c27f4934db34a14588d84a0836c44@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Hatarakitakunai",
+        "はたらきたくない"
+      ],
+      "animeCandidates": [
+        "Josemaru",
+        "じょせまる"
+      ],
+      "artistCandidates": [
+        "26053",
+        "Josemaru",
+        "じょせまる"
+      ]
+    },
+    {
+      "id": "us_3524",
+      "anime": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+      "song": "revive",
+      "artist": "Mori Calliope",
+      "artistDisplay": "Mori Calliope",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28d5f3f00ab8d9fe557195fee08a11d31fc5ae9a@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "revive"
+      ],
+      "animeCandidates": [
+        "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+        "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+        "Until the Chore Granting Sorcerer Realized His Strongest",
+        "雑用付与術師が自分の最強に気付くまで"
+      ],
+      "artistCandidates": [
+        "12480",
+        "Mori Calliope",
+        "森 カリオペ",
+        "1PhE6rv0146ZTQosoPDjk8",
+        "1536368549",
+        "119362592",
+        "UCT6fzkIIQuAQIiJK3tt-keg"
+      ]
+    },
+    {
+      "id": "us_3521",
+      "anime": "Bless",
+      "song": "Bunshakaraka",
+      "artist": "tuki.",
+      "artistDisplay": "tuki.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9ccaece579ac0b7b9a0d9bef38efcbfa9d3ce56c@2xl.webp",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Bunshakaraka",
+        "ぶんしゃからか"
+      ],
+      "animeCandidates": [
+        "Bless",
+        "ブレス"
+      ],
+      "artistCandidates": [
+        "16058",
+        "tuki.",
+        "1Y5vJqABeI6QI6R95EDV6o",
+        "1706278800",
+        "229176215",
+        "UCtrbtNbdI4jwRQPG35Mtn2A"
+      ]
+    },
     {
       "id": "us_3520",
       "anime": "Because I, the True Saint, was Banished, that Country is Done For!",
@@ -1124,60 +1294,6 @@
         "1696602595",
         "UCrGFuEGlsGSGtVmqlYlyDQg",
         "107676"
-      ]
-    },
-    {
-      "id": "us_3498",
-      "anime": "Doraemon Movie 46: Nobita no Jouki Jikansha",
-      "song": "Heart no Oku Made Sageshite yo",
-      "artist": "back number",
-      "artistDisplay": "back number",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Heart no Oku Made Sageshite yo",
-        "ハートの奥まで探してよ"
-      ],
-      "animeCandidates": [
-        "Doraemon Movie 46: Nobita no Jouki Jikansha",
-        "映画ドラえもん のび太の蒸気時間車",
-        "Doraemon Movie 46: Nobita's Steam-Powered Time Machine"
-      ],
-      "artistCandidates": [
-        "26014",
-        "back number"
       ]
     },
     {
@@ -2108,6 +2224,60 @@
       ]
     },
     {
+      "id": "us_3498",
+      "anime": "Doraemon Movie 46: Nobita's Steam-Powered Time Machine",
+      "song": "Heart no Oku Made Sagashite yo",
+      "artist": "back number",
+      "artistDisplay": "back number",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Heart no Oku Made Sagashite yo",
+        "ハートの奥まで探してよ"
+      ],
+      "animeCandidates": [
+        "Doraemon Movie 46: Nobita's Steam-Powered Time Machine",
+        "Doraemon Movie 46: Nobita no Jouki Jikansha",
+        "映画ドラえもん のび太の蒸気時間車"
+      ],
+      "artistCandidates": [
+        "26014",
+        "back number"
+      ]
+    },
+    {
       "id": "us_3490",
       "anime": "Murciélago",
       "song": "CRUSH'EM ALL",
@@ -2158,185 +2328,6 @@
       "artistCandidates": [
         "25968",
         "EMNW"
-      ]
-    },
-    {
-      "id": "us_3492",
-      "anime": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-      "song": "PULLME!",
-      "artist": "INE",
-      "artistDisplay": "INE & KAF",
-      "artistDisplayCount": 2,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18198b75d24f9ad843953ef6367f1abc1f4e651f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "PULLME!",
-        "プルミー！",
-        "PULL ME!"
-      ],
-      "animeCandidates": [
-        "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-        "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
-        "Gacha Girls Corps"
-      ],
-      "artistCandidates": [
-        "25969",
-        "INE",
-        "伊根",
-        "4004",
-        "KAF",
-        "花譜",
-        "2c32JruIkUyfdycHmhIph4",
-        "1503255391",
-        "5mXY04xvGDM4lvJuxeend9",
-        "12953519",
-        "150992792",
-        "1266706428",
-        "UCEXco8mY5FNYsZA-uM2i3Zw"
-      ]
-    },
-    {
-      "id": "us_3481",
-      "anime": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-      "song": "Zer0 Grav1ty",
-      "artist": "Midnight Grand Orchestra",
-      "artistDisplay": "Midnight Grand Orchestra",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Zer0 Grav1ty"
-      ],
-      "animeCandidates": [
-        "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-        "モンスターストライク メラ×デス 死神と僕の異常な恋"
-      ],
-      "artistCandidates": [
-        "16528",
-        "Midnight Grand Orchestra",
-        "60lgIOOISxGcxyjX4GJeii",
-        "1615949186",
-        "380142071",
-        "UCEkx8aE2yjitVQ-5lG-xhGQ"
-      ]
-    },
-    {
-      "id": "us_3485",
-      "anime": "Toratsugumi: Tsugumi Project",
-      "song": "SHIMA",
-      "artist": "Mili",
-      "artistDisplay": "Mili",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/55d3da63257af54ccff34bf7bf03d1ff453e80e4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "SHIMA"
-      ],
-      "animeCandidates": [
-        "Toratsugumi: Tsugumi Project",
-        "虎鶫 -TSUGUMI PROJECT-"
-      ],
-      "artistCandidates": [
-        "667",
-        "Mili",
-        "0K05TDnN7xPwIHDOwD2YYs",
-        "906934266",
-        "1582076517",
-        "56563392",
-        "UC-wNqHVYS82PF4mkaQb0Alg"
       ]
     }
   ],
