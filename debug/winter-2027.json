@@ -3,25 +3,85 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 92,
+  "resultCount": 94,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 14,
   "algoliaResponses": 6,
   "hitArrays": 12,
-  "rawHits": 92,
-  "uniqueHits": 92,
-  "normalized": 92,
+  "rawHits": 94,
+  "uniqueHits": 94,
+  "normalized": 94,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 92,
+  "recordThumbnails": 94,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "us_3529",
+      "anime": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+      "song": "THE WAY OF THE WOLF",
+      "artist": "Porno Graffitti",
+      "artistDisplay": "Porno Graffitti",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "THE WAY OF THE WOLF"
+      ],
+      "animeCandidates": [
+        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
+        "Shanfro",
+        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
+        "Shangri-La Frontier Season 3"
+      ],
+      "artistCandidates": [
+        "47",
+        "Porno Graffitti",
+        "ポルノグラフィティ",
+        "5jQa0f5MIMPEK7udL7UpI6",
+        "546978158",
+        "10039830",
+        "UCSp8TEAV3jhZUbpxhzFA-fQ"
+      ]
+    },
     {
       "id": "us_3526",
       "anime": "Josemaru",
@@ -75,6 +135,56 @@
         "Josemaru",
         "じょせまる"
       ]
+    },
+    {
+      "id": "us_3528",
+      "anime": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+      "song": "Laggy",
+      "artist": "",
+      "artistDisplay": "",
+      "artistDisplayCount": 0,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Laggy"
+      ],
+      "animeCandidates": [
+        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
+        "Shanfro",
+        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
+        "Shangri-La Frontier Season 3"
+      ],
+      "artistCandidates": []
     },
     {
       "id": "us_3524",
@@ -191,129 +301,20 @@
         "229176215",
         "UCtrbtNbdI4jwRQPG35Mtn2A"
       ]
-    },
-    {
-      "id": "us_3520",
-      "anime": "Because I, the True Saint, was Banished, that Country is Done For!",
-      "song": "Hi no Ataru Basho",
-      "artist": "Eliane (CV: Masumi Tazawa)",
-      "artistDisplay": "Eliane (CV: Masumi Tazawa) & Nigel (CV: Taku Yashiro)",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Hi no Ataru Basho",
-        "日のあたる場所"
-      ],
-      "animeCandidates": [
-        "Because I, the True Saint, was Banished, that Country is Done For!",
-        "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
-        "真の聖女である私は追放されました。だからこの国はもう終わりです",
-        "Even Though I was the Real Saint, I was Exiled—Which Means my Country is Over"
-      ],
-      "artistCandidates": [
-        "26030",
-        "Eliane (CV: Masumi Tazawa)",
-        "エリアーヌ (cv.田澤茉純)",
-        "26031",
-        "Nigel (CV: Taku Yashiro)",
-        "ナイジェル (cv.八代拓)"
-      ]
-    },
-    {
-      "id": "us_3519",
-      "anime": "Because I, the True Saint, was Banished, that Country is Done For!",
-      "song": "Inori Uta",
-      "artist": "H△G",
-      "artistDisplay": "H△G",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Inori Uta",
-        "祈りうた"
-      ],
-      "animeCandidates": [
-        "Because I, the True Saint, was Banished, that Country is Done For!",
-        "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
-        "真の聖女である私は追放されました。だからこの国はもう終わりです",
-        "Even Though I was the Real Saint, I was Exiled—Which Means my Country is Over"
-      ],
-      "artistCandidates": [
-        "3237",
-        "H△G",
-        "HAG",
-        "7GsiDAKduqD0ezEeOWeldb",
-        "1060172245",
-        "12320406",
-        "UCsZe6WFbxwaUw-oqo3GBUGA"
-      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "us_3529",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L79@L:aH01rV00R5~UcZ?Fx[R-RR",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg"
+    },
     {
       "id": "us_3526",
       "thumbnailType": "string",
@@ -323,6 +324,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/c105fe9c0e9c27f4934db34a14588d84a0836c44@2xl.jpg"
+    },
+    {
+      "id": "us_3528",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L79@L:aH01rV00R5~UcZ?Fx[R-RR",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg"
     },
     {
       "id": "us_3524",
@@ -413,36 +424,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/829dbb34b66a8943b4f34b42d81dfe2afc164088@2xl.jpg"
-    },
-    {
-      "id": "us_3503",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/a93d2f1fef621db3686995ea9d89f6673bd66781.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LgI|%r}[wIx]aLV@RPbFX8NaNGRj",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/a93d2f1fef621db3686995ea9d89f6673bd66781@2xl.jpg"
-    },
-    {
-      "id": "us_3500",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/a68666ae97c247147488f1f3e482503245fb5c49.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LCCG.U.TR4DhMdROMvx^4TWZo$n~",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/a68666ae97c247147488f1f3e482503245fb5c49@2xl.jpg"
     }
   ],
-  "expectedHits": 92,
+  "expectedHits": 94,
   "expectedPages": 6,
   "receivedPages": 6,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 92,
+      "nbHits": 94,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -450,7 +441,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28813,
+      "nbHits": 28817,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -458,7 +449,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 92,
+      "nbHits": 94,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -466,7 +457,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28813,
+      "nbHits": 28817,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -474,7 +465,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 92,
+      "nbHits": 94,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -482,7 +473,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28813,
+      "nbHits": 28817,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -490,7 +481,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 92,
+      "nbHits": 94,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -498,7 +489,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28813,
+      "nbHits": 28817,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -506,7 +497,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 92,
+      "nbHits": 94,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -514,7 +505,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28813,
+      "nbHits": 28817,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -522,21 +513,81 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 92,
+      "nbHits": 94,
       "hitsPerPage": 16,
       "nbPages": 6,
-      "count": 12
+      "count": 14
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28813,
+      "nbHits": 28817,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "us_3529",
+      "anime": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+      "song": "THE WAY OF THE WOLF",
+      "artist": "Porno Graffitti",
+      "artistDisplay": "Porno Graffitti",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "THE WAY OF THE WOLF"
+      ],
+      "animeCandidates": [
+        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
+        "Shanfro",
+        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
+        "Shangri-La Frontier Season 3"
+      ],
+      "artistCandidates": [
+        "47",
+        "Porno Graffitti",
+        "ポルノグラフィティ",
+        "5jQa0f5MIMPEK7udL7UpI6",
+        "546978158",
+        "10039830",
+        "UCSp8TEAV3jhZUbpxhzFA-fQ"
+      ]
+    },
     {
       "id": "us_3526",
       "anime": "Josemaru",
@@ -590,6 +641,56 @@
         "Josemaru",
         "じょせまる"
       ]
+    },
+    {
+      "id": "us_3528",
+      "anime": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+      "song": "Laggy",
+      "artist": "",
+      "artistDisplay": "",
+      "artistDisplayCount": 0,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Laggy"
+      ],
+      "animeCandidates": [
+        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
+        "Shanfro",
+        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
+        "Shangri-La Frontier Season 3"
+      ],
+      "artistCandidates": []
     },
     {
       "id": "us_3524",
@@ -2221,113 +2322,6 @@
         "338161170",
         "7951442",
         "UCKax69FSPtSFMpYHBQVzqxg"
-      ]
-    },
-    {
-      "id": "us_3498",
-      "anime": "Doraemon Movie 46: Nobita's Steam-Powered Time Machine",
-      "song": "Heart no Oku Made Sagashite yo",
-      "artist": "back number",
-      "artistDisplay": "back number",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8f0a85c2941d900fb1eaabdef567572fed1bcc9f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Heart no Oku Made Sagashite yo",
-        "ハートの奥まで探してよ"
-      ],
-      "animeCandidates": [
-        "Doraemon Movie 46: Nobita's Steam-Powered Time Machine",
-        "Doraemon Movie 46: Nobita no Jouki Jikansha",
-        "映画ドラえもん のび太の蒸気時間車"
-      ],
-      "artistCandidates": [
-        "26014",
-        "back number"
-      ]
-    },
-    {
-      "id": "us_3490",
-      "anime": "Murciélago",
-      "song": "CRUSH'EM ALL",
-      "artist": "EMNW",
-      "artistDisplay": "EMNW",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a93d2f1fef621db3686995ea9d89f6673bd66781@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "CRUSH'EM ALL"
-      ],
-      "animeCandidates": [
-        "Murciélago",
-        "ムルシエラゴ",
-        "Murcielago"
-      ],
-      "artistCandidates": [
-        "25968",
-        "EMNW"
       ]
     }
   ],

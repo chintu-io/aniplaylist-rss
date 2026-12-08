@@ -23266,5 +23266,66 @@
     ],
     "animethemesVideo": null,
     "firstSeen": "2026-12-08T00:00:26.000Z"
+  },
+  "52e704f5d85062c1": {
+    "id": "28466",
+    "anime": "DARK MACHINE: The Animation",
+    "song": "Original Soundtrack",
+    "artist": "SUGIZO",
+    "artistDisplay": "SUGIZO",
+    "artistDisplayCount": 1,
+    "kind": "OST",
+    "kindLabel": "OST",
+    "episodes": [],
+    "spotify": "https://open.spotify.com/album/6uSvnruUElS40viQUBt9fA",
+    "apple": "https://music.apple.com/nz/album/6837173251?at=1001l384j&ct=website-dark-machine-the-animation-ost&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8df7d91864824ba3cc9027594966e978b87fab7c@2xl.jpeg",
+    "detailUrl": "",
+    "season": "Fall 2026",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "tags",
+      "web",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "Original Soundtrack",
+      "DARK MACHINE THE ANIMATION Original Soundtrack"
+    ],
+    "animeCandidates": [
+      "DARK MACHINE: The Animation",
+      "DARK MACHINE -The Animation-",
+      "DARK MACHINE THE ANIMATION"
+    ],
+    "artistCandidates": [
+      "1464",
+      "SUGIZO",
+      "6crEqOlFP6no2flmuas6P7",
+      "74487022"
+    ],
+    "firstSeen": "2026-12-08T22:20:21.000Z"
   }
 }
