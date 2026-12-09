@@ -3,85 +3,25 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 94,
+  "resultCount": 96,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 14,
   "algoliaResponses": 6,
   "hitArrays": 12,
-  "rawHits": 94,
-  "uniqueHits": 94,
-  "normalized": 94,
+  "rawHits": 96,
+  "uniqueHits": 96,
+  "normalized": 96,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 94,
+  "recordThumbnails": 96,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
-    {
-      "id": "us_3529",
-      "anime": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-      "song": "THE WAY OF THE WOLF",
-      "artist": "Porno Graffitti",
-      "artistDisplay": "Porno Graffitti",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "THE WAY OF THE WOLF"
-      ],
-      "animeCandidates": [
-        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
-        "Shanfro",
-        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
-        "Shangri-La Frontier Season 3"
-      ],
-      "artistCandidates": [
-        "47",
-        "Porno Graffitti",
-        "ポルノグラフィティ",
-        "5jQa0f5MIMPEK7udL7UpI6",
-        "546978158",
-        "10039830",
-        "UCSp8TEAV3jhZUbpxhzFA-fQ"
-      ]
-    },
     {
       "id": "us_3526",
       "anime": "Josemaru",
@@ -135,56 +75,6 @@
         "Josemaru",
         "じょせまる"
       ]
-    },
-    {
-      "id": "us_3528",
-      "anime": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-      "song": "Laggy",
-      "artist": "",
-      "artistDisplay": "",
-      "artistDisplayCount": 0,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Laggy"
-      ],
-      "animeCandidates": [
-        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
-        "Shanfro",
-        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
-        "Shangri-La Frontier Season 3"
-      ],
-      "artistCandidates": []
     },
     {
       "id": "us_3524",
@@ -243,6 +133,124 @@
         "1536368549",
         "119362592",
         "UCT6fzkIIQuAQIiJK3tt-keg"
+      ]
+    },
+    {
+      "id": "us_3532",
+      "anime": "Are You a Landmine, Chihara-san?",
+      "song": "Aimai Mine",
+      "artist": "Mai Chihara (CV: Sayumi Suzushiro)",
+      "artistDisplay": "Mai Chihara (CV: Sayumi Suzushiro)",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Aimai Mine",
+        "曖昧マイン"
+      ],
+      "animeCandidates": [
+        "Are You a Landmine, Chihara-san?",
+        "Are You a Jirai Girl, Chihara-san?",
+        "Jirai nan desu ka? Chihara-san",
+        "That Girl Is Cute... But Dangerous?",
+        "地雷なんですか? 地原さん"
+      ],
+      "artistCandidates": [
+        "26062",
+        "Mai Chihara (CV: Sayumi Suzushiro)",
+        "地原 舞(CV.鈴代紗弓)"
+      ]
+    },
+    {
+      "id": "us_3531",
+      "anime": "Are You a Landmine, Chihara-san?",
+      "song": "Mikansei na Heart",
+      "artist": "Sou",
+      "artistDisplay": "Sou",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mikansei na Heart",
+        "未完成なハート"
+      ],
+      "animeCandidates": [
+        "Are You a Landmine, Chihara-san?",
+        "Are You a Jirai Girl, Chihara-san?",
+        "Jirai nan desu ka? Chihara-san",
+        "That Girl Is Cute... But Dangerous?",
+        "地雷なんですか? 地原さん"
+      ],
+      "artistCandidates": [
+        "2694",
+        "Sou",
+        "04ZUR9nJSI7nr1ZrHKLGJ8",
+        "1411296734",
+        "1313592",
+        "215721805",
+        "UCsy-WAGWKgaPSDGoPBhgSsw"
       ]
     },
     {
@@ -306,16 +314,6 @@
   "errors": [],
   "thumbnailFieldSamples": [
     {
-      "id": "us_3529",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L79@L:aH01rV00R5~UcZ?Fx[R-RR",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg"
-    },
-    {
       "id": "us_3526",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/c105fe9c0e9c27f4934db34a14588d84a0836c44.jpg",
@@ -326,16 +324,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/c105fe9c0e9c27f4934db34a14588d84a0836c44@2xl.jpg"
     },
     {
-      "id": "us_3528",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L79@L:aH01rV00R5~UcZ?Fx[R-RR",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg"
-    },
-    {
       "id": "us_3524",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/28d5f3f00ab8d9fe557195fee08a11d31fc5ae9a.jpg",
@@ -344,6 +332,26 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/28d5f3f00ab8d9fe557195fee08a11d31fc5ae9a@2xl.jpg"
+    },
+    {
+      "id": "us_3532",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LcOux=F^_*EL[D#mt7tRv#j]Xmae",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06@2xl.jpg"
+    },
+    {
+      "id": "us_3531",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LcOux=F^_*EL[D#mt7tRv#j]Xmae",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06@2xl.jpg"
     },
     {
       "id": "us_3521",
@@ -396,6 +404,26 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/09dbd6ecac6a914468510408e2cda5861383256e@2xl.jpg"
     },
     {
+      "id": "us_3529",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/79837d403bbc51896f87da7d041c3abc417ec18c.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LHNd5c00_MDj_3Im9GXA.7roMwTe",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/79837d403bbc51896f87da7d041c3abc417ec18c@2xl.jpg"
+    },
+    {
+      "id": "us_3528",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/79837d403bbc51896f87da7d041c3abc417ec18c.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LHNd5c00_MDj_3Im9GXA.7roMwTe",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/79837d403bbc51896f87da7d041c3abc417ec18c@2xl.jpg"
+    },
+    {
       "id": "us_3515",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4.png",
@@ -404,36 +432,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4@2xl.png"
-    },
-    {
-      "id": "us_3514",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4.png",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LJEf]D008^tk_LV|H?IUFh%KR4M|",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4@2xl.png"
-    },
-    {
-      "id": "us_3506",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/829dbb34b66a8943b4f34b42d81dfe2afc164088.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LNI63wb;lu$~-#IUI[xp%InoIWrw",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/829dbb34b66a8943b4f34b42d81dfe2afc164088@2xl.jpg"
     }
   ],
-  "expectedHits": 94,
+  "expectedHits": 96,
   "expectedPages": 6,
   "receivedPages": 6,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 94,
+      "nbHits": 96,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -441,7 +449,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -449,7 +457,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 94,
+      "nbHits": 96,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -457,7 +465,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -465,7 +473,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 94,
+      "nbHits": 96,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -473,7 +481,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -481,7 +489,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 94,
+      "nbHits": 96,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -489,7 +497,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -497,7 +505,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 94,
+      "nbHits": 96,
       "hitsPerPage": 16,
       "nbPages": 6,
       "count": 16
@@ -505,7 +513,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -513,81 +521,21 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 94,
+      "nbHits": 96,
       "hitsPerPage": 16,
       "nbPages": 6,
-      "count": 14
+      "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
-    {
-      "id": "us_3529",
-      "anime": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-      "song": "THE WAY OF THE WOLF",
-      "artist": "Porno Graffitti",
-      "artistDisplay": "Porno Graffitti",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "THE WAY OF THE WOLF"
-      ],
-      "animeCandidates": [
-        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
-        "Shanfro",
-        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
-        "Shangri-La Frontier Season 3"
-      ],
-      "artistCandidates": [
-        "47",
-        "Porno Graffitti",
-        "ポルノグラフィティ",
-        "5jQa0f5MIMPEK7udL7UpI6",
-        "546978158",
-        "10039830",
-        "UCSp8TEAV3jhZUbpxhzFA-fQ"
-      ]
-    },
     {
       "id": "us_3526",
       "anime": "Josemaru",
@@ -641,56 +589,6 @@
         "Josemaru",
         "じょせまる"
       ]
-    },
-    {
-      "id": "us_3528",
-      "anime": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-      "song": "Laggy",
-      "artist": "",
-      "artistDisplay": "",
-      "artistDisplayCount": 0,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/126384c8f747947028b9f01dc28dc7460cb3319f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Laggy"
-      ],
-      "animeCandidates": [
-        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
-        "Shanfro",
-        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
-        "Shangri-La Frontier Season 3"
-      ],
-      "artistCandidates": []
     },
     {
       "id": "us_3524",
@@ -749,6 +647,124 @@
         "1536368549",
         "119362592",
         "UCT6fzkIIQuAQIiJK3tt-keg"
+      ]
+    },
+    {
+      "id": "us_3532",
+      "anime": "Are You a Landmine, Chihara-san?",
+      "song": "Aimai Mine",
+      "artist": "Mai Chihara (CV: Sayumi Suzushiro)",
+      "artistDisplay": "Mai Chihara (CV: Sayumi Suzushiro)",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Aimai Mine",
+        "曖昧マイン"
+      ],
+      "animeCandidates": [
+        "Are You a Landmine, Chihara-san?",
+        "Are You a Jirai Girl, Chihara-san?",
+        "Jirai nan desu ka? Chihara-san",
+        "That Girl Is Cute... But Dangerous?",
+        "地雷なんですか? 地原さん"
+      ],
+      "artistCandidates": [
+        "26062",
+        "Mai Chihara (CV: Sayumi Suzushiro)",
+        "地原 舞(CV.鈴代紗弓)"
+      ]
+    },
+    {
+      "id": "us_3531",
+      "anime": "Are You a Landmine, Chihara-san?",
+      "song": "Mikansei na Heart",
+      "artist": "Sou",
+      "artistDisplay": "Sou",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mikansei na Heart",
+        "未完成なハート"
+      ],
+      "animeCandidates": [
+        "Are You a Landmine, Chihara-san?",
+        "Are You a Jirai Girl, Chihara-san?",
+        "Jirai nan desu ka? Chihara-san",
+        "That Girl Is Cute... But Dangerous?",
+        "地雷なんですか? 地原さん"
+      ],
+      "artistCandidates": [
+        "2694",
+        "Sou",
+        "04ZUR9nJSI7nr1ZrHKLGJ8",
+        "1411296734",
+        "1313592",
+        "215721805",
+        "UCsy-WAGWKgaPSDGoPBhgSsw"
       ]
     },
     {
@@ -1040,6 +1056,116 @@
         "52662242",
         "UCz3WrhUL022J3PILUmOTE7Q"
       ]
+    },
+    {
+      "id": "us_3529",
+      "anime": "Shangri-La Frontier Season 3",
+      "song": "THE WAY OF THE WOLF",
+      "artist": "Porno Graffitti",
+      "artistDisplay": "Porno Graffitti",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/79837d403bbc51896f87da7d041c3abc417ec18c@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "THE WAY OF THE WOLF"
+      ],
+      "animeCandidates": [
+        "Shangri-La Frontier Season 3",
+        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
+        "Shanfro",
+        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season"
+      ],
+      "artistCandidates": [
+        "47",
+        "Porno Graffitti",
+        "ポルノグラフィティ",
+        "5jQa0f5MIMPEK7udL7UpI6",
+        "546978158",
+        "10039830",
+        "UCSp8TEAV3jhZUbpxhzFA-fQ"
+      ]
+    },
+    {
+      "id": "us_3528",
+      "anime": "Shangri-La Frontier Season 3",
+      "song": "Laggy",
+      "artist": "",
+      "artistDisplay": "",
+      "artistDisplayCount": 0,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/79837d403bbc51896f87da7d041c3abc417ec18c@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Laggy"
+      ],
+      "animeCandidates": [
+        "Shangri-La Frontier Season 3",
+        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
+        "Shanfro",
+        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season"
+      ],
+      "artistCandidates": []
     },
     {
       "id": "us_3515",
@@ -2202,126 +2328,6 @@
         "25967",
         "Hinano Sakikawa",
         "咲川ひなの"
-      ]
-    },
-    {
-      "id": "us_3487",
-      "anime": "Booty Royale: Never Go Down Without a Fight!",
-      "song": "NEVER BACK DOWN",
-      "artist": "Hitomi Sano",
-      "artistDisplay": "Hitomi Sano",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/aafc5c86852f06062544f25950a991eb75ef5c0e@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "NEVER BACK DOWN"
-      ],
-      "animeCandidates": [
-        "Booty Royale: Never Go Down Without a Fight!",
-        "Hagure Idol: Jigoku-hen",
-        "はぐれアイドル 地獄変"
-      ],
-      "artistCandidates": [
-        "25966",
-        "Hitomi Sano",
-        "佐野仁美"
-      ]
-    },
-    {
-      "id": "us_3486",
-      "anime": "Mobile Suit Gundam SEED Freedom Zero",
-      "song": "Reverse",
-      "artist": "Nami Tamaki",
-      "artistDisplay": "Nami Tamaki & Takanori Nishikawa",
-      "artistDisplayCount": 2,
-      "kind": "IN",
-      "kindLabel": "Insert",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/c2033b6f4452a96b7e37b8cffda67e0ff26f3376@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Reverse"
-      ],
-      "animeCandidates": [
-        "Mobile Suit Gundam SEED Freedom Zero",
-        "Kidou Senshi Gundam SEED Freedom Zero",
-        "機動戦士ガンダムSEED FREEDOM ZERO"
-      ],
-      "artistCandidates": [
-        "817",
-        "Nami Tamaki",
-        "玉置成実",
-        "4awZsyevkX7tP6nu1rFvUq",
-        "815490513",
-        "10076294",
-        "UC-BaA0SD5-4acdmXWlDRoUg",
-        "483",
-        "Takanori Nishikawa",
-        "西川貴教",
-        "西川 貴教",
-        "2ayMogRmamCnzMAk4YiFAz",
-        "338161170",
-        "7951442",
-        "UCKax69FSPtSFMpYHBQVzqxg"
       ]
     }
   ],

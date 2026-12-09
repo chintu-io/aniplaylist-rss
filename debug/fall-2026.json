@@ -14,7 +14,7 @@
   "uniqueHits": 264,
   "normalized": 264,
   "withSpotify": 232,
-  "withApple": 233,
+  "withApple": 234,
   "withDetailUrl": 235,
   "resolvedSpotify": 232,
   "recordThumbnails": 264,
@@ -22,6 +22,69 @@
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "28466",
+      "anime": "DARK MACHINE: The Animation",
+      "song": "Original Soundtrack",
+      "artist": "SUGIZO",
+      "artistDisplay": "SUGIZO",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/6uSvnruUElS40viQUBt9fA",
+      "apple": "https://geo.music.apple.com/album/6837173251?at=1001l384j&ct=website-dark-machine-the-animation-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8df7d91864824ba3cc9027594966e978b87fab7c@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "DARK MACHINE THE ANIMATION Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "DARK MACHINE: The Animation",
+        "DARK MACHINE -The Animation-",
+        "DARK MACHINE THE ANIMATION"
+      ],
+      "artistCandidates": [
+        "1464",
+        "SUGIZO",
+        "6crEqOlFP6no2flmuas6P7",
+        "74487022",
+        "293719821",
+        "UCqpPLxBLL5-fZGISDF-Retw"
+      ]
+    },
     {
       "id": "28464",
       "anime": "Spare Me, Great Lord! Season 3",
@@ -291,75 +354,20 @@
         "1648843",
         "UCvPmnfjGL0HPmGJxqFm6FnQ"
       ]
-    },
-    {
-      "id": "us_3518",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Original Soundtrack",
-      "artist": "Tomoki Kikuya",
-      "artistDisplay": "Tomoki Kikuya",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbd963588fc4cd1b5646237c064bd087c2fa3ef4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "オリジナルサウンドトラック"
-      ],
-      "animeCandidates": [
-        "Even the Student Council Has Its Holes!",
-        "Seitokai ni mo Ana wa Aru!",
-        "生徒会にも穴はある！",
-        "There Is Also a Hole in the Student Organization!"
-      ],
-      "artistCandidates": [
-        "4476",
-        "Tomoki Kikuya",
-        "菊谷知樹",
-        "7uvQhdA2z9b5Azlk46U4I0",
-        "1559947679",
-        "266649199",
-        "1531978002",
-        "7zsxu3RPbAIUibMpjFW4ZI",
-        "7166596",
-        "5971138",
-        "UCj2Jo7mHXjld4_CQGWbYAqw",
-        "UCmesJhsTti4gFqEKdTUMkng"
-      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "28466",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/8df7d91864824ba3cc9027594966e978b87fab7c.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LHEM%tS64Ujb?wW=IAoMDgjck7n~",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/8df7d91864824ba3cc9027594966e978b87fab7c@2xl.jpeg"
+    },
     {
       "id": "28464",
       "thumbnailType": "string",
@@ -469,16 +477,6 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
-    },
-    {
-      "id": "27900",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L79$IS3CO@}a1c,DniJ73A{},tKO",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg"
     }
   ],
   "expectedHits": 264,
@@ -496,7 +494,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -512,7 +510,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -528,7 +526,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -544,7 +542,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -560,7 +558,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -576,7 +574,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -592,7 +590,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -608,7 +606,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -624,7 +622,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -640,7 +638,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -656,7 +654,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -672,7 +670,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -688,7 +686,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -704,7 +702,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -720,7 +718,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -736,7 +734,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -752,13 +750,76 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28817,
+      "nbHits": 28819,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "28466",
+      "anime": "DARK MACHINE: The Animation",
+      "song": "Original Soundtrack",
+      "artist": "SUGIZO",
+      "artistDisplay": "SUGIZO",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/6uSvnruUElS40viQUBt9fA",
+      "apple": "https://geo.music.apple.com/album/6837173251?at=1001l384j&ct=website-dark-machine-the-animation-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8df7d91864824ba3cc9027594966e978b87fab7c@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "DARK MACHINE THE ANIMATION Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "DARK MACHINE: The Animation",
+        "DARK MACHINE -The Animation-",
+        "DARK MACHINE THE ANIMATION"
+      ],
+      "artistCandidates": [
+        "1464",
+        "SUGIZO",
+        "6crEqOlFP6no2flmuas6P7",
+        "74487022",
+        "293719821",
+        "UCqpPLxBLL5-fZGISDF-Retw"
+      ]
+    },
     {
       "id": "28464",
       "anime": "Spare Me, Great Lord! Season 3",
@@ -2656,70 +2717,6 @@
         "420777172",
         "UCO_mhhAStCP9fPAVD8XShVw"
       ]
-    },
-    {
-      "id": "28076",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Kanpeki no Peki",
-      "artist": "VK Blanka",
-      "artistDisplay": "VK Blanka",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0rEmGrzWPhMd41cLn89sza",
-      "apple": "https://geo.music.apple.com/album/6817167001?i=6817167002&at=1001l384j&ct=website-dragon-ball-super-beerus-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ijT6Q0TmyJ0GtQYHJZec5H8Y6GgFj5o1SPxUIk5b@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kanpeki no Peki",
-        "完璧のペキ",
-        "Kan Peki No Peki"
-      ],
-      "animeCandidates": [
-        "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス"
-      ],
-      "artistCandidates": [
-        "498",
-        "VK Blanka",
-        "Vickeblanka",
-        "0PYPjvZaOa7bsCq26JOX8d",
-        "894895986",
-        "50322192",
-        "UCg2rvXE9x3zg01ZxyIt9DpA"
-      ],
-      "animethemesVideo": null
     }
   ],
   "sourceMetadataSamples": [
@@ -3250,6 +3247,13 @@
   ],
   "detailUrlSamples": [
     {
+      "id": "28466",
+      "anime": "DARK MACHINE: The Animation",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-original-soundtrack"
+    },
+    {
       "id": "28464",
       "anime": "Spare Me, Great Lord! Season 3",
       "song": "Original Soundtrack",
@@ -3451,16 +3455,72 @@
       "song": "Triangle",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1"
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10"
     }
   ],
   "usableSamples": [
+    {
+      "id": "28466",
+      "anime": "DARK MACHINE: The Animation",
+      "song": "Original Soundtrack",
+      "artist": "SUGIZO",
+      "artistDisplay": "SUGIZO",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/6uSvnruUElS40viQUBt9fA",
+      "apple": "https://geo.music.apple.com/album/6837173251?at=1001l384j&ct=website-dark-machine-the-animation-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8df7d91864824ba3cc9027594966e978b87fab7c@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "DARK MACHINE THE ANIMATION Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "DARK MACHINE: The Animation",
+        "DARK MACHINE -The Animation-",
+        "DARK MACHINE THE ANIMATION"
+      ],
+      "artistCandidates": [
+        "1464",
+        "SUGIZO",
+        "6crEqOlFP6no2flmuas6P7",
+        "74487022",
+        "293719821",
+        "UCqpPLxBLL5-fZGISDF-Retw"
+      ]
+    },
     {
       "id": "28464",
       "anime": "Spare Me, Great Lord! Season 3",
@@ -5385,74 +5445,17 @@
         "UC-cXutYzvqARF5wNKx1KCNA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "artist": "Tsuneo Imahori",
-      "artistDisplay": "Tsuneo Imahori",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "10"
-      ],
-      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
-      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Leaving the City"
-      ],
-      "animeCandidates": [
-        "Cyberpunk: Edgerunners 2",
-        "サイバーパンク エッジランナーズ2",
-        "Cyberpunk Edgerunners 2"
-      ],
-      "artistCandidates": [
-        "1837",
-        "Tsuneo Imahori",
-        "今堀恒雄",
-        "5pfYZjQ34Czl0aQcWxQSmp",
-        "370520870",
-        "11976226",
-        "UC7RtDBi02SYEqSUKn2Qf3Uw"
-      ],
-      "animethemesVideo": null
     }
   ],
   "platformSamples": [
+    {
+      "id": "28466",
+      "anime": "DARK MACHINE: The Animation",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/6uSvnruUElS40viQUBt9fA",
+      "apple": "https://geo.music.apple.com/album/6837173251?at=1001l384j&ct=website-dark-machine-the-animation-ost&app=music"
+    },
     {
       "id": "28464",
       "anime": "Spare Me, Great Lord! Season 3",
@@ -5684,14 +5687,6 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
       "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music"
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
-      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music"
     }
   ]
 }
