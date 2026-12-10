@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 264,
+  "resultCount": 265,
   "animeThemesChecked": 162,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 36,
   "algoliaResponses": 17,
   "hitArrays": 34,
-  "rawHits": 264,
-  "uniqueHits": 264,
-  "normalized": 264,
+  "rawHits": 265,
+  "uniqueHits": 265,
+  "normalized": 265,
   "withSpotify": 232,
   "withApple": 234,
   "withDetailUrl": 235,
   "resolvedSpotify": 232,
-  "recordThumbnails": 264,
+  "recordThumbnails": 265,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -419,16 +419,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/bbd963588fc4cd1b5646237c064bd087c2fa3ef4@2xl.jpg"
     },
     {
-      "id": "28358",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L7BM=4-;004:01IU_2?a~qjbIBR+",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
-    },
-    {
       "id": "28085",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82.jpg",
@@ -437,6 +427,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg"
+    },
+    {
+      "id": "28358",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L7BM=4-;004:01IU_2?a~qjbIBR+",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
     },
     {
       "id": "us_3525",
@@ -479,14 +479,14 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
     }
   ],
-  "expectedHits": 264,
+  "expectedHits": 265,
   "expectedPages": 17,
   "receivedPages": 17,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -494,7 +494,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -502,7 +502,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -510,7 +510,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -518,7 +518,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -526,7 +526,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -534,7 +534,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -542,7 +542,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -550,7 +550,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -558,7 +558,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -566,7 +566,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -574,7 +574,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -582,7 +582,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -590,7 +590,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -598,7 +598,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -606,7 +606,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -614,7 +614,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -622,7 +622,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -630,7 +630,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -638,7 +638,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -646,7 +646,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -654,7 +654,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -662,7 +662,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -670,7 +670,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -678,7 +678,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -686,7 +686,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -694,7 +694,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -702,7 +702,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -710,7 +710,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -718,7 +718,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -726,7 +726,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -734,7 +734,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -742,15 +742,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 264,
+      "nbHits": 265,
       "hitsPerPage": 16,
       "nbPages": 17,
-      "count": 8
+      "count": 9
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28819,
+      "nbHits": 28827,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -1158,67 +1158,6 @@
       ]
     },
     {
-      "id": "28358",
-      "anime": "Fool Night",
-      "song": "Iki",
-      "artist": "Nowlu",
-      "artistDisplay": "Nowlu",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
-      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Iki",
-        "息"
-      ],
-      "animeCandidates": [
-        "Fool Night",
-        "フールナイト"
-      ],
-      "artistCandidates": [
-        "12154",
-        "Nowlu",
-        "0TAhk9VlgZqLcM4wn5nUpO",
-        "1616530162",
-        "164981917",
-        "UCXletLKBp8lJsi7KpItRMNQ"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -1282,6 +1221,67 @@
         "1250709916",
         "67898492",
         "UCabLXblrQG4cO8F9qdd4Xsw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "artist": "Nowlu",
+      "artistDisplay": "Nowlu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
+      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Iki",
+        "息"
+      ],
+      "animeCandidates": [
+        "Fool Night",
+        "フールナイト"
+      ],
+      "artistCandidates": [
+        "12154",
+        "Nowlu",
+        "0TAhk9VlgZqLcM4wn5nUpO",
+        "1616530162",
+        "164981917",
+        "UCXletLKBp8lJsi7KpItRMNQ"
       ],
       "animethemesVideo": null
     },
@@ -1530,6 +1530,68 @@
         "UCe0GU9CHeC3hbvgYmzXc7OA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "us_3535",
+      "anime": "Keroro Gunsou☆",
+      "song": "Shortcake to Sekai Chizu",
+      "artist": "Oisicle Melonpan",
+      "artistDisplay": "Oisicle Melonpan",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a581c1c47d67f019a716ebf3320a65cd290252c6@2xl.jpg",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Shortcake to Sekai Chizu",
+        "ショートケーキと世界地図"
+      ],
+      "animeCandidates": [
+        "Keroro Gunsou☆",
+        "Sergeant Frog",
+        "Sgt. Frog",
+        "ケロロ軍曹☆",
+        "Keroro☆"
+      ],
+      "artistCandidates": [
+        "17878",
+        "Oisicle Melonpan",
+        "おいしくるメロンパン",
+        "7v7AOgHT3xwF4Z86hcCbsh",
+        "1179928265",
+        "379698361",
+        "UCdEwYgtKNpdCy0eN9ff07VQ"
+      ]
     },
     {
       "id": "27900",
@@ -2106,83 +2168,6 @@
         "151888892"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28306",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Pitch Black",
-      "artist": "STELLATUS",
-      "artistDisplay": "STELLATUS, Nao Toyama, Rei Nakashima & Nonoka Oobuchi",
-      "artistDisplayCount": 4,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 1, 3, 5)",
-      "episodes": [
-        "1",
-        "3",
-        "5"
-      ],
-      "spotify": "https://open.spotify.com/track/6AnrEALoY9WbXVIgykDsvM",
-      "apple": "https://geo.music.apple.com/album/6826103456?i=6826103457&at=1001l384j&ct=website-dark-machine-the-ani-in-ep-1-3-5&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e23d8150e002e9e017e5bc8222bbf31e2390fe54@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-insert-song-pitch-black",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Pitch Black"
-      ],
-      "animeCandidates": [
-        "DARK MACHINE: The Animation",
-        "DARK MACHINE -The Animation-",
-        "DARK MACHINE THE ANIMATION"
-      ],
-      "artistCandidates": [
-        "25813",
-        "STELLATUS",
-        "5Gc2maIYuCIBabPMzIy24T",
-        "6823022818",
-        "424920641",
-        "2231",
-        "Nao Toyama",
-        "東山奈央",
-        "Nao Touyama",
-        "Nao Tōyama",
-        "5FQ4vbNwpE1wFGoOPecJB9",
-        "UCiyiF5Kf2BAXmi8Ae-VOl3w",
-        "14465",
-        "Rei Nakashima",
-        "中島怜",
-        "7pQmC6NNs7KvWfrYKmqPbo"
-      ]
     },
     {
       "id": "27937",
@@ -3282,18 +3267,18 @@
       "detailUrl": "https://aniplaylist.com/play/witch-on-the-holy-night-ending"
     },
     {
-      "id": "28358",
-      "anime": "Fool Night",
-      "song": "Iki",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/fool-night-ending"
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening"
+    },
+    {
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-ending"
     },
     {
       "id": "27821",
@@ -3373,13 +3358,6 @@
       "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending"
     },
     {
-      "id": "28306",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Pitch Black",
-      "kind": "IN",
-      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-insert-song-pitch-black"
-    },
-    {
       "id": "27937",
       "anime": "Ao Ashi Season 2",
       "song": "Fortress Defense",
@@ -3455,6 +3433,13 @@
       "song": "Triangle",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1"
+    },
+    {
+      "id": "28154",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Leaving the City",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10"
     }
   ],
   "usableSamples": [
@@ -3794,67 +3779,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28358",
-      "anime": "Fool Night",
-      "song": "Iki",
-      "artist": "Nowlu",
-      "artistDisplay": "Nowlu",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
-      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Iki",
-        "息"
-      ],
-      "animeCandidates": [
-        "Fool Night",
-        "フールナイト"
-      ],
-      "artistCandidates": [
-        "12154",
-        "Nowlu",
-        "0TAhk9VlgZqLcM4wn5nUpO",
-        "1616530162",
-        "164981917",
-        "UCXletLKBp8lJsi7KpItRMNQ"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -3918,6 +3842,67 @@
         "1250709916",
         "67898492",
         "UCabLXblrQG4cO8F9qdd4Xsw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "artist": "Nowlu",
+      "artistDisplay": "Nowlu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
+      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Iki",
+        "息"
+      ],
+      "animeCandidates": [
+        "Fool Night",
+        "フールナイト"
+      ],
+      "artistCandidates": [
+        "12154",
+        "Nowlu",
+        "0TAhk9VlgZqLcM4wn5nUpO",
+        "1616530162",
+        "164981917",
+        "UCXletLKBp8lJsi7KpItRMNQ"
       ],
       "animethemesVideo": null
     },
@@ -4629,83 +4614,6 @@
         "151888892"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28306",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Pitch Black",
-      "artist": "STELLATUS",
-      "artistDisplay": "STELLATUS, Nao Toyama, Rei Nakashima & Nonoka Oobuchi",
-      "artistDisplayCount": 4,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 1, 3, 5)",
-      "episodes": [
-        "1",
-        "3",
-        "5"
-      ],
-      "spotify": "https://open.spotify.com/track/6AnrEALoY9WbXVIgykDsvM",
-      "apple": "https://geo.music.apple.com/album/6826103456?i=6826103457&at=1001l384j&ct=website-dark-machine-the-ani-in-ep-1-3-5&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e23d8150e002e9e017e5bc8222bbf31e2390fe54@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-insert-song-pitch-black",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Pitch Black"
-      ],
-      "animeCandidates": [
-        "DARK MACHINE: The Animation",
-        "DARK MACHINE -The Animation-",
-        "DARK MACHINE THE ANIMATION"
-      ],
-      "artistCandidates": [
-        "25813",
-        "STELLATUS",
-        "5Gc2maIYuCIBabPMzIy24T",
-        "6823022818",
-        "424920641",
-        "2231",
-        "Nao Toyama",
-        "東山奈央",
-        "Nao Touyama",
-        "Nao Tōyama",
-        "5FQ4vbNwpE1wFGoOPecJB9",
-        "UCiyiF5Kf2BAXmi8Ae-VOl3w",
-        "14465",
-        "Rei Nakashima",
-        "中島怜",
-        "7pQmC6NNs7KvWfrYKmqPbo"
-      ]
     },
     {
       "id": "27937",
@@ -5445,6 +5353,71 @@
         "UC-cXutYzvqARF5wNKx1KCNA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28154",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Leaving the City",
+      "artist": "Tsuneo Imahori",
+      "artistDisplay": "Tsuneo Imahori",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "10"
+      ],
+      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
+      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Leaving the City"
+      ],
+      "animeCandidates": [
+        "Cyberpunk: Edgerunners 2",
+        "サイバーパンク エッジランナーズ2",
+        "Cyberpunk Edgerunners 2"
+      ],
+      "artistCandidates": [
+        "1837",
+        "Tsuneo Imahori",
+        "今堀恒雄",
+        "5pfYZjQ34Czl0aQcWxQSmp",
+        "370520870",
+        "11976226",
+        "UC7RtDBi02SYEqSUKn2Qf3Uw"
+      ],
+      "animethemesVideo": null
     }
   ],
   "platformSamples": [
@@ -5489,20 +5462,20 @@
       "apple": "https://geo.music.apple.com/album/6839489816?i=6839490114&at=1001l384j&ct=website-witch-on-the-holy-night-ed&app=music"
     },
     {
-      "id": "28358",
-      "anime": "Fool Night",
-      "song": "Iki",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
-      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music"
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
       "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music"
+    },
+    {
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
+      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music"
     },
     {
       "id": "27821",
@@ -5593,14 +5566,6 @@
       "apple": "https://geo.music.apple.com/album/6823237344?i=6823237558&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed&app=music"
     },
     {
-      "id": "28306",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Pitch Black",
-      "kind": "IN",
-      "spotify": "https://open.spotify.com/track/6AnrEALoY9WbXVIgykDsvM",
-      "apple": "https://geo.music.apple.com/album/6826103456?i=6826103457&at=1001l384j&ct=website-dark-machine-the-ani-in-ep-1-3-5&app=music"
-    },
-    {
       "id": "27937",
       "anime": "Ao Ashi Season 2",
       "song": "Fortress Defense",
@@ -5687,6 +5652,14 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
       "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music"
+    },
+    {
+      "id": "28154",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Leaving the City",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
+      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music"
     }
   ]
 }
