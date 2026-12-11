@@ -21105,7 +21105,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -21705,6 +21704,7 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -23031,8 +23031,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -23105,8 +23103,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -23345,7 +23341,7 @@
     "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
     "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -23371,14 +23367,16 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
-      "web",
+      "other_link_ids",
       "unreleased",
       "objectID"
     ],
     "titleCandidates": [
       "Original Soundtrack",
-      "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック"
+      "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
+      "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
     ],
     "animeCandidates": [
       "The Apothecary Diaries: The Late Lady's Treasure",
@@ -23396,15 +23394,15 @@
       "神前 暁",
       "1IdRNuzZylVdtc9oA3wZTk",
       "404614477",
+      "4663546",
+      "UCOeB9aeHgBVo6Tdpv3My_3w",
       "725",
       "Kevin Penkin",
       "ケビン・ペンキン",
       "4S33gEeiCjwfD1FJKfMT3Y",
       "1113369160",
-      "5917",
-      "Alisa Okehazama",
-      "桶狭間ありさ",
-      "Arisa Okehazama"
+      "10563699",
+      "UCmUdoXixFr4EffDIQkarfLg"
     ],
     "firstSeen": "2026-12-11T04:20:16.000Z"
   }

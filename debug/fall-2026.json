@@ -15,13 +15,90 @@
   "normalized": 266,
   "withSpotify": 233,
   "withApple": 235,
-  "withDetailUrl": 235,
+  "withDetailUrl": 236,
   "resolvedSpotify": 233,
   "recordThumbnails": 266,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "28468",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Original Soundtrack",
+      "artist": "Satoru Kousaki",
+      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
+      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
+        "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries: The Late Lady's Treasure",
+        "The Apothecary Diaries Movie",
+        "Kusuriya no Hitorigoto Movie",
+        "劇場版 薬屋のひとりごと",
+        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+        "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      ],
+      "artistCandidates": [
+        "1137",
+        "Satoru Kousaki",
+        "神前暁",
+        "Satoru Kosaki",
+        "神前 暁",
+        "1IdRNuzZylVdtc9oA3wZTk",
+        "404614477",
+        "4663546",
+        "UCOeB9aeHgBVo6Tdpv3My_3w",
+        "725",
+        "Kevin Penkin",
+        "ケビン・ペンキン",
+        "4S33gEeiCjwfD1FJKfMT3Y",
+        "1113369160",
+        "10563699",
+        "UCmUdoXixFr4EffDIQkarfLg"
+      ]
+    },
     {
       "id": "28466",
       "anime": "DARK MACHINE: The Animation",
@@ -256,8 +333,6 @@
         "display_artists",
         "label",
         "short_link",
-        "status",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
@@ -282,82 +357,20 @@
         "1648843",
         "UCvPmnfjGL0HPmGJxqFm6FnQ"
       ]
-    },
-    {
-      "id": "28448",
-      "anime": "Witch on the Holy Night",
-      "song": "Hoshi ga Matataku Konna Yoru ni -movie ver.-",
-      "artist": "supercell",
-      "artistDisplay": "supercell & Hideyuki Fukasawa",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/5w8z1Rsxq78CGvKtZlgY3U",
-      "apple": "https://geo.music.apple.com/album/6839489816?i=6839490114&at=1001l384j&ct=website-witch-on-the-holy-night-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/709549471307f24e20d8a81ceb4cde48acb192cc@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/witch-on-the-holy-night-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Hoshi ga Matataku Konna Yoru ni -movie ver.-",
-        "星が瞬くこんな夜に -movie ver.-"
-      ],
-      "animeCandidates": [
-        "Witch on the Holy Night",
-        "Mahoutsukai no Yoru",
-        "A Magician's Night",
-        "MahoYo",
-        "魔法使いの夜"
-      ],
-      "artistCandidates": [
-        "610",
-        "supercell",
-        "4Mc3zbnQx4wRb0tYg7A8sG",
-        "631665100",
-        "184460",
-        "UCjlifcVO6r-V5RSh3eB1lLg",
-        "7380",
-        "Hideyuki Fukasawa",
-        "深澤秀行",
-        "3cDGDsZOLwD5aBLoX0GICu",
-        "316744214",
-        "1648843",
-        "UCvPmnfjGL0HPmGJxqFm6FnQ"
-      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "28468",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LsL|fE~nxuRP%1RkbYxtxaRQaMs:",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg"
+    },
     {
       "id": "28466",
       "thumbnailType": "string",
@@ -467,16 +480,6 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
-    },
-    {
-      "id": "us_3535",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/a581c1c47d67f019a716ebf3320a65cd290252c6.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LAFY[ITt02Y@8xP6UV,1?iRi$leT",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/a581c1c47d67f019a716ebf3320a65cd290252c6@2xl.jpg"
     }
   ],
   "expectedHits": 266,
@@ -494,7 +497,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -510,7 +513,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -526,7 +529,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -542,7 +545,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -558,7 +561,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -574,7 +577,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -590,7 +593,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -606,7 +609,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -622,7 +625,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -638,7 +641,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -654,7 +657,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -670,7 +673,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -686,7 +689,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -702,7 +705,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -718,7 +721,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -734,7 +737,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -750,13 +753,90 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28831,
+      "nbHits": 28832,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "28468",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Original Soundtrack",
+      "artist": "Satoru Kousaki",
+      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
+      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
+        "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries: The Late Lady's Treasure",
+        "The Apothecary Diaries Movie",
+        "Kusuriya no Hitorigoto Movie",
+        "劇場版 薬屋のひとりごと",
+        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+        "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      ],
+      "artistCandidates": [
+        "1137",
+        "Satoru Kousaki",
+        "神前暁",
+        "Satoru Kosaki",
+        "神前 暁",
+        "1IdRNuzZylVdtc9oA3wZTk",
+        "404614477",
+        "4663546",
+        "UCOeB9aeHgBVo6Tdpv3My_3w",
+        "725",
+        "Kevin Penkin",
+        "ケビン・ペンキン",
+        "4S33gEeiCjwfD1FJKfMT3Y",
+        "1113369160",
+        "10563699",
+        "UCmUdoXixFr4EffDIQkarfLg"
+      ]
+    },
     {
       "id": "28466",
       "anime": "DARK MACHINE: The Animation",
@@ -992,8 +1072,6 @@
         "display_artists",
         "label",
         "short_link",
-        "status",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
@@ -1058,8 +1136,6 @@
         "display_artists",
         "label",
         "short_link",
-        "status",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
@@ -2637,70 +2713,6 @@
         "420777172",
         "UCO_mhhAStCP9fPAVD8XShVw"
       ]
-    },
-    {
-      "id": "28076",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Kanpeki no Peki",
-      "artist": "VK Blanka",
-      "artistDisplay": "VK Blanka",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0rEmGrzWPhMd41cLn89sza",
-      "apple": "https://geo.music.apple.com/album/6817167001?i=6817167002&at=1001l384j&ct=website-dragon-ball-super-beerus-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ijT6Q0TmyJ0GtQYHJZec5H8Y6GgFj5o1SPxUIk5b@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kanpeki no Peki",
-        "完璧のペキ",
-        "Kan Peki No Peki"
-      ],
-      "animeCandidates": [
-        "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス"
-      ],
-      "artistCandidates": [
-        "498",
-        "VK Blanka",
-        "Vickeblanka",
-        "0PYPjvZaOa7bsCq26JOX8d",
-        "894895986",
-        "50322192",
-        "UCg2rvXE9x3zg01ZxyIt9DpA"
-      ],
-      "animethemesVideo": null
     }
   ],
   "sourceMetadataSamples": [
@@ -3231,6 +3243,13 @@
   ],
   "detailUrlSamples": [
     {
+      "id": "28468",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack"
+    },
+    {
       "id": "28466",
       "anime": "DARK MACHINE: The Animation",
       "song": "Original Soundtrack",
@@ -3432,16 +3451,86 @@
       "song": "Triangle",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1"
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10"
     }
   ],
   "usableSamples": [
+    {
+      "id": "28468",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Original Soundtrack",
+      "artist": "Satoru Kousaki",
+      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
+      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
+        "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries: The Late Lady's Treasure",
+        "The Apothecary Diaries Movie",
+        "Kusuriya no Hitorigoto Movie",
+        "劇場版 薬屋のひとりごと",
+        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+        "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      ],
+      "artistCandidates": [
+        "1137",
+        "Satoru Kousaki",
+        "神前暁",
+        "Satoru Kosaki",
+        "神前 暁",
+        "1IdRNuzZylVdtc9oA3wZTk",
+        "404614477",
+        "4663546",
+        "UCOeB9aeHgBVo6Tdpv3My_3w",
+        "725",
+        "Kevin Penkin",
+        "ケビン・ペンキン",
+        "4S33gEeiCjwfD1FJKfMT3Y",
+        "1113369160",
+        "10563699",
+        "UCmUdoXixFr4EffDIQkarfLg"
+      ]
+    },
     {
       "id": "28466",
       "anime": "DARK MACHINE: The Animation",
@@ -3677,8 +3766,6 @@
         "display_artists",
         "label",
         "short_link",
-        "status",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
@@ -3743,8 +3830,6 @@
         "display_artists",
         "label",
         "short_link",
-        "status",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
@@ -5352,74 +5437,17 @@
         "UC-cXutYzvqARF5wNKx1KCNA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "artist": "Tsuneo Imahori",
-      "artistDisplay": "Tsuneo Imahori",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "10"
-      ],
-      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
-      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Leaving the City"
-      ],
-      "animeCandidates": [
-        "Cyberpunk: Edgerunners 2",
-        "サイバーパンク エッジランナーズ2",
-        "Cyberpunk Edgerunners 2"
-      ],
-      "artistCandidates": [
-        "1837",
-        "Tsuneo Imahori",
-        "今堀恒雄",
-        "5pfYZjQ34Czl0aQcWxQSmp",
-        "370520870",
-        "11976226",
-        "UC7RtDBi02SYEqSUKn2Qf3Uw"
-      ],
-      "animethemesVideo": null
     }
   ],
   "platformSamples": [
+    {
+      "id": "28468",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
+      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music"
+    },
     {
       "id": "28466",
       "anime": "DARK MACHINE: The Animation",
@@ -5651,14 +5679,6 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
       "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music"
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
-      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music"
     }
   ]
 }
