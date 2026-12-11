@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 102,
+  "resultCount": 103,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 16,
   "algoliaResponses": 7,
   "hitArrays": 14,
-  "rawHits": 102,
-  "uniqueHits": 102,
-  "normalized": 102,
+  "rawHits": 103,
+  "uniqueHits": 103,
+  "normalized": 103,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 102,
+  "recordThumbnails": 103,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -74,126 +74,6 @@
         "26053",
         "Josemaru",
         "じょせまる"
-      ]
-    },
-    {
-      "id": "us_3539",
-      "anime": "Getting Shots on a Frying Pan",
-      "song": "Wanderlust",
-      "artist": "tayori",
-      "artistDisplay": "tayori",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Wanderlust"
-      ],
-      "animeCandidates": [
-        "Getting Shots on a Frying Pan",
-        "Nabe ni Tama wo Ukenagara",
-        "鍋に弾丸を受けながら",
-        "Nabetama",
-        "Getting Shots on Frying Pan",
-        "Getting Shot on the Frying Pan"
-      ],
-      "artistCandidates": [
-        "26063",
-        "tayori"
-      ]
-    },
-    {
-      "id": "us_3538",
-      "anime": "Getting Shots on a Frying Pan",
-      "song": "Kimi to nara Arukeru yo.",
-      "artist": "Riria.",
-      "artistDisplay": "Riria.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kimi to nara Arukeru yo.",
-        "君となら歩けるよ。"
-      ],
-      "animeCandidates": [
-        "Getting Shots on a Frying Pan",
-        "Nabe ni Tama wo Ukenagara",
-        "鍋に弾丸を受けながら",
-        "Nabetama",
-        "Getting Shots on Frying Pan",
-        "Getting Shot on the Frying Pan"
-      ],
-      "artistCandidates": [
-        "6821",
-        "Riria.",
-        "りりあ。",
-        "7A3sigteKpC2ZYE7EuuSk7",
-        "1J6OD7vLbjEuFVgVRlusmS",
-        "1513481760",
-        "94792702",
-        "UC19b2wLgiw-R2LTd1waSGXQ",
-        "112584512"
       ]
     },
     {
@@ -311,6 +191,132 @@
         "49469512",
         "UCknW0jP_BkALWACMQ44cJ1A"
       ]
+    },
+    {
+      "id": "us_3533",
+      "anime": "The One Piece",
+      "song": "Original Soundtrack",
+      "artist": "Yuki Hayashi",
+      "artistDisplay": "Yuki Hayashi",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/46cda979e1ed9db5465ab1052c22ce2e8d4f34dc@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "オリジナルサウンドトラック"
+      ],
+      "animeCandidates": [
+        "The One Piece",
+        "THE ONE PIECE"
+      ],
+      "artistCandidates": [
+        "1019",
+        "Yuki Hayashi",
+        "林ゆうき",
+        "林 ゆうき",
+        "3oGVQWQy7lgTMuTnKUZZNZ",
+        "284949034",
+        "1R45pvKbmcFwyaM17EAbE2",
+        "1rfXk0dZ4TLR4aUGjecgGp",
+        "3WVnDzwxJm470Nog8Gza8R",
+        "1wiykKLuWWfSkJcQ46oDQc",
+        "1426695",
+        "7103889",
+        "198044487",
+        "UCQ6eto8FjpD7mut_F23ctpw",
+        "UCbTUfEBXcvLkvExpurOZq_Q",
+        "58I4Lph3MlJnpTIVwvLDPG"
+      ]
+    },
+    {
+      "id": "us_3524",
+      "anime": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+      "song": "revive",
+      "artist": "Mori Calliope",
+      "artistDisplay": "Mori Calliope",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28d5f3f00ab8d9fe557195fee08a11d31fc5ae9a@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "revive"
+      ],
+      "animeCandidates": [
+        "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+        "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+        "Until the Chore Granting Sorcerer Realized His Strongest",
+        "雑用付与術師が自分の最強に気付くまで"
+      ],
+      "artistCandidates": [
+        "12480",
+        "Mori Calliope",
+        "森 カリオペ",
+        "1PhE6rv0146ZTQosoPDjk8",
+        "1536368549",
+        "119362592",
+        "UCT6fzkIIQuAQIiJK3tt-keg"
+      ]
     }
   ],
   "errors": [],
@@ -324,26 +330,6 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/c105fe9c0e9c27f4934db34a14588d84a0836c44@2xl.jpg"
-    },
-    {
-      "id": "us_3539",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LBINzDNb~TI.Em1Dtm9?[,Oa^Ob^",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg"
-    },
-    {
-      "id": "us_3538",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LBINzDNb~TI.Em1Dtm9?[,Oa^Ob^",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg"
     },
     {
       "id": "us_3540",
@@ -416,6 +402,36 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06@2xl.jpg"
     },
     {
+      "id": "us_3541",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/b2bd0d4085e985e4704810eb2b761189ec3e80f4.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LiJ*h;IlNMozTOpFtkN2xvnONbg3",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/b2bd0d4085e985e4704810eb2b761189ec3e80f4@2xl.jpg"
+    },
+    {
+      "id": "us_3539",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LBINzDNb~TI.Em1Dtm9?[,Oa^Ob^",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg"
+    },
+    {
+      "id": "us_3538",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LBINzDNb~TI.Em1Dtm9?[,Oa^Ob^",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg"
+    },
+    {
       "id": "us_3521",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/9ccaece579ac0b7b9a0d9bef38efcbfa9d3ce56c.webp",
@@ -424,26 +440,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/9ccaece579ac0b7b9a0d9bef38efcbfa9d3ce56c@2xl.webp"
-    },
-    {
-      "id": "us_3520",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LFPGQ.^$HsRk=~In-;In}8SiOsM{",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/6159a92fd0db691173b34b4f94ba9cba38b897b2@2xl.jpg"
     }
   ],
-  "expectedHits": 102,
+  "expectedHits": 103,
   "expectedPages": 7,
   "receivedPages": 7,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 102,
+      "nbHits": 103,
       "hitsPerPage": 16,
       "nbPages": 7,
       "count": 16
@@ -451,7 +457,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28827,
+      "nbHits": 28831,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -459,7 +465,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 102,
+      "nbHits": 103,
       "hitsPerPage": 16,
       "nbPages": 7,
       "count": 16
@@ -467,7 +473,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28827,
+      "nbHits": 28831,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -475,7 +481,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 102,
+      "nbHits": 103,
       "hitsPerPage": 16,
       "nbPages": 7,
       "count": 16
@@ -483,7 +489,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28827,
+      "nbHits": 28831,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -491,7 +497,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 102,
+      "nbHits": 103,
       "hitsPerPage": 16,
       "nbPages": 7,
       "count": 16
@@ -499,7 +505,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28827,
+      "nbHits": 28831,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -507,7 +513,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 102,
+      "nbHits": 103,
       "hitsPerPage": 16,
       "nbPages": 7,
       "count": 16
@@ -515,7 +521,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28827,
+      "nbHits": 28831,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -523,7 +529,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 102,
+      "nbHits": 103,
       "hitsPerPage": 16,
       "nbPages": 7,
       "count": 16
@@ -531,7 +537,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28827,
+      "nbHits": 28831,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -539,15 +545,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 102,
+      "nbHits": 103,
       "hitsPerPage": 16,
       "nbPages": 7,
-      "count": 6
+      "count": 7
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28827,
+      "nbHits": 28831,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -606,126 +612,6 @@
         "26053",
         "Josemaru",
         "じょせまる"
-      ]
-    },
-    {
-      "id": "us_3539",
-      "anime": "Getting Shots on a Frying Pan",
-      "song": "Wanderlust",
-      "artist": "tayori",
-      "artistDisplay": "tayori",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Wanderlust"
-      ],
-      "animeCandidates": [
-        "Getting Shots on a Frying Pan",
-        "Nabe ni Tama wo Ukenagara",
-        "鍋に弾丸を受けながら",
-        "Nabetama",
-        "Getting Shots on Frying Pan",
-        "Getting Shot on the Frying Pan"
-      ],
-      "artistCandidates": [
-        "26063",
-        "tayori"
-      ]
-    },
-    {
-      "id": "us_3538",
-      "anime": "Getting Shots on a Frying Pan",
-      "song": "Kimi to nara Arukeru yo.",
-      "artist": "Riria.",
-      "artistDisplay": "Riria.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kimi to nara Arukeru yo.",
-        "君となら歩けるよ。"
-      ],
-      "animeCandidates": [
-        "Getting Shots on a Frying Pan",
-        "Nabe ni Tama wo Ukenagara",
-        "鍋に弾丸を受けながら",
-        "Nabetama",
-        "Getting Shots on Frying Pan",
-        "Getting Shot on the Frying Pan"
-      ],
-      "artistCandidates": [
-        "6821",
-        "Riria.",
-        "りりあ。",
-        "7A3sigteKpC2ZYE7EuuSk7",
-        "1J6OD7vLbjEuFVgVRlusmS",
-        "1513481760",
-        "94792702",
-        "UC19b2wLgiw-R2LTd1waSGXQ",
-        "112584512"
       ]
     },
     {
@@ -1146,6 +1032,185 @@
         "1313592",
         "215721805",
         "UCsy-WAGWKgaPSDGoPBhgSsw"
+      ]
+    },
+    {
+      "id": "us_3541",
+      "anime": "Though I Am an Inept Villainess Part 2",
+      "song": "My SiStar",
+      "artist": "yama",
+      "artistDisplay": "yama",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b2bd0d4085e985e4704810eb2b761189ec3e80f4@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "My SiStar"
+      ],
+      "animeCandidates": [
+        "Though I Am an Inept Villainess Part 2",
+        "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+        "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第2クール",
+        "Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court"
+      ],
+      "artistCandidates": [
+        "5846",
+        "yama",
+        "7kOrrFIBIBc8uCu2zbxbLv",
+        "1506180365",
+        "98064702",
+        "174482337",
+        "UCqboXUgTe1T90jrQnxTlMfw"
+      ]
+    },
+    {
+      "id": "us_3539",
+      "anime": "Getting Shots on a Frying Pan",
+      "song": "Wanderlust",
+      "artist": "tayori",
+      "artistDisplay": "tayori",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Wanderlust"
+      ],
+      "animeCandidates": [
+        "Getting Shots on a Frying Pan",
+        "Nabe ni Tama wo Ukenagara",
+        "鍋に弾丸を受けながら",
+        "Nabetama",
+        "Getting Shots on Frying Pan",
+        "Getting Shot on the Frying Pan"
+      ],
+      "artistCandidates": [
+        "26063",
+        "tayori"
+      ]
+    },
+    {
+      "id": "us_3538",
+      "anime": "Getting Shots on a Frying Pan",
+      "song": "Kimi to nara Arukeru yo.",
+      "artist": "Riria.",
+      "artistDisplay": "Riria.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kimi to nara Arukeru yo.",
+        "君となら歩けるよ。"
+      ],
+      "animeCandidates": [
+        "Getting Shots on a Frying Pan",
+        "Nabe ni Tama wo Ukenagara",
+        "鍋に弾丸を受けながら",
+        "Nabetama",
+        "Getting Shots on Frying Pan",
+        "Getting Shot on the Frying Pan"
+      ],
+      "artistCandidates": [
+        "6821",
+        "Riria.",
+        "りりあ。",
+        "7A3sigteKpC2ZYE7EuuSk7",
+        "1J6OD7vLbjEuFVgVRlusmS",
+        "1513481760",
+        "94792702",
+        "UC19b2wLgiw-R2LTd1waSGXQ",
+        "112584512"
       ]
     },
     {
@@ -2259,71 +2324,6 @@
       "titleCandidates": [
         "Jinsuke no Theme",
         "迅助のテーマ"
-      ],
-      "animeCandidates": [
-        "Inherit the Winds",
-        "Kaze wo Tsugumono",
-        "風を継ぐもの"
-      ],
-      "artistCandidates": [
-        "1277",
-        "Shigeru Kishida",
-        "岸田繁",
-        "62TpalmxXUjLKyxJUgZt6W",
-        "219771500",
-        "4897530",
-        "UCE7UTii69j5WCDZSWgkIjiw"
-      ]
-    },
-    {
-      "id": "28315",
-      "anime": "Inherit the Winds",
-      "song": "Jokyoku \"Reimei\"",
-      "artist": "Shigeru Kishida",
-      "artistDisplay": "Shigeru Kishida",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/4PGsYpXx7jjqfio1qlWc8N",
-      "apple": "https://geo.music.apple.com/album/6828269476?at=1001l384j&ct=website-inherit-the-winds-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/eff3c11c29034611350289f7982b84784c96c1c6@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack-jokyoku-reimei",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "substitute",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Jokyoku \"Reimei\"",
-        "序曲『黎明』",
-        "Overture: Dawn"
       ],
       "animeCandidates": [
         "Inherit the Winds",
