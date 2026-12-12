@@ -21168,7 +21168,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -21242,7 +21241,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -21315,7 +21313,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -21905,6 +21902,7 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -22725,7 +22723,9 @@
     ],
     "animeCandidates": [
       "Odekake Kozame 2nd Season",
-      "おでかけ子ザメ シーズン2"
+      "おでかけ子ザメ シーズン2",
+      "Little Shark's Day Out 2nd Season",
+      "Little Shark's Outings"
     ],
     "artistCandidates": [
       "14566",
