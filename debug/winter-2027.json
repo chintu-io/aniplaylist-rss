@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 113,
+  "resultCount": 116,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
-  "jsonResponses": 18,
+  "jsonResponses": 19,
   "algoliaResponses": 8,
   "hitArrays": 16,
-  "rawHits": 113,
-  "uniqueHits": 113,
-  "normalized": 113,
+  "rawHits": 116,
+  "uniqueHits": 116,
+  "normalized": 116,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 113,
+  "recordThumbnails": 116,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -203,6 +203,70 @@
       ]
     },
     {
+      "id": "us_3555",
+      "anime": "Isshiki-san wa Koi wo Shiritai.",
+      "song": "Koi no DING♡DONG",
+      "artist": "Asaka",
+      "artistDisplay": "Asaka",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5d107bfaf5d530ddc4c4db64ba42d1cd3bd7e095@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Koi no DING♡DONG",
+        "恋の DING♡DONG",
+        "Koi no DING DONG"
+      ],
+      "animeCandidates": [
+        "Isshiki-san wa Koi wo Shiritai.",
+        "Koutetsu no Rinna wa XX Saretai",
+        "Fullmetal Rinna Wants to XX",
+        "一式さんは恋を知りたい。"
+      ],
+      "artistCandidates": [
+        "397",
+        "Asaka",
+        "亜咲花",
+        "0QwTvn35AQMMELpKDU176h",
+        "1qjr2o9Ryf2Q8nez4Yb4N1",
+        "6salj1HNtQW4jfRxuiaPmK",
+        "1154905403",
+        "8627906",
+        "13887037",
+        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
+      ]
+    },
+    {
       "id": "us_3526",
       "anime": "Josemaru",
       "song": "Hatarakitakunai",
@@ -255,62 +319,6 @@
         "Josemaru",
         "じょせまる"
       ]
-    },
-    {
-      "id": "us_3549",
-      "anime": "Yaiba: Samurai Legend Season 2",
-      "song": "Hana mo Dango mo Atomawashi",
-      "artist": "HoneyWorks meets Pekora Usada",
-      "artistDisplay": "HoneyWorks meets Pekora Usada",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7d02c8cb292e7e1eb9c5b5399f2216993bef71cc@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Hana mo Dango mo Atomawashi",
-        "花も団子も後回し"
-      ],
-      "animeCandidates": [
-        "Yaiba: Samurai Legend Season 2",
-        "Shin Samurai-den Yaiba: Kaguya-hen",
-        "真・侍伝 YAIBA かぐや編",
-        "Shin Samurai-den Yaiba 2nd Season"
-      ],
-      "artistCandidates": [
-        "26073",
-        "HoneyWorks meets Pekora Usada",
-        "HoneyWorks meets 兎田ぺこら"
-      ]
     }
   ],
   "errors": [],
@@ -344,6 +352,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/189f7afb43a56d5370732898f88feb9886e9607c@2xl.jpg"
+    },
+    {
+      "id": "us_3555",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/5d107bfaf5d530ddc4c4db64ba42d1cd3bd7e095.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LFOMG{n7*dDi_KDn+DV?XWM~M|WA",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/5d107bfaf5d530ddc4c4db64ba42d1cd3bd7e095@2xl.jpg"
     },
     {
       "id": "us_3526",
@@ -424,26 +442,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/28d5f3f00ab8d9fe557195fee08a11d31fc5ae9a@2xl.jpg"
-    },
-    {
-      "id": "us_3532",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LcOux=F^_*EL[D#mt7tRv#j]Xmae",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06@2xl.jpg"
     }
   ],
-  "expectedHits": 113,
+  "expectedHits": 116,
   "expectedPages": 8,
   "receivedPages": 8,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 113,
+      "nbHits": 116,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -451,7 +459,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28847,
+      "nbHits": 28879,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -459,7 +467,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 113,
+      "nbHits": 116,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -467,7 +475,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28847,
+      "nbHits": 28879,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -475,7 +483,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 113,
+      "nbHits": 116,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -483,7 +491,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28847,
+      "nbHits": 28879,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -491,7 +499,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 113,
+      "nbHits": 116,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -499,7 +507,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28847,
+      "nbHits": 28879,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -507,7 +515,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 113,
+      "nbHits": 116,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -515,7 +523,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28847,
+      "nbHits": 28879,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -523,7 +531,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 113,
+      "nbHits": 116,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -531,7 +539,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28847,
+      "nbHits": 28879,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -539,7 +547,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 113,
+      "nbHits": 116,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -547,7 +555,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28847,
+      "nbHits": 28879,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -555,15 +563,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 113,
+      "nbHits": 116,
       "hitsPerPage": 16,
       "nbPages": 8,
-      "count": 1
+      "count": 4
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28847,
+      "nbHits": 28879,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -749,6 +757,70 @@
         "26072",
         "Yuu Shimizu (CV: Shuuichirou Umeda)",
         "清水 悠（CV：梅田修一朗）"
+      ]
+    },
+    {
+      "id": "us_3555",
+      "anime": "Isshiki-san wa Koi wo Shiritai.",
+      "song": "Koi no DING♡DONG",
+      "artist": "Asaka",
+      "artistDisplay": "Asaka",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5d107bfaf5d530ddc4c4db64ba42d1cd3bd7e095@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Koi no DING♡DONG",
+        "恋の DING♡DONG",
+        "Koi no DING DONG"
+      ],
+      "animeCandidates": [
+        "Isshiki-san wa Koi wo Shiritai.",
+        "Koutetsu no Rinna wa XX Saretai",
+        "Fullmetal Rinna Wants to XX",
+        "一式さんは恋を知りたい。"
+      ],
+      "artistCandidates": [
+        "397",
+        "Asaka",
+        "亜咲花",
+        "0QwTvn35AQMMELpKDU176h",
+        "1qjr2o9Ryf2Q8nez4Yb4N1",
+        "6salj1HNtQW4jfRxuiaPmK",
+        "1154905403",
+        "8627906",
+        "13887037",
+        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
       ]
     },
     {
@@ -1397,6 +1469,61 @@
       ]
     },
     {
+      "id": "us_3554",
+      "anime": "Matsurika Kanriden",
+      "song": "Akirame no Warui Hoshi",
+      "artist": "salasa",
+      "artistDisplay": "salasa",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7324b1f568a61d36245978abe52e120796a20bd5@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Akirame no Warui Hoshi",
+        "諦めの悪い星"
+      ],
+      "animeCandidates": [
+        "Matsurika Kanriden",
+        "The Legend of Bureaucrat Matsurika",
+        "茉莉花官吏伝"
+      ],
+      "artistCandidates": [
+        "26086",
+        "salasa",
+        "さらさ"
+      ]
+    },
+    {
       "id": "us_3547",
       "anime": "Ore to Yuu-nii!",
       "song": "Mismatch March",
@@ -1640,6 +1767,64 @@
         "94792702",
         "UC19b2wLgiw-R2LTd1waSGXQ",
         "112584512"
+      ]
+    },
+    {
+      "id": "us_3553",
+      "anime": "The Cat and the Dragon Season 2",
+      "song": "Mezame",
+      "artist": "KI_EN",
+      "artistDisplay": "KI_EN",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5f32c36518238b10bc47438250a02627f6ff4e25@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mezame",
+        "めざめ"
+      ],
+      "animeCandidates": [
+        "The Cat and the Dragon Season 2",
+        "Neko to Ryuu 2nd Season",
+        "猫と竜 第2期"
+      ],
+      "artistCandidates": [
+        "23398",
+        "KI_EN",
+        "61fVCsjkagnYxQi1aWxDf5",
+        "1773881946",
+        "380142291",
+        "UC9QkUv6zHoOT44uajzXiNPw"
       ]
     },
     {
@@ -2166,172 +2351,6 @@
         "1439039177",
         "52662242",
         "UCz3WrhUL022J3PILUmOTE7Q"
-      ]
-    },
-    {
-      "id": "us_3529",
-      "anime": "Shangri-La Frontier Season 3",
-      "song": "THE WAY OF THE WOLF",
-      "artist": "Porno Graffitti",
-      "artistDisplay": "Porno Graffitti",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/79837d403bbc51896f87da7d041c3abc417ec18c@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "THE WAY OF THE WOLF"
-      ],
-      "animeCandidates": [
-        "Shangri-La Frontier Season 3",
-        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
-        "Shanfro",
-        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season"
-      ],
-      "artistCandidates": [
-        "47",
-        "Porno Graffitti",
-        "ポルノグラフィティ",
-        "5jQa0f5MIMPEK7udL7UpI6",
-        "546978158",
-        "10039830",
-        "UCSp8TEAV3jhZUbpxhzFA-fQ"
-      ]
-    },
-    {
-      "id": "us_3528",
-      "anime": "Shangri-La Frontier Season 3",
-      "song": "Laggy",
-      "artist": "",
-      "artistDisplay": "",
-      "artistDisplayCount": 0,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/79837d403bbc51896f87da7d041c3abc417ec18c@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Laggy"
-      ],
-      "animeCandidates": [
-        "Shangri-La Frontier Season 3",
-        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
-        "Shanfro",
-        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season"
-      ],
-      "artistCandidates": []
-    },
-    {
-      "id": "us_3515",
-      "anime": "Cardfight!! Vanguard Veil Lift",
-      "song": "Believe in my existence",
-      "artist": "RAISE A SUILEN",
-      "artistDisplay": "RAISE A SUILEN",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5b8ae470aa8acfdd9d67f4e1cc431af13c9778d4@2xl.png",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Believe in my existence"
-      ],
-      "animeCandidates": [
-        "Cardfight!! Vanguard Veil Lift",
-        "カードファイト!! ヴァンガード ベールリフト"
-      ],
-      "artistCandidates": [
-        "1205",
-        "RAISE A SUILEN",
-        "6zPsF3A9PvZ4s0NG6z76up",
-        "1444590736",
-        "80876312",
-        "UC6HBeGmc_k9pjjpkbLBrZKA"
       ]
     }
   ],
