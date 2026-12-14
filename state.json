@@ -21384,7 +21384,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -21969,6 +21968,7 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -23405,5 +23405,74 @@
       "UCmUdoXixFr4EffDIQkarfLg"
     ],
     "firstSeen": "2026-12-11T04:20:16.000Z"
+  },
+  "ff07497426987235": {
+    "id": "28509",
+    "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+    "song": "Haru ga Tomori",
+    "artist": "Kenshi Yonezu",
+    "artistDisplay": "Kenshi Yonezu",
+    "artistDisplayCount": 1,
+    "kind": "TS",
+    "kindLabel": "Theme Song",
+    "episodes": [],
+    "spotify": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7",
+    "apple": "https://geo.music.apple.com/album/6843904842?i=6843905102&at=1001l384j&ct=website-the-apothecary-diaries-the-la-ts&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ea7e7e3dc4f42a7218076939f78daa39448eecaf@2xl.jpeg",
+    "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-theme-song",
+    "season": "Fall 2026",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "status",
+      "tags",
+      "other_link_ids",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "Haru ga Tomori",
+      "春が灯り",
+      "When Spring Glows"
+    ],
+    "animeCandidates": [
+      "The Apothecary Diaries: The Late Lady's Treasure",
+      "The Apothecary Diaries Movie",
+      "Kusuriya no Hitorigoto Movie",
+      "劇場版 薬屋のひとりごと",
+      "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+      "劇場版 薬屋のひとりごと 亡妃の秘宝"
+    ],
+    "artistCandidates": [
+      "387",
+      "Kenshi Yonezu",
+      "米津玄師",
+      "1snhtMLeb2DYoMOcVbb8iB",
+      "530814268",
+      "5289039",
+      "UCC_OGcKdYY-aWFvVMFVGbzw"
+    ],
+    "firstSeen": "2026-12-14T08:14:59.000Z"
   }
 }
