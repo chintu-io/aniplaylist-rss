@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 116,
+  "resultCount": 118,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 18,
   "algoliaResponses": 8,
   "hitArrays": 16,
-  "rawHits": 116,
-  "uniqueHits": 116,
-  "normalized": 116,
+  "rawHits": 118,
+  "uniqueHits": 118,
+  "normalized": 118,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 116,
+  "recordThumbnails": 118,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -85,6 +85,133 @@
         "1659320546",
         "221568625",
         "UCBX8q1IAtEBE5-ZGVdS1HbA"
+      ]
+    },
+    {
+      "id": "us_3557",
+      "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+      "song": "Kagami",
+      "artist": "Nowlu",
+      "artistDisplay": "Nowlu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kagami",
+        "鏡"
+      ],
+      "animeCandidates": [
+        "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+        "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
+        "世界最高の暗殺者、異世界貴族に転生する Season2",
+        "The world's best assassin, To reincarnate in a different world aristocrat",
+        "Ansatsu Kizoku Season 2"
+      ],
+      "artistCandidates": [
+        "12154",
+        "Nowlu",
+        "0TAhk9VlgZqLcM4wn5nUpO",
+        "1616530162",
+        "164981917",
+        "UCXletLKBp8lJsi7KpItRMNQ"
+      ]
+    },
+    {
+      "id": "us_3556",
+      "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+      "song": "TWIN FLAMES",
+      "artist": "majiko",
+      "artistDisplay": "majiko & DAOKO",
+      "artistDisplayCount": 2,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "TWIN FLAMES"
+      ],
+      "animeCandidates": [
+        "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+        "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
+        "世界最高の暗殺者、異世界貴族に転生する Season2",
+        "The world's best assassin, To reincarnate in a different world aristocrat",
+        "Ansatsu Kizoku Season 2"
+      ],
+      "artistCandidates": [
+        "982",
+        "majiko",
+        "6HX4Jrnb0WhEv9goeGoh6p",
+        "774888727",
+        "14161535",
+        "UC6ALjq4oiVpv9vmL_Cb4Y7g",
+        "273",
+        "DAOKO",
+        "5Qeyh2XKoITt1mlEVtzazC",
+        "547853144",
+        "5344401",
+        "283473471",
+        "333628081",
+        "UCN6CRLFQD6VmYzSE2zsIjyw"
       ]
     },
     {
@@ -205,122 +332,6 @@
         "salasa",
         "さらさ"
       ]
-    },
-    {
-      "id": "us_3552",
-      "anime": "Detective Conan",
-      "song": "Luv never die",
-      "artist": "BREAKERZ",
-      "artistDisplay": "BREAKERZ",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/41ee9bf2fcdf136b6149ec76273bc113e5779721@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Luv never die"
-      ],
-      "animeCandidates": [
-        "Detective Conan",
-        "Case Closed",
-        "名探偵コナン",
-        "Meitantei Conan"
-      ],
-      "artistCandidates": [
-        "2611",
-        "BREAKERZ",
-        "1U1oKFcjwl8Tb3b3APG9lE",
-        "256247751",
-        "UCAXZoeoNIkTq7fhyqgxd_Vg"
-      ]
-    },
-    {
-      "id": "us_3553",
-      "anime": "The Cat and the Dragon Season 2",
-      "song": "Mezame",
-      "artist": "KI_EN",
-      "artistDisplay": "KI_EN",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5f32c36518238b10bc47438250a02627f6ff4e25@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Mezame",
-        "めざめ"
-      ],
-      "animeCandidates": [
-        "The Cat and the Dragon Season 2",
-        "Neko to Ryuu 2nd Season",
-        "猫と竜 第2期"
-      ],
-      "artistCandidates": [
-        "23398",
-        "KI_EN",
-        "61fVCsjkagnYxQi1aWxDf5",
-        "1773881946",
-        "380142291",
-        "UC9QkUv6zHoOT44uajzXiNPw"
-      ]
     }
   ],
   "errors": [],
@@ -334,6 +345,26 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg"
+    },
+    {
+      "id": "us_3557",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L5C5;t=_009G00bcp0OY.A$iR50L",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
+    },
+    {
+      "id": "us_3556",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L5C5;t=_009G00bcp0OY.A$iR50L",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
     },
     {
       "id": "us_3555",
@@ -376,16 +407,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/5f32c36518238b10bc47438250a02627f6ff4e25@2xl.jpg"
     },
     {
-      "id": "us_3551",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LBMGL#0N00~8X19Z-NOZ4oERI[Ej",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec@2xl.jpg"
-    },
-    {
       "id": "us_3550",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec.jpg",
@@ -426,34 +447,24 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/189f7afb43a56d5370732898f88feb9886e9607c@2xl.jpg"
     },
     {
-      "id": "27297",
+      "id": "us_3551",
       "thumbnailType": "string",
-      "thumbnail": "thumbnails/829dbb34b66a8943b4f34b42d81dfe2afc164088.jpg",
+      "thumbnail": "thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec.jpg",
       "thumbnailHashType": "string",
-      "thumbnail_hash": "LNI63wb;lu$~-#IUI[xp%InoIWrw",
+      "thumbnail_hash": "LBMGL#0N00~8X19Z-NOZ4oERI[Ej",
       "blurImageType": "number",
       "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/829dbb34b66a8943b4f34b42d81dfe2afc164088@2xl.jpg"
-    },
-    {
-      "id": "us_3546",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/42678935aad6696152469309b19210c2ef9f8f04.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L4AcA0tQ00RQ*Jbb9ZNG00ae~Bs:",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/42678935aad6696152469309b19210c2ef9f8f04@2xl.jpg"
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec@2xl.jpg"
     }
   ],
-  "expectedHits": 116,
+  "expectedHits": 118,
   "expectedPages": 8,
   "receivedPages": 8,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 116,
+      "nbHits": 118,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -461,7 +472,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -469,7 +480,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 116,
+      "nbHits": 118,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -477,7 +488,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -485,7 +496,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 116,
+      "nbHits": 118,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -493,7 +504,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -501,7 +512,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 116,
+      "nbHits": 118,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -509,7 +520,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -517,7 +528,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 116,
+      "nbHits": 118,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -525,7 +536,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -533,7 +544,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 116,
+      "nbHits": 118,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -541,7 +552,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -549,7 +560,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 116,
+      "nbHits": 118,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -557,7 +568,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -565,15 +576,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 116,
+      "nbHits": 118,
       "hitsPerPage": 16,
       "nbPages": 8,
-      "count": 4
+      "count": 6
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -647,6 +658,133 @@
       "animethemesVideo": null
     },
     {
+      "id": "us_3557",
+      "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+      "song": "Kagami",
+      "artist": "Nowlu",
+      "artistDisplay": "Nowlu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kagami",
+        "鏡"
+      ],
+      "animeCandidates": [
+        "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+        "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
+        "世界最高の暗殺者、異世界貴族に転生する Season2",
+        "The world's best assassin, To reincarnate in a different world aristocrat",
+        "Ansatsu Kizoku Season 2"
+      ],
+      "artistCandidates": [
+        "12154",
+        "Nowlu",
+        "0TAhk9VlgZqLcM4wn5nUpO",
+        "1616530162",
+        "164981917",
+        "UCXletLKBp8lJsi7KpItRMNQ"
+      ]
+    },
+    {
+      "id": "us_3556",
+      "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+      "song": "TWIN FLAMES",
+      "artist": "majiko",
+      "artistDisplay": "majiko & DAOKO",
+      "artistDisplayCount": 2,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "TWIN FLAMES"
+      ],
+      "animeCandidates": [
+        "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+        "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
+        "世界最高の暗殺者、異世界貴族に転生する Season2",
+        "The world's best assassin, To reincarnate in a different world aristocrat",
+        "Ansatsu Kizoku Season 2"
+      ],
+      "artistCandidates": [
+        "982",
+        "majiko",
+        "6HX4Jrnb0WhEv9goeGoh6p",
+        "774888727",
+        "14161535",
+        "UC6ALjq4oiVpv9vmL_Cb4Y7g",
+        "273",
+        "DAOKO",
+        "5Qeyh2XKoITt1mlEVtzazC",
+        "547853144",
+        "5344401",
+        "283473471",
+        "333628081",
+        "UCN6CRLFQD6VmYzSE2zsIjyw"
+      ]
+    },
+    {
       "id": "us_3555",
       "anime": "Isshiki-san wa Koi wo Shiritai.",
       "song": "Koi no DING♡DONG",
@@ -879,63 +1017,6 @@
         "1773881946",
         "380142291",
         "UC9QkUv6zHoOT44uajzXiNPw"
-      ]
-    },
-    {
-      "id": "us_3551",
-      "anime": "Arcanadea",
-      "song": "Ai Muchi",
-      "artist": "SILENT SIREN",
-      "artistDisplay": "SILENT SIREN",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ai Muchi",
-        "アイムチ"
-      ],
-      "animeCandidates": [
-        "Arcanadea",
-        "アルカナディア"
-      ],
-      "artistCandidates": [
-        "603",
-        "SILENT SIREN",
-        "11FVEsg4m3QWzNfaK7vykQ",
-        "1205768846",
-        "12031388",
-        "UCfocsGKEYRlvZaDiPs8alJQ"
       ]
     },
     {
@@ -1174,6 +1255,63 @@
         "2DCpkbmYB8FVjI0n15MdSR",
         "5fuEw5UqrTkW8hVAbBClv2",
         "6490211"
+      ]
+    },
+    {
+      "id": "us_3551",
+      "anime": "Arcanadea",
+      "song": "Ai Muchi",
+      "artist": "SILENT SIREN",
+      "artistDisplay": "SILENT SIREN",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Ai Muchi",
+        "アイムチ"
+      ],
+      "animeCandidates": [
+        "Arcanadea",
+        "アルカナディア"
+      ],
+      "artistCandidates": [
+        "603",
+        "SILENT SIREN",
+        "11FVEsg4m3QWzNfaK7vykQ",
+        "1205768846",
+        "12031388",
+        "UCfocsGKEYRlvZaDiPs8alJQ"
       ]
     },
     {
@@ -1476,6 +1614,68 @@
       ]
     },
     {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "artist": "Hitsujibungaku",
+      "artistDisplay": "Hitsujibungaku",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
+      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Sugar"
+      ],
+      "animeCandidates": [
+        "ghost / Yoru no Hate",
+        "ghost／夜の果て",
+        "Ghost: Yoru no Hate"
+      ],
+      "artistCandidates": [
+        "7233",
+        "Hitsujibungaku",
+        "羊文学",
+        "6S8w5rLsEwjN21jQeRES0n",
+        "1281384242",
+        "13290779",
+        "UCnZK-AT0Yrx8uXcFRqUy87g"
+      ]
+    },
+    {
       "id": "27894",
       "anime": "Inherit the Winds",
       "song": "Jinsuke no Theme",
@@ -1527,7 +1727,8 @@
       "animeCandidates": [
         "Inherit the Winds",
         "Kaze wo Tsugumono",
-        "風を継ぐもの"
+        "風を継ぐもの",
+        "Kazetsugu"
       ],
       "artistCandidates": [
         "1277",
@@ -1592,7 +1793,8 @@
       "animeCandidates": [
         "Inherit the Winds",
         "Kaze wo Tsugumono",
-        "風を継ぐもの"
+        "風を継ぐもの",
+        "Kazetsugu"
       ],
       "artistCandidates": [
         "1277",
@@ -1655,7 +1857,8 @@
       "animeCandidates": [
         "Inherit the Winds",
         "Kaze wo Tsugumono",
-        "風を継ぐもの"
+        "風を継ぐもの",
+        "Kazetsugu"
       ],
       "artistCandidates": [
         "7233",
@@ -1673,68 +1876,6 @@
         "UCLIFRNQRDAaD5H4REYsRdmA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "artist": "Hitsujibungaku",
-      "artistDisplay": "Hitsujibungaku",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
-      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sugar"
-      ],
-      "animeCandidates": [
-        "ghost / Yoru no Hate",
-        "ghost／夜の果て",
-        "Ghost: Yoru no Hate"
-      ],
-      "artistCandidates": [
-        "7233",
-        "Hitsujibungaku",
-        "羊文学",
-        "6S8w5rLsEwjN21jQeRES0n",
-        "1281384242",
-        "13290779",
-        "UCnZK-AT0Yrx8uXcFRqUy87g"
-      ]
     },
     {
       "id": "us_3541",
@@ -2275,116 +2416,6 @@
         "Mai Chihara (CV: Sayumi Suzushiro)",
         "地原 舞(CV.鈴代紗弓)"
       ]
-    },
-    {
-      "id": "us_3529",
-      "anime": "Shangri-La Frontier Season 3",
-      "song": "THE WAY OF THE WOLF",
-      "artist": "Porno Graffitti",
-      "artistDisplay": "Porno Graffitti",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/79837d403bbc51896f87da7d041c3abc417ec18c@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "THE WAY OF THE WOLF"
-      ],
-      "animeCandidates": [
-        "Shangri-La Frontier Season 3",
-        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
-        "Shanfro",
-        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season"
-      ],
-      "artistCandidates": [
-        "47",
-        "Porno Graffitti",
-        "ポルノグラフィティ",
-        "5jQa0f5MIMPEK7udL7UpI6",
-        "546978158",
-        "10039830",
-        "UCSp8TEAV3jhZUbpxhzFA-fQ"
-      ]
-    },
-    {
-      "id": "us_3528",
-      "anime": "Shangri-La Frontier Season 3",
-      "song": "Laggy",
-      "artist": "",
-      "artistDisplay": "",
-      "artistDisplayCount": 0,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/79837d403bbc51896f87da7d041c3abc417ec18c@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Laggy"
-      ],
-      "animeCandidates": [
-        "Shangri-La Frontier Season 3",
-        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-        "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
-        "Shanfro",
-        "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season"
-      ],
-      "artistCandidates": []
     }
   ],
   "sourceMetadataSamples": [],
@@ -2402,6 +2433,13 @@
       "song": "Breed",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/the-guy-she-was-interested-in-wasnt-a-guy-at-all-opening"
+    },
+    {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "kind": "IN",
+      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar"
     },
     {
       "id": "27894",
@@ -2423,13 +2461,6 @@
       "song": "Namida no Kawa",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-ending"
-    },
-    {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "kind": "IN",
-      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar"
     }
   ],
   "usableSamples": [
@@ -2563,6 +2594,68 @@
       "animethemesVideo": null
     },
     {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "artist": "Hitsujibungaku",
+      "artistDisplay": "Hitsujibungaku",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
+      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Sugar"
+      ],
+      "animeCandidates": [
+        "ghost / Yoru no Hate",
+        "ghost／夜の果て",
+        "Ghost: Yoru no Hate"
+      ],
+      "artistCandidates": [
+        "7233",
+        "Hitsujibungaku",
+        "羊文学",
+        "6S8w5rLsEwjN21jQeRES0n",
+        "1281384242",
+        "13290779",
+        "UCnZK-AT0Yrx8uXcFRqUy87g"
+      ]
+    },
+    {
       "id": "27894",
       "anime": "Inherit the Winds",
       "song": "Jinsuke no Theme",
@@ -2614,7 +2707,8 @@
       "animeCandidates": [
         "Inherit the Winds",
         "Kaze wo Tsugumono",
-        "風を継ぐもの"
+        "風を継ぐもの",
+        "Kazetsugu"
       ],
       "artistCandidates": [
         "1277",
@@ -2679,7 +2773,8 @@
       "animeCandidates": [
         "Inherit the Winds",
         "Kaze wo Tsugumono",
-        "風を継ぐもの"
+        "風を継ぐもの",
+        "Kazetsugu"
       ],
       "artistCandidates": [
         "1277",
@@ -2742,7 +2837,8 @@
       "animeCandidates": [
         "Inherit the Winds",
         "Kaze wo Tsugumono",
-        "風を継ぐもの"
+        "風を継ぐもの",
+        "Kazetsugu"
       ],
       "artistCandidates": [
         "7233",
@@ -2760,68 +2856,6 @@
         "UCLIFRNQRDAaD5H4REYsRdmA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "artist": "Hitsujibungaku",
-      "artistDisplay": "Hitsujibungaku",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
-      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sugar"
-      ],
-      "animeCandidates": [
-        "ghost / Yoru no Hate",
-        "ghost／夜の果て",
-        "Ghost: Yoru no Hate"
-      ],
-      "artistCandidates": [
-        "7233",
-        "Hitsujibungaku",
-        "羊文学",
-        "6S8w5rLsEwjN21jQeRES0n",
-        "1281384242",
-        "13290779",
-        "UCnZK-AT0Yrx8uXcFRqUy87g"
-      ]
     }
   ],
   "platformSamples": [
@@ -2840,6 +2874,14 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/5mJGLBNJM0GULqAoL5mb9C",
       "apple": "https://music.apple.com/us/album/1586410660?i=1586410664&at=1001l384j&ct=website-the-guy-she-was-interested-in-op&app=music"
+    },
+    {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "kind": "IN",
+      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
+      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music"
     },
     {
       "id": "27894",
@@ -2864,14 +2906,6 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/7nTfLzbYOOti4DFHD0s7bG",
       "apple": "https://geo.music.apple.com/album/6816009943?i=6816009946&at=1001l384j&ct=website-inherit-the-winds-ed&app=music"
-    },
-    {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "kind": "IN",
-      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
-      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music"
     }
   ]
 }

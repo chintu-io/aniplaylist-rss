@@ -15114,7 +15114,8 @@
     "animeCandidates": [
       "Inherit the Winds",
       "Kaze wo Tsugumono",
-      "風を継ぐもの"
+      "風を継ぐもの",
+      "Kazetsugu"
     ],
     "artistCandidates": [
       "1277",
@@ -15506,7 +15507,8 @@
     "animeCandidates": [
       "Inherit the Winds",
       "Kaze wo Tsugumono",
-      "風を継ぐもの"
+      "風を継ぐもの",
+      "Kazetsugu"
     ],
     "artistCandidates": [
       "7233",
@@ -21591,7 +21593,8 @@
     "animeCandidates": [
       "Inherit the Winds",
       "Kaze wo Tsugumono",
-      "風を継ぐもの"
+      "風を継ぐもの",
+      "Kazetsugu"
     ],
     "artistCandidates": [
       "1277",
@@ -22034,6 +22037,7 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
       "other_link_ids",
       "unreleased",

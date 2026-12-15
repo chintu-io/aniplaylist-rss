@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 266,
+  "resultCount": 267,
   "animeThemesChecked": 162,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 36,
   "algoliaResponses": 17,
   "hitArrays": 34,
-  "rawHits": 266,
-  "uniqueHits": 266,
-  "normalized": 266,
+  "rawHits": 267,
+  "uniqueHits": 267,
+  "normalized": 267,
   "withSpotify": 234,
   "withApple": 236,
   "withDetailUrl": 237,
   "resolvedSpotify": 234,
-  "recordThumbnails": 266,
+  "recordThumbnails": 267,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -420,6 +420,16 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/62f935a021ce799e1890dd2bacab33a446e03999@2xl.jpeg"
     },
     {
+      "id": "us_3558",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LKLqnb~V9ZsC~qRjjZoe?vadoebc",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg"
+    },
+    {
       "id": "28074",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0.jpeg",
@@ -468,26 +478,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
-    },
-    {
-      "id": "27992",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/707fd0db5aeec803c5e71530f37d074ce87b58cb.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LLDcdT~DwJ-i_Ms=M|t3R+R*SwRS",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/707fd0db5aeec803c5e71530f37d074ce87b58cb@2xl.jpg"
     }
   ],
-  "expectedHits": 266,
+  "expectedHits": 267,
   "expectedPages": 17,
   "receivedPages": 17,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -495,7 +495,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -503,7 +503,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -511,7 +511,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -519,7 +519,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -527,7 +527,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -535,7 +535,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -543,7 +543,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -551,7 +551,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -559,7 +559,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -567,7 +567,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -575,7 +575,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -583,7 +583,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -591,7 +591,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -599,7 +599,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -607,7 +607,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -615,7 +615,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -623,7 +623,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -631,7 +631,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -639,7 +639,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -647,7 +647,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -655,7 +655,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -663,7 +663,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -671,7 +671,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -679,7 +679,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -687,7 +687,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -695,7 +695,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -703,7 +703,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -711,7 +711,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -719,7 +719,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -727,7 +727,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -735,7 +735,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -743,15 +743,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
-      "count": 10
+      "count": 11
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28879,
+      "nbHits": 28884,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -1161,6 +1161,54 @@
         "UCssoAGLly9DaABecIZoht_g"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "us_3558",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Original Soundtrack",
+      "artist": "",
+      "artistDisplay": "",
+      "artistDisplayCount": 0,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
+      ],
+      "artistCandidates": []
     },
     {
       "id": "28074",
@@ -1606,69 +1654,6 @@
         "UCNrMzBJs0ZNlRApq80pqrbA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28466",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Original Soundtrack",
-      "artist": "SUGIZO",
-      "artistDisplay": "SUGIZO",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/6uSvnruUElS40viQUBt9fA",
-      "apple": "https://geo.music.apple.com/album/6837173251?at=1001l384j&ct=website-dark-machine-the-animation-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8df7d91864824ba3cc9027594966e978b87fab7c@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "DARK MACHINE THE ANIMATION Original Soundtrack"
-      ],
-      "animeCandidates": [
-        "DARK MACHINE: The Animation",
-        "DARK MACHINE -The Animation-",
-        "DARK MACHINE THE ANIMATION"
-      ],
-      "artistCandidates": [
-        "1464",
-        "SUGIZO",
-        "6crEqOlFP6no2flmuas6P7",
-        "74487022",
-        "293719821",
-        "UCqpPLxBLL5-fZGISDF-Retw"
-      ]
     },
     {
       "id": "28045",
@@ -3359,13 +3344,6 @@
       "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-opening"
     },
     {
-      "id": "28466",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-original-soundtrack"
-    },
-    {
       "id": "28045",
       "anime": "Firefly Wedding",
       "song": "Period",
@@ -3476,6 +3454,13 @@
       "song": "Triangle",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1"
+    },
+    {
+      "id": "28154",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Leaving the City",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10"
     }
   ],
   "usableSamples": [
@@ -4327,69 +4312,6 @@
         "UCNrMzBJs0ZNlRApq80pqrbA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28466",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Original Soundtrack",
-      "artist": "SUGIZO",
-      "artistDisplay": "SUGIZO",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/6uSvnruUElS40viQUBt9fA",
-      "apple": "https://geo.music.apple.com/album/6837173251?at=1001l384j&ct=website-dark-machine-the-animation-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8df7d91864824ba3cc9027594966e978b87fab7c@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/dark-machine-the-animation-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "DARK MACHINE THE ANIMATION Original Soundtrack"
-      ],
-      "animeCandidates": [
-        "DARK MACHINE: The Animation",
-        "DARK MACHINE -The Animation-",
-        "DARK MACHINE THE ANIMATION"
-      ],
-      "artistCandidates": [
-        "1464",
-        "SUGIZO",
-        "6crEqOlFP6no2flmuas6P7",
-        "74487022",
-        "293719821",
-        "UCqpPLxBLL5-fZGISDF-Retw"
-      ]
     },
     {
       "id": "28045",
@@ -5459,6 +5381,71 @@
         "UC-cXutYzvqARF5wNKx1KCNA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28154",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Leaving the City",
+      "artist": "Tsuneo Imahori",
+      "artistDisplay": "Tsuneo Imahori",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "10"
+      ],
+      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
+      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Leaving the City"
+      ],
+      "animeCandidates": [
+        "Cyberpunk: Edgerunners 2",
+        "サイバーパンク エッジランナーズ2",
+        "Cyberpunk Edgerunners 2"
+      ],
+      "artistCandidates": [
+        "1837",
+        "Tsuneo Imahori",
+        "今堀恒雄",
+        "5pfYZjQ34Czl0aQcWxQSmp",
+        "370520870",
+        "11976226",
+        "UC7RtDBi02SYEqSUKn2Qf3Uw"
+      ],
+      "animethemesVideo": null
     }
   ],
   "platformSamples": [
@@ -5565,14 +5552,6 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/5olE0a1gwfOdU8umbRgPSo",
       "apple": "https://geo.music.apple.com/album/6813318544?i=6813320397&at=1001l384j&ct=website-blue-box-season-2-op&app=music"
-    },
-    {
-      "id": "28466",
-      "anime": "DARK MACHINE: The Animation",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/6uSvnruUElS40viQUBt9fA",
-      "apple": "https://geo.music.apple.com/album/6837173251?at=1001l384j&ct=website-dark-machine-the-animation-ost&app=music"
     },
     {
       "id": "28045",
@@ -5701,6 +5680,14 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
       "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music"
+    },
+    {
+      "id": "28154",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Leaving the City",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
+      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music"
     }
   ]
 }
