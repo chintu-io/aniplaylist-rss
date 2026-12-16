@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 118,
+  "resultCount": 120,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
-  "jsonResponses": 18,
+  "jsonResponses": 19,
   "algoliaResponses": 8,
   "hitArrays": 16,
-  "rawHits": 118,
-  "uniqueHits": 118,
-  "normalized": 118,
+  "rawHits": 120,
+  "uniqueHits": 120,
+  "normalized": 120,
   "withSpotify": 6,
   "withApple": 6,
   "withDetailUrl": 6,
   "resolvedSpotify": 6,
-  "recordThumbnails": 118,
+  "recordThumbnails": 120,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -85,6 +85,118 @@
         "1659320546",
         "221568625",
         "UCBX8q1IAtEBE5-ZGVdS1HbA"
+      ]
+    },
+    {
+      "id": "us_3560",
+      "anime": "Crowned in a Hundred Days",
+      "song": "Re:Faith",
+      "artist": "Namidairo no Keshigomu",
+      "artistDisplay": "Namidairo no Keshigomu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Re:Faith"
+      ],
+      "animeCandidates": [
+        "Crowned in a Hundred Days",
+        "Bai Ri Cheng Wang",
+        "百日成王",
+        "俺が100日で王になる"
+      ],
+      "artistCandidates": [
+        "26141",
+        "Namidairo no Keshigomu",
+        "なみだ色の消しごむ"
+      ]
+    },
+    {
+      "id": "us_3559",
+      "anime": "Crowned in a Hundred Days",
+      "song": "See no de Jump",
+      "artist": "LIGHTSUM",
+      "artistDisplay": "LIGHTSUM",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "See no de Jump",
+        "せーのでジャンプ"
+      ],
+      "animeCandidates": [
+        "Crowned in a Hundred Days",
+        "Bai Ri Cheng Wang",
+        "百日成王",
+        "俺が100日で王になる"
+      ],
+      "artistCandidates": [
+        "26140",
+        "LIGHTSUM"
       ]
     },
     {
@@ -213,125 +325,6 @@
         "333628081",
         "UCN6CRLFQD6VmYzSE2zsIjyw"
       ]
-    },
-    {
-      "id": "us_3555",
-      "anime": "Isshiki-san wa Koi wo Shiritai.",
-      "song": "Koi no DING♡DONG",
-      "artist": "Asaka",
-      "artistDisplay": "Asaka",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5d107bfaf5d530ddc4c4db64ba42d1cd3bd7e095@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Koi no DING♡DONG",
-        "恋の DING♡DONG",
-        "Koi no DING DONG"
-      ],
-      "animeCandidates": [
-        "Isshiki-san wa Koi wo Shiritai.",
-        "Koutetsu no Rinna wa XX Saretai",
-        "Fullmetal Rinna Wants to XX",
-        "一式さんは恋を知りたい。"
-      ],
-      "artistCandidates": [
-        "397",
-        "Asaka",
-        "亜咲花",
-        "0QwTvn35AQMMELpKDU176h",
-        "1qjr2o9Ryf2Q8nez4Yb4N1",
-        "6salj1HNtQW4jfRxuiaPmK",
-        "1154905403",
-        "8627906",
-        "13887037",
-        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
-      ]
-    },
-    {
-      "id": "us_3554",
-      "anime": "Matsurika Kanriden",
-      "song": "Akirame no Warui Hoshi",
-      "artist": "salasa",
-      "artistDisplay": "salasa",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7324b1f568a61d36245978abe52e120796a20bd5@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Akirame no Warui Hoshi",
-        "諦めの悪い星"
-      ],
-      "animeCandidates": [
-        "Matsurika Kanriden",
-        "The Legend of Bureaucrat Matsurika",
-        "茉莉花官吏伝"
-      ],
-      "artistCandidates": [
-        "26086",
-        "salasa",
-        "さらさ"
-      ]
     }
   ],
   "errors": [],
@@ -345,6 +338,26 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg"
+    },
+    {
+      "id": "us_3560",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LICY@M80mP+FBUxBNKe-xLsq-qT1",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg"
+    },
+    {
+      "id": "us_3559",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LICY@M80mP+FBUxBNKe-xLsq-qT1",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg"
     },
     {
       "id": "us_3557",
@@ -435,36 +448,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/189f7afb43a56d5370732898f88feb9886e9607c@2xl.jpg"
-    },
-    {
-      "id": "us_3547",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/189f7afb43a56d5370732898f88feb9886e9607c.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LUNcymkU_M-pFzjF$Lt7?vWsM{IU",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/189f7afb43a56d5370732898f88feb9886e9607c@2xl.jpg"
-    },
-    {
-      "id": "us_3551",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LBMGL#0N00~8X19Z-NOZ4oERI[Ej",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec@2xl.jpg"
     }
   ],
-  "expectedHits": 118,
+  "expectedHits": 120,
   "expectedPages": 8,
   "receivedPages": 8,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 118,
+      "nbHits": 120,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -472,7 +465,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -480,7 +473,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 118,
+      "nbHits": 120,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -488,7 +481,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -496,7 +489,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 118,
+      "nbHits": 120,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -504,7 +497,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -512,7 +505,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 118,
+      "nbHits": 120,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -520,7 +513,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -528,7 +521,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 118,
+      "nbHits": 120,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -536,7 +529,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -544,7 +537,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 118,
+      "nbHits": 120,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -552,7 +545,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -560,7 +553,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 118,
+      "nbHits": 120,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -568,7 +561,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -576,15 +569,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 118,
+      "nbHits": 120,
       "hitsPerPage": 16,
       "nbPages": 8,
-      "count": 6
+      "count": 8
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -656,6 +649,118 @@
         "UCBX8q1IAtEBE5-ZGVdS1HbA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "us_3560",
+      "anime": "Crowned in a Hundred Days",
+      "song": "Re:Faith",
+      "artist": "Namidairo no Keshigomu",
+      "artistDisplay": "Namidairo no Keshigomu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Re:Faith"
+      ],
+      "animeCandidates": [
+        "Crowned in a Hundred Days",
+        "Bai Ri Cheng Wang",
+        "百日成王",
+        "俺が100日で王になる"
+      ],
+      "artistCandidates": [
+        "26141",
+        "Namidairo no Keshigomu",
+        "なみだ色の消しごむ"
+      ]
+    },
+    {
+      "id": "us_3559",
+      "anime": "Crowned in a Hundred Days",
+      "song": "See no de Jump",
+      "artist": "LIGHTSUM",
+      "artistDisplay": "LIGHTSUM",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "See no de Jump",
+        "せーのでジャンプ"
+      ],
+      "animeCandidates": [
+        "Crowned in a Hundred Days",
+        "Bai Ri Cheng Wang",
+        "百日成王",
+        "俺が100日で王になる"
+      ],
+      "artistCandidates": [
+        "26140",
+        "LIGHTSUM"
+      ]
     },
     {
       "id": "us_3557",
@@ -2297,124 +2402,6 @@
         "1160521716",
         "49469512",
         "UCknW0jP_BkALWACMQ44cJ1A"
-      ]
-    },
-    {
-      "id": "us_3531",
-      "anime": "Are You a Landmine, Chihara-san?",
-      "song": "Mikansei na Heart",
-      "artist": "Sou",
-      "artistDisplay": "Sou",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Mikansei na Heart",
-        "未完成なハート"
-      ],
-      "animeCandidates": [
-        "Are You a Landmine, Chihara-san?",
-        "Are You a Jirai Girl, Chihara-san?",
-        "Jirai nan desu ka? Chihara-san",
-        "That Girl Is Cute... But Dangerous?",
-        "地雷なんですか? 地原さん"
-      ],
-      "artistCandidates": [
-        "2694",
-        "Sou",
-        "04ZUR9nJSI7nr1ZrHKLGJ8",
-        "1411296734",
-        "1313592",
-        "215721805",
-        "UCsy-WAGWKgaPSDGoPBhgSsw"
-      ]
-    },
-    {
-      "id": "us_3532",
-      "anime": "Are You a Landmine, Chihara-san?",
-      "song": "Aimai Mine",
-      "artist": "Mai Chihara (CV: Sayumi Suzushiro)",
-      "artistDisplay": "Mai Chihara (CV: Sayumi Suzushiro)",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/516a6bd56b54b57f1336cf7102941f0c69346f06@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Aimai Mine",
-        "曖昧マイン"
-      ],
-      "animeCandidates": [
-        "Are You a Landmine, Chihara-san?",
-        "Are You a Jirai Girl, Chihara-san?",
-        "Jirai nan desu ka? Chihara-san",
-        "That Girl Is Cute... But Dangerous?",
-        "地雷なんですか? 地原さん"
-      ],
-      "artistCandidates": [
-        "26062",
-        "Mai Chihara (CV: Sayumi Suzushiro)",
-        "地原 舞(CV.鈴代紗弓)"
       ]
     }
   ],

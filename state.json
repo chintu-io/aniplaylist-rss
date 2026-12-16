@@ -8281,7 +8281,7 @@
     "song": "Koe",
     "artist": "yutori",
     "kind": "ED",
-    "spotify": "https://open.spotify.com/track/38cU4PG2LQD6Qz1UbpnTpl",
+    "spotify": "https://open.spotify.com/track/4CUWoGUKLOmIEDWEMSaeMu",
     "detailUrl": "https://aniplaylist.com/play/the-vermilion-mask-ending",
     "rawKeys": [
       "id",
@@ -8332,7 +8332,7 @@
     "artistDisplay": "yutori",
     "artistDisplayCount": 1,
     "kindLabel": "Ending",
-    "apple": "https://geo.music.apple.com/album/6816049062?i=6816049064&at=1001l384j&ct=website-the-vermilion-mask-ed&app=music",
+    "apple": "https://geo.music.apple.com/album/6840860061?i=6840860063&at=1001l384j&ct=website-the-vermilion-mask-ed&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9779d96388ce7537330f69976bb8b537b55f69e5@2xl.jpg",
     "animethemesVideo": null,
     "episodes": []
@@ -23303,7 +23303,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "tags",
       "other_link_ids",
       "unreleased",

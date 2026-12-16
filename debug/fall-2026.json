@@ -91,146 +91,6 @@
       ]
     },
     {
-      "id": "28468",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Original Soundtrack",
-      "artist": "Satoru Kousaki",
-      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
-      "artistDisplayCount": 3,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
-      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
-        "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries: The Late Lady's Treasure",
-        "The Apothecary Diaries Movie",
-        "Kusuriya no Hitorigoto Movie",
-        "劇場版 薬屋のひとりごと",
-        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
-        "劇場版 薬屋のひとりごと 亡妃の秘宝"
-      ],
-      "artistCandidates": [
-        "1137",
-        "Satoru Kousaki",
-        "神前暁",
-        "Satoru Kosaki",
-        "神前 暁",
-        "1IdRNuzZylVdtc9oA3wZTk",
-        "404614477",
-        "4663546",
-        "UCOeB9aeHgBVo6Tdpv3My_3w",
-        "725",
-        "Kevin Penkin",
-        "ケビン・ペンキン",
-        "4S33gEeiCjwfD1FJKfMT3Y",
-        "1113369160",
-        "10563699",
-        "UCmUdoXixFr4EffDIQkarfLg"
-      ]
-    },
-    {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "artist": "Asaka",
-      "artistDisplay": "Asaka",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "GO! GO! RAILWAY!!"
-      ],
-      "animeCandidates": [
-        "Tetsuryou! Meet with Tetsudou Musume",
-        "Tetsuryo! Meet with Railroad Girls",
-        "てつりょー！meet with 鉄道むすめ"
-      ],
-      "artistCandidates": [
-        "397",
-        "Asaka",
-        "亜咲花",
-        "0QwTvn35AQMMELpKDU176h",
-        "1154905403",
-        "13887037",
-        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
-      ]
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -355,6 +215,135 @@
         "164981917",
         "UCXletLKBp8lJsi7KpItRMNQ"
       ]
+    },
+    {
+      "id": "28318",
+      "anime": "Tetsuryou! Meet with Tetsudou Musume",
+      "song": "GO! GO! RAILWAY!!",
+      "artist": "Asaka",
+      "artistDisplay": "Asaka",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
+      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "GO! GO! RAILWAY!!"
+      ],
+      "animeCandidates": [
+        "Tetsuryou! Meet with Tetsudou Musume",
+        "Tetsuryo! Meet with Railroad Girls",
+        "てつりょー！meet with 鉄道むすめ"
+      ],
+      "artistCandidates": [
+        "397",
+        "Asaka",
+        "亜咲花",
+        "0QwTvn35AQMMELpKDU176h",
+        "1154905403",
+        "13887037",
+        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
+      ]
+    },
+    {
+      "id": "27821",
+      "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+      "song": "SPIN",
+      "artist": "Kroi",
+      "artistDisplay": "Kroi",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/4ZXGrwziSkZg7vu9MojiYn",
+      "apple": "https://music.apple.com/nz/album/6810484114?i=6810484116&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/62f935a021ce799e1890dd2bacab33a446e03999@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "products",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "SPIN"
+      ],
+      "animeCandidates": [
+        "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+        "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd - 3rd STAGE",
+        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd - 3rd STAGE",
+        "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+        "SBR",
+        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE"
+      ],
+      "artistCandidates": [
+        "14747",
+        "Kroi",
+        "4S8J8Nct8lHsbzAeNJXcJa",
+        "1439157589",
+        "52711252",
+        "UCssoAGLly9DaABecIZoht_g"
+      ]
     }
   ],
   "errors": [],
@@ -368,26 +357,6 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/ea7e7e3dc4f42a7218076939f78daa39448eecaf@2xl.jpeg"
-    },
-    {
-      "id": "28468",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LsL|fE~nxuRP%1RkbYxtxaRQaMs:",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg"
-    },
-    {
-      "id": "28318",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LBMj?u.S00kDcu~X-plB00n2u5tl",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg"
     },
     {
       "id": "28085",
@@ -408,6 +377,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
+    },
+    {
+      "id": "28318",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LBMj?u.S00kDcu~X-plB00n2u5tl",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg"
     },
     {
       "id": "27821",
@@ -438,6 +417,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
+    },
+    {
+      "id": "28468",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LsL|fE~nxuRP%1RkbYxtxaRQaMs:",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg"
     },
     {
       "id": "27900",
@@ -495,7 +484,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -511,7 +500,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -527,7 +516,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -543,7 +532,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -559,7 +548,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -575,7 +564,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -591,7 +580,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -607,7 +596,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -623,7 +612,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -639,7 +628,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -655,7 +644,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -671,7 +660,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -687,7 +676,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -703,7 +692,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -719,7 +708,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -735,7 +724,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -751,7 +740,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28884,
+      "nbHits": 28891,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -827,147 +816,6 @@
       ]
     },
     {
-      "id": "28468",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Original Soundtrack",
-      "artist": "Satoru Kousaki",
-      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
-      "artistDisplayCount": 3,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
-      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
-        "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries: The Late Lady's Treasure",
-        "The Apothecary Diaries Movie",
-        "Kusuriya no Hitorigoto Movie",
-        "劇場版 薬屋のひとりごと",
-        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
-        "劇場版 薬屋のひとりごと 亡妃の秘宝"
-      ],
-      "artistCandidates": [
-        "1137",
-        "Satoru Kousaki",
-        "神前暁",
-        "Satoru Kosaki",
-        "神前 暁",
-        "1IdRNuzZylVdtc9oA3wZTk",
-        "404614477",
-        "4663546",
-        "UCOeB9aeHgBVo6Tdpv3My_3w",
-        "725",
-        "Kevin Penkin",
-        "ケビン・ペンキン",
-        "4S33gEeiCjwfD1FJKfMT3Y",
-        "1113369160",
-        "10563699",
-        "UCmUdoXixFr4EffDIQkarfLg"
-      ]
-    },
-    {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "artist": "Asaka",
-      "artistDisplay": "Asaka",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "GO! GO! RAILWAY!!"
-      ],
-      "animeCandidates": [
-        "Tetsuryou! Meet with Tetsudou Musume",
-        "Tetsuryo! Meet with Railroad Girls",
-        "てつりょー！meet with 鉄道むすめ"
-      ],
-      "artistCandidates": [
-        "397",
-        "Asaka",
-        "亜咲花",
-        "0QwTvn35AQMMELpKDU176h",
-        "1154905403",
-        "13887037",
-        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -1092,6 +940,70 @@
         "1616530162",
         "164981917",
         "UCXletLKBp8lJsi7KpItRMNQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28318",
+      "anime": "Tetsuryou! Meet with Tetsudou Musume",
+      "song": "GO! GO! RAILWAY!!",
+      "artist": "Asaka",
+      "artistDisplay": "Asaka",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
+      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "GO! GO! RAILWAY!!"
+      ],
+      "animeCandidates": [
+        "Tetsuryou! Meet with Tetsudou Musume",
+        "Tetsuryo! Meet with Railroad Girls",
+        "てつりょー！meet with 鉄道むすめ"
+      ],
+      "artistCandidates": [
+        "397",
+        "Asaka",
+        "亜咲花",
+        "0QwTvn35AQMMELpKDU176h",
+        "1154905403",
+        "13887037",
+        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
       ],
       "animethemesVideo": null
     },
@@ -1275,6 +1187,83 @@
         "UCe0GU9CHeC3hbvgYmzXc7OA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28468",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Original Soundtrack",
+      "artist": "Satoru Kousaki",
+      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
+      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
+        "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries: The Late Lady's Treasure",
+        "The Apothecary Diaries Movie",
+        "Kusuriya no Hitorigoto Movie",
+        "劇場版 薬屋のひとりごと",
+        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+        "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      ],
+      "artistCandidates": [
+        "1137",
+        "Satoru Kousaki",
+        "神前暁",
+        "Satoru Kosaki",
+        "神前 暁",
+        "1IdRNuzZylVdtc9oA3wZTk",
+        "404614477",
+        "4663546",
+        "UCOeB9aeHgBVo6Tdpv3My_3w",
+        "725",
+        "Kevin Penkin",
+        "ケビン・ペンキン",
+        "4S33gEeiCjwfD1FJKfMT3Y",
+        "1113369160",
+        "10563699",
+        "UCmUdoXixFr4EffDIQkarfLg"
+      ]
     },
     {
       "id": "27900",
@@ -3256,20 +3245,6 @@
       "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-theme-song"
     },
     {
-      "id": "28468",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack"
-    },
-    {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening"
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -3284,6 +3259,13 @@
       "detailUrl": "https://aniplaylist.com/play/fool-night-ending"
     },
     {
+      "id": "28318",
+      "anime": "Tetsuryou! Meet with Tetsudou Musume",
+      "song": "GO! GO! RAILWAY!!",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening"
+    },
+    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
@@ -3296,6 +3278,13 @@
       "song": "Onogami",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening"
+    },
+    {
+      "id": "28468",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack"
     },
     {
       "id": "27900",
@@ -3529,147 +3518,6 @@
       ]
     },
     {
-      "id": "28468",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Original Soundtrack",
-      "artist": "Satoru Kousaki",
-      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
-      "artistDisplayCount": 3,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
-      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
-        "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries: The Late Lady's Treasure",
-        "The Apothecary Diaries Movie",
-        "Kusuriya no Hitorigoto Movie",
-        "劇場版 薬屋のひとりごと",
-        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
-        "劇場版 薬屋のひとりごと 亡妃の秘宝"
-      ],
-      "artistCandidates": [
-        "1137",
-        "Satoru Kousaki",
-        "神前暁",
-        "Satoru Kosaki",
-        "神前 暁",
-        "1IdRNuzZylVdtc9oA3wZTk",
-        "404614477",
-        "4663546",
-        "UCOeB9aeHgBVo6Tdpv3My_3w",
-        "725",
-        "Kevin Penkin",
-        "ケビン・ペンキン",
-        "4S33gEeiCjwfD1FJKfMT3Y",
-        "1113369160",
-        "10563699",
-        "UCmUdoXixFr4EffDIQkarfLg"
-      ]
-    },
-    {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "artist": "Asaka",
-      "artistDisplay": "Asaka",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "GO! GO! RAILWAY!!"
-      ],
-      "animeCandidates": [
-        "Tetsuryou! Meet with Tetsudou Musume",
-        "Tetsuryo! Meet with Railroad Girls",
-        "てつりょー！meet with 鉄道むすめ"
-      ],
-      "artistCandidates": [
-        "397",
-        "Asaka",
-        "亜咲花",
-        "0QwTvn35AQMMELpKDU176h",
-        "1154905403",
-        "13887037",
-        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -3794,6 +3642,70 @@
         "1616530162",
         "164981917",
         "UCXletLKBp8lJsi7KpItRMNQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28318",
+      "anime": "Tetsuryou! Meet with Tetsudou Musume",
+      "song": "GO! GO! RAILWAY!!",
+      "artist": "Asaka",
+      "artistDisplay": "Asaka",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
+      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "GO! GO! RAILWAY!!"
+      ],
+      "animeCandidates": [
+        "Tetsuryou! Meet with Tetsudou Musume",
+        "Tetsuryo! Meet with Railroad Girls",
+        "てつりょー！meet with 鉄道むすめ"
+      ],
+      "artistCandidates": [
+        "397",
+        "Asaka",
+        "亜咲花",
+        "0QwTvn35AQMMELpKDU176h",
+        "1154905403",
+        "13887037",
+        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
       ],
       "animethemesVideo": null
     },
@@ -3929,6 +3841,83 @@
         "UCe0GU9CHeC3hbvgYmzXc7OA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28468",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Original Soundtrack",
+      "artist": "Satoru Kousaki",
+      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
+      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
+        "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries: The Late Lady's Treasure",
+        "The Apothecary Diaries Movie",
+        "Kusuriya no Hitorigoto Movie",
+        "劇場版 薬屋のひとりごと",
+        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+        "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      ],
+      "artistCandidates": [
+        "1137",
+        "Satoru Kousaki",
+        "神前暁",
+        "Satoru Kosaki",
+        "神前 暁",
+        "1IdRNuzZylVdtc9oA3wZTk",
+        "404614477",
+        "4663546",
+        "UCOeB9aeHgBVo6Tdpv3My_3w",
+        "725",
+        "Kevin Penkin",
+        "ケビン・ペンキン",
+        "4S33gEeiCjwfD1FJKfMT3Y",
+        "1113369160",
+        "10563699",
+        "UCmUdoXixFr4EffDIQkarfLg"
+      ]
     },
     {
       "id": "27900",
@@ -5450,22 +5439,6 @@
       "apple": "https://geo.music.apple.com/album/6843904842?i=6843905102&at=1001l384j&ct=website-the-apothecary-diaries-the-la-ts&app=music"
     },
     {
-      "id": "28468",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
-      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music"
-    },
-    {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music"
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -5482,6 +5455,14 @@
       "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music"
     },
     {
+      "id": "28318",
+      "anime": "Tetsuryou! Meet with Tetsudou Musume",
+      "song": "GO! GO! RAILWAY!!",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
+      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music"
+    },
+    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
@@ -5496,6 +5477,14 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/3MZtGZ6btTkifywl6aPPUe",
       "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music"
+    },
+    {
+      "id": "28468",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
+      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music"
     },
     {
       "id": "27900",
