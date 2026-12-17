@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 120,
+  "resultCount": 123,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 18,
   "algoliaResponses": 8,
   "hitArrays": 16,
-  "rawHits": 120,
-  "uniqueHits": 120,
-  "normalized": 120,
-  "withSpotify": 6,
-  "withApple": 6,
+  "rawHits": 123,
+  "uniqueHits": 123,
+  "normalized": 123,
+  "withSpotify": 7,
+  "withApple": 7,
   "withDetailUrl": 6,
-  "resolvedSpotify": 6,
-  "recordThumbnails": 120,
+  "resolvedSpotify": 7,
+  "recordThumbnails": 123,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -135,18 +135,77 @@
       ]
     },
     {
-      "id": "us_3557",
-      "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
-      "song": "Kagami",
-      "artist": "Nowlu",
-      "artistDisplay": "Nowlu",
+      "id": "us_3564",
+      "anime": "BanG Dream! It's MyGO!!!!! / Ave Mujica",
+      "song": "Ijiwaru",
+      "artist": "MyGO!!!!!",
+      "artistDisplay": "MyGO!!!!!",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Ijiwaru",
+        "いじわる"
+      ],
+      "animeCandidates": [
+        "BanG Dream! It's MyGO!!!!! / Ave Mujica",
+        "BanG Dream! It's MyGO!!!!! BanG Dream! Ave Mujica 続編",
+        "BanG Dream! MyGO!!!!! / Ave Mujica"
+      ],
+      "artistCandidates": [
+        "14386",
+        "MyGO!!!!!",
+        "5o5tkWvWYdyyAKhNr8vlMq",
+        "1653702916",
+        "186623207",
+        "UCnLzMFzqZHQBFXji4nZXk_w"
+      ]
+    },
+    {
+      "id": "us_3563",
+      "anime": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "song": "Shinu Kurai ni",
+      "artist": "Kvi Baba",
+      "artistDisplay": "Kvi Baba",
       "artistDisplayCount": 1,
       "kind": "ED",
       "kindLabel": "Ending",
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -175,38 +234,34 @@
         "objectID"
       ],
       "titleCandidates": [
-        "Kagami",
-        "鏡"
+        "Shinu Kurai ni",
+        "しぬくらいに"
       ],
       "animeCandidates": [
-        "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
-        "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
-        "世界最高の暗殺者、異世界貴族に転生する Season2",
-        "The world's best assassin, To reincarnate in a different world aristocrat",
-        "Ansatsu Kizoku Season 2"
+        "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+        "モンスターストライク メラ×デス 死神と僕の異常な恋"
       ],
       "artistCandidates": [
-        "12154",
-        "Nowlu",
-        "0TAhk9VlgZqLcM4wn5nUpO",
-        "1616530162",
-        "164981917",
-        "UCXletLKBp8lJsi7KpItRMNQ"
+        "13555",
+        "Kvi Baba",
+        "1413556966",
+        "5VxQzcVrakID2E4UxaDPNs",
+        "UC368PBi9yaoo17pwQu8ORwA"
       ]
     },
     {
-      "id": "us_3556",
-      "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
-      "song": "TWIN FLAMES",
-      "artist": "majiko",
-      "artistDisplay": "majiko & DAOKO",
-      "artistDisplayCount": 2,
+      "id": "us_3565",
+      "anime": "BanG Dream! It's MyGO!!!!! / Ave Mujica",
+      "song": "Vertigo",
+      "artist": "Ave Mujica",
+      "artistDisplay": "Ave Mujica",
+      "artistDisplayCount": 1,
       "kind": "OP",
       "kindLabel": "Opening",
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -221,6 +276,7 @@
         "season",
         "artists",
         "song_key",
+        "song_number",
         "song_type",
         "song_type_short",
         "anime_titles",
@@ -235,95 +291,20 @@
         "objectID"
       ],
       "titleCandidates": [
-        "TWIN FLAMES"
+        "Vertigo"
       ],
       "animeCandidates": [
-        "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
-        "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
-        "世界最高の暗殺者、異世界貴族に転生する Season2",
-        "The world's best assassin, To reincarnate in a different world aristocrat",
-        "Ansatsu Kizoku Season 2"
+        "BanG Dream! It's MyGO!!!!! / Ave Mujica",
+        "BanG Dream! It's MyGO!!!!! BanG Dream! Ave Mujica 続編",
+        "BanG Dream! MyGO!!!!! / Ave Mujica"
       ],
       "artistCandidates": [
-        "982",
-        "majiko",
-        "6HX4Jrnb0WhEv9goeGoh6p",
-        "774888727",
-        "14161535",
-        "UC6ALjq4oiVpv9vmL_Cb4Y7g",
-        "273",
-        "DAOKO",
-        "5Qeyh2XKoITt1mlEVtzazC",
-        "547853144",
-        "5344401",
-        "283473471",
-        "333628081",
-        "UCN6CRLFQD6VmYzSE2zsIjyw"
-      ]
-    },
-    {
-      "id": "28320",
-      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-      "song": "Sai",
-      "artist": "LIL LEAGUE from EXILE TRIBE",
-      "artistDisplay": "LIL LEAGUE from EXILE TRIBE",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
-      "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sai",
-        "賽"
-      ],
-      "animeCandidates": [
-        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-        "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
-        "Another World Munchkin: Conquering the Dungeon as the Strongest and the Fastest with Only 1 HP",
-        "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
-        "Otherworldly Munchkin"
-      ],
-      "artistCandidates": [
-        "15798",
-        "LIL LEAGUE from EXILE TRIBE",
-        "6B51WqiWwRf7LytXwWhmHJ",
-        "1659320546",
-        "221568625",
-        "UCBX8q1IAtEBE5-ZGVdS1HbA"
+        "14696",
+        "Ave Mujica",
+        "5BKIH2Kwc6LbetG04Boai7",
+        "1680440024",
+        "207829687",
+        "UCcUQTshxx-7gwzKa8fZjn6A"
       ]
     }
   ],
@@ -348,6 +329,36 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg"
+    },
+    {
+      "id": "us_3564",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L25Xoyt80Jae00oK}^f,M_Rj%3xu",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg"
+    },
+    {
+      "id": "us_3563",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LCCjz_LN00?HMd-qKOEfMdI:%Mso",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg"
+    },
+    {
+      "id": "us_3565",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L25Xoyt80Jae00oK}^f,M_Rj%3xu",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg"
     },
     {
       "id": "us_3557",
@@ -418,46 +429,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/5f32c36518238b10bc47438250a02627f6ff4e25@2xl.jpg"
-    },
-    {
-      "id": "us_3550",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LBMGL#0N00~8X19Z-NOZ4oERI[Ej",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/788d6845802c77038b7a72fe7a8b0ab91c720bec@2xl.jpg"
-    },
-    {
-      "id": "us_3549",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/7d02c8cb292e7e1eb9c5b5399f2216993bef71cc.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LDJj#$};0$WSDi-Vs;EK0dTdaKw0",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/7d02c8cb292e7e1eb9c5b5399f2216993bef71cc@2xl.jpg"
-    },
-    {
-      "id": "us_3548",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/189f7afb43a56d5370732898f88feb9886e9607c.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LUNcymkU_M-pFzjF$Lt7?vWsM{IU",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/189f7afb43a56d5370732898f88feb9886e9607c@2xl.jpg"
     }
   ],
-  "expectedHits": 120,
+  "expectedHits": 123,
   "expectedPages": 8,
   "receivedPages": 8,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 120,
+      "nbHits": 123,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -465,7 +446,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28892,
+      "nbHits": 28899,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -473,7 +454,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 120,
+      "nbHits": 123,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -481,7 +462,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28892,
+      "nbHits": 28899,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -489,7 +470,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 120,
+      "nbHits": 123,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -497,7 +478,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28892,
+      "nbHits": 28899,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -505,7 +486,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 120,
+      "nbHits": 123,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -513,7 +494,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28892,
+      "nbHits": 28899,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -521,7 +502,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 120,
+      "nbHits": 123,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -529,7 +510,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28892,
+      "nbHits": 28899,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -537,7 +518,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 120,
+      "nbHits": 123,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -545,7 +526,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28892,
+      "nbHits": 28899,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -553,7 +534,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 120,
+      "nbHits": 123,
       "hitsPerPage": 16,
       "nbPages": 8,
       "count": 16
@@ -561,7 +542,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28892,
+      "nbHits": 28899,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -569,15 +550,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 120,
+      "nbHits": 123,
       "hitsPerPage": 16,
       "nbPages": 8,
-      "count": 8
+      "count": 11
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28892,
+      "nbHits": 28899,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -694,6 +675,179 @@
       "artistCandidates": [
         "26140",
         "LIGHTSUM"
+      ]
+    },
+    {
+      "id": "us_3564",
+      "anime": "BanG Dream! It's MyGO!!!!! / Ave Mujica",
+      "song": "Ijiwaru",
+      "artist": "MyGO!!!!!",
+      "artistDisplay": "MyGO!!!!!",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Ijiwaru",
+        "いじわる"
+      ],
+      "animeCandidates": [
+        "BanG Dream! It's MyGO!!!!! / Ave Mujica",
+        "BanG Dream! It's MyGO!!!!! BanG Dream! Ave Mujica 続編",
+        "BanG Dream! MyGO!!!!! / Ave Mujica"
+      ],
+      "artistCandidates": [
+        "14386",
+        "MyGO!!!!!",
+        "5o5tkWvWYdyyAKhNr8vlMq",
+        "1653702916",
+        "186623207",
+        "UCnLzMFzqZHQBFXji4nZXk_w"
+      ]
+    },
+    {
+      "id": "us_3563",
+      "anime": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "song": "Shinu Kurai ni",
+      "artist": "Kvi Baba",
+      "artistDisplay": "Kvi Baba",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Shinu Kurai ni",
+        "しぬくらいに"
+      ],
+      "animeCandidates": [
+        "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+        "モンスターストライク メラ×デス 死神と僕の異常な恋"
+      ],
+      "artistCandidates": [
+        "13555",
+        "Kvi Baba",
+        "1413556966",
+        "5VxQzcVrakID2E4UxaDPNs",
+        "UC368PBi9yaoo17pwQu8ORwA"
+      ]
+    },
+    {
+      "id": "us_3565",
+      "anime": "BanG Dream! It's MyGO!!!!! / Ave Mujica",
+      "song": "Vertigo",
+      "artist": "Ave Mujica",
+      "artistDisplay": "Ave Mujica",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Vertigo"
+      ],
+      "animeCandidates": [
+        "BanG Dream! It's MyGO!!!!! / Ave Mujica",
+        "BanG Dream! It's MyGO!!!!! BanG Dream! Ave Mujica 続編",
+        "BanG Dream! MyGO!!!!! / Ave Mujica"
+      ],
+      "artistCandidates": [
+        "14696",
+        "Ave Mujica",
+        "5BKIH2Kwc6LbetG04Boai7",
+        "1680440024",
+        "207829687",
+        "UCcUQTshxx-7gwzKa8fZjn6A"
       ]
     },
     {
@@ -2212,197 +2366,6 @@
         "4pcy5RKhPWwzcYMlXZnKjG",
         "261549784"
       ]
-    },
-    {
-      "id": "us_3538",
-      "anime": "Getting Shots on a Frying Pan",
-      "song": "Kimi to nara Arukeru yo.",
-      "artist": "Riria.",
-      "artistDisplay": "Riria.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7ad32bcf0c36938a1ed6ab928d567ceb8dcb25f4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kimi to nara Arukeru yo.",
-        "君となら歩けるよ。"
-      ],
-      "animeCandidates": [
-        "Getting Shots on a Frying Pan",
-        "Nabe ni Tama wo Ukenagara",
-        "鍋に弾丸を受けながら",
-        "Nabetama",
-        "Getting Shots on Frying Pan",
-        "Getting Shot on the Frying Pan"
-      ],
-      "artistCandidates": [
-        "6821",
-        "Riria.",
-        "りりあ。",
-        "7A3sigteKpC2ZYE7EuuSk7",
-        "1J6OD7vLbjEuFVgVRlusmS",
-        "1513481760",
-        "94792702",
-        "UC19b2wLgiw-R2LTd1waSGXQ",
-        "112584512"
-      ]
-    },
-    {
-      "id": "us_3533",
-      "anime": "The One Piece",
-      "song": "Original Soundtrack",
-      "artist": "Yuki Hayashi",
-      "artistDisplay": "Yuki Hayashi",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/46cda979e1ed9db5465ab1052c22ce2e8d4f34dc@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "オリジナルサウンドトラック"
-      ],
-      "animeCandidates": [
-        "The One Piece",
-        "THE ONE PIECE"
-      ],
-      "artistCandidates": [
-        "1019",
-        "Yuki Hayashi",
-        "林ゆうき",
-        "林 ゆうき",
-        "3oGVQWQy7lgTMuTnKUZZNZ",
-        "284949034",
-        "1R45pvKbmcFwyaM17EAbE2",
-        "1rfXk0dZ4TLR4aUGjecgGp",
-        "3WVnDzwxJm470Nog8Gza8R",
-        "1wiykKLuWWfSkJcQ46oDQc",
-        "1426695",
-        "7103889",
-        "198044487",
-        "UCQ6eto8FjpD7mut_F23ctpw",
-        "UCbTUfEBXcvLkvExpurOZq_Q",
-        "58I4Lph3MlJnpTIVwvLDPG"
-      ]
-    },
-    {
-      "id": "us_3536",
-      "anime": "The Fable 2nd Season",
-      "song": "NOIR",
-      "artist": "Reol",
-      "artistDisplay": "Reol",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/64bf4cf8999e05ebc9e225da4be0071bf4768a17@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "NOIR"
-      ],
-      "animeCandidates": [
-        "The Fable 2nd Season",
-        "ザ・ファブル 第2期",
-        "The Fable Season 2"
-      ],
-      "artistCandidates": [
-        "547",
-        "Reol",
-        "REOL",
-        "7rpKUJ0AnklJ8q9nIPVSpZ",
-        "2rHambjIxteMkEygGhpJgu",
-        "1163095812",
-        "1160521716",
-        "49469512",
-        "UCknW0jP_BkALWACMQ44cJ1A"
-      ]
     }
   ],
   "sourceMetadataSamples": [],
@@ -2843,6 +2806,71 @@
         "UCLIFRNQRDAaD5H4REYsRdmA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28518",
+      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+      "song": "Shelter",
+      "artist": "Mulasaki Ima",
+      "artistDisplay": "Mulasaki Ima",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd",
+      "apple": "https://music.apple.com/nz/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Shelter",
+        "シェルター"
+      ],
+      "animeCandidates": [
+        "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+        "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
+      ],
+      "artistCandidates": [
+        "15073",
+        "Mulasaki Ima",
+        "紫今",
+        "ムラサキ イマ",
+        "Ima Mulasaki",
+        "紫 今",
+        "0iWST9kIo1KHBRQ5mYAqmY",
+        "1599545168",
+        "248520532"
+      ]
     }
   ],
   "platformSamples": [
@@ -2893,6 +2921,14 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/7nTfLzbYOOti4DFHD0s7bG",
       "apple": "https://geo.music.apple.com/album/6816009943?i=6816009946&at=1001l384j&ct=website-inherit-the-winds-ed&app=music"
+    },
+    {
+      "id": "28518",
+      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+      "song": "Shelter",
+      "kind": "TS",
+      "spotify": "https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd",
+      "apple": "https://music.apple.com/nz/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music"
     }
   ]
 }
