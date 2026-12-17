@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 266,
+  "resultCount": 267,
   "animeThemesChecked": 162,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 36,
   "algoliaResponses": 17,
   "hitArrays": 34,
-  "rawHits": 266,
-  "uniqueHits": 266,
-  "normalized": 266,
+  "rawHits": 267,
+  "uniqueHits": 267,
+  "normalized": 267,
   "withSpotify": 234,
   "withApple": 236,
   "withDetailUrl": 237,
   "resolvedSpotify": 234,
-  "recordThumbnails": 266,
+  "recordThumbnails": 267,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -217,19 +217,19 @@
       ]
     },
     {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "artist": "Asaka",
-      "artistDisplay": "Asaka",
+      "id": "us_3562",
+      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+      "song": "honey mastered",
+      "artist": "Karen Araragi (CV: Eri Kitamura)",
+      "artistDisplay": "Karen Araragi (CV: Eri Kitamura)",
       "artistDisplayCount": 1,
       "kind": "OP",
       "kindLabel": "Opening",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg",
+      "detailUrl": "",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -242,9 +242,6 @@
         "updated_at",
         "season",
         "artists",
-        "links",
-        "platforms",
-        "preview_url",
         "song_key",
         "song_type",
         "song_type_short",
@@ -253,30 +250,23 @@
         "thumbnail_hash",
         "blur_image",
         "display_artists",
-        "label",
         "short_link",
-        "status",
         "tags",
-        "other_link_ids",
+        "web",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "GO! GO! RAILWAY!!"
+        "honey mastered"
       ],
       "animeCandidates": [
-        "Tetsuryou! Meet with Tetsudou Musume",
-        "Tetsuryo! Meet with Railroad Girls",
-        "てつりょー！meet with 鉄道むすめ"
+        "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+        "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
       ],
       "artistCandidates": [
-        "397",
-        "Asaka",
-        "亜咲花",
-        "0QwTvn35AQMMELpKDU176h",
-        "1154905403",
-        "13887037",
-        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
+        "26166",
+        "Karen Araragi (CV: Eri Kitamura)",
+        "阿良々木火憐（CV: 喜多村英梨）"
       ]
     },
     {
@@ -379,14 +369,14 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
     },
     {
-      "id": "28318",
+      "id": "us_3562",
       "thumbnailType": "string",
-      "thumbnail": "thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb.jpg",
+      "thumbnail": "thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2.jpg",
       "thumbnailHashType": "string",
-      "thumbnail_hash": "LBMj?u.S00kDcu~X-plB00n2u5tl",
+      "thumbnail_hash": "L8Nk||{N*K%O00~B9lrs2jJ5%$+w",
       "blurImageType": "number",
       "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg"
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg"
     },
     {
       "id": "27821",
@@ -417,16 +407,6 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
-    },
-    {
-      "id": "28468",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LsL|fE~nxuRP%1RkbYxtxaRQaMs:",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg"
     },
     {
       "id": "27900",
@@ -467,16 +447,26 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
+    },
+    {
+      "id": "27992",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/707fd0db5aeec803c5e71530f37d074ce87b58cb.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LLDcdT~DwJ-i_Ms=M|t3R+R*SwRS",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/707fd0db5aeec803c5e71530f37d074ce87b58cb@2xl.jpg"
     }
   ],
-  "expectedHits": 266,
+  "expectedHits": 267,
   "expectedPages": 17,
   "receivedPages": 17,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -484,7 +474,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -492,7 +482,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -500,7 +490,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -508,7 +498,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -516,7 +506,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -524,7 +514,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -532,7 +522,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -540,7 +530,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -548,7 +538,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -556,7 +546,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -564,7 +554,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -572,7 +562,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -580,7 +570,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -588,7 +578,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -596,7 +586,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -604,7 +594,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -612,7 +602,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -620,7 +610,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -628,7 +618,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -636,7 +626,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -644,7 +634,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -652,7 +642,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -660,7 +650,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -668,7 +658,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -676,7 +666,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -684,7 +674,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -692,7 +682,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -700,7 +690,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -708,7 +698,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -716,7 +706,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
       "count": 16
@@ -724,7 +714,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -732,15 +722,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 266,
+      "nbHits": 267,
       "hitsPerPage": 16,
       "nbPages": 17,
-      "count": 10
+      "count": 11
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28891,
+      "nbHits": 28892,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -944,19 +934,19 @@
       "animethemesVideo": null
     },
     {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "artist": "Asaka",
-      "artistDisplay": "Asaka",
+      "id": "us_3562",
+      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+      "song": "honey mastered",
+      "artist": "Karen Araragi (CV: Eri Kitamura)",
+      "artistDisplay": "Karen Araragi (CV: Eri Kitamura)",
       "artistDisplayCount": 1,
       "kind": "OP",
       "kindLabel": "Opening",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg",
+      "detailUrl": "",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -969,9 +959,6 @@
         "updated_at",
         "season",
         "artists",
-        "links",
-        "platforms",
-        "preview_url",
         "song_key",
         "song_type",
         "song_type_short",
@@ -980,32 +967,24 @@
         "thumbnail_hash",
         "blur_image",
         "display_artists",
-        "label",
         "short_link",
-        "status",
         "tags",
-        "other_link_ids",
+        "web",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "GO! GO! RAILWAY!!"
+        "honey mastered"
       ],
       "animeCandidates": [
-        "Tetsuryou! Meet with Tetsudou Musume",
-        "Tetsuryo! Meet with Railroad Girls",
-        "てつりょー！meet with 鉄道むすめ"
+        "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+        "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
       ],
       "artistCandidates": [
-        "397",
-        "Asaka",
-        "亜咲花",
-        "0QwTvn35AQMMELpKDU176h",
-        "1154905403",
-        "13887037",
-        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
-      ],
-      "animethemesVideo": null
+        "26166",
+        "Karen Araragi (CV: Eri Kitamura)",
+        "阿良々木火憐（CV: 喜多村英梨）"
+      ]
     },
     {
       "id": "27821",
@@ -1187,83 +1166,6 @@
         "UCe0GU9CHeC3hbvgYmzXc7OA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28468",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Original Soundtrack",
-      "artist": "Satoru Kousaki",
-      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
-      "artistDisplayCount": 3,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
-      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
-        "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries: The Late Lady's Treasure",
-        "The Apothecary Diaries Movie",
-        "Kusuriya no Hitorigoto Movie",
-        "劇場版 薬屋のひとりごと",
-        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
-        "劇場版 薬屋のひとりごと 亡妃の秘宝"
-      ],
-      "artistCandidates": [
-        "1137",
-        "Satoru Kousaki",
-        "神前暁",
-        "Satoru Kosaki",
-        "神前 暁",
-        "1IdRNuzZylVdtc9oA3wZTk",
-        "404614477",
-        "4663546",
-        "UCOeB9aeHgBVo6Tdpv3My_3w",
-        "725",
-        "Kevin Penkin",
-        "ケビン・ペンキン",
-        "4S33gEeiCjwfD1FJKfMT3Y",
-        "1113369160",
-        "10563699",
-        "UCmUdoXixFr4EffDIQkarfLg"
-      ]
     },
     {
       "id": "27900",
@@ -1773,6 +1675,70 @@
         "1727997785",
         "1337238",
         "UCnPf2oZPzg_pxf6RzjUoCgw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28318",
+      "anime": "Tetsuryou! Meet with Tetsudou Musume",
+      "song": "GO! GO! RAILWAY!!",
+      "artist": "Asaka",
+      "artistDisplay": "Asaka",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
+      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "GO! GO! RAILWAY!!"
+      ],
+      "animeCandidates": [
+        "Tetsuryou! Meet with Tetsudou Musume",
+        "Tetsuryo! Meet with Railroad Girls",
+        "てつりょー！meet with 鉄道むすめ"
+      ],
+      "artistCandidates": [
+        "397",
+        "Asaka",
+        "亜咲花",
+        "0QwTvn35AQMMELpKDU176h",
+        "1154905403",
+        "13887037",
+        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
       ],
       "animethemesVideo": null
     },
@@ -2569,91 +2535,19 @@
       "animethemesVideo": null
     },
     {
-      "id": "27887",
-      "anime": "The Cold Sato-san is Only Sweet to Me",
-      "song": "Hatsukoi Reply",
-      "artist": "MARUMOCHI from HoneyWorks",
-      "artistDisplay": "MARUMOCHI from HoneyWorks & Sara Hoshikawa",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/57UeOQ9Ae6o6PdWU4nxzK3",
-      "apple": "https://geo.music.apple.com/album/6810162490?i=6810162494&at=1001l384j&ct=website-the-cold-sato-san-is-only-swe-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a19c5e2e1a82f0c92d603c79966d8bca62543e96@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-cold-sato-san-is-only-sweet-to-me-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Hatsukoi Reply",
-        "初恋リプライ",
-        "First Love Reply"
-      ],
-      "animeCandidates": [
-        "The Cold Sato-san is Only Sweet to Me",
-        "Shiotaiou no Satou-san ga Ore ni dake Amai",
-        "Aren't You Too Sweet Salt-God Sato-san?",
-        "塩対応の佐藤さんが俺にだけ甘い",
-        "Aren't You Too Sweet Salt-God Sato-san",
-        "Shioama"
-      ],
-      "artistCandidates": [
-        "16629",
-        "MARUMOCHI from HoneyWorks",
-        "6SE42YkzK2iVXMph1a3Hbp",
-        "1767973545",
-        "281706071",
-        "UCJxr7YkgS2mEZBFyq39Wkhg",
-        "24250",
-        "Sara Hoshikawa",
-        "星川サラ",
-        "1L3rnizraR5DcYjEhluZU9",
-        "409596672"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "27940",
-      "anime": "Ao Ashi Season 2",
-      "song": "Triangle",
-      "artist": "Ai Higuchi",
-      "artistDisplay": "Ai Higuchi",
+      "id": "28271",
+      "anime": "A Wild Last Boss Appeared! Season 2",
+      "song": "Yurete Skirt",
+      "artist": "Chakura",
+      "artistDisplay": "Chakura",
       "artistDisplayCount": 1,
       "kind": "ED",
       "kindLabel": "Ending",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
-      "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e3f333b6a543fc5234d1113bdffe4a3f6b67cebe@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1",
+      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
+      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/60219ecdffcc07ed67b55a7397d1d7038c0a95c4@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -2670,7 +2564,6 @@
         "platforms",
         "preview_url",
         "song_key",
-        "song_number",
         "song_type",
         "song_type_short",
         "anime_titles",
@@ -2686,26 +2579,87 @@
         "objectID"
       ],
       "titleCandidates": [
-        "Triangle",
-        "トライアングル"
+        "Yurete Skirt",
+        "揺れてスカート"
       ],
       "animeCandidates": [
-        "Ao Ashi Season 2",
-        "アオアシ Season2",
-        "Aoashi Season 2"
+        "A Wild Last Boss Appeared! Season 2",
+        "野生のラスボスが現れた！ 第2期",
+        "Yasei no Last Boss ga Arawareta! 2nd Season"
       ],
       "artistCandidates": [
-        "712",
-        "Ai Higuchi",
-        "ヒグチアイ",
-        "4GxWcui9BlMJH9VOOK5wav",
-        "328815944",
-        "46988452",
-        "UC8aw_ot8rVqpwRoN_DGkSTA",
-        "25509",
-        "ShoPro Anime Channel",
-        "ShoProアニメチャンネル",
-        "UC-cXutYzvqARF5wNKx1KCNA"
+        "24213",
+        "Chakura",
+        "ちゃくら",
+        "4y8KqtQgzRVDnQ072O7Vqr",
+        "1659156116",
+        "193022797",
+        "UCOK1WCN-6ucanL1nO0ZmimA"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "artist": "East of Eden",
+      "artistDisplay": "East of Eden",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
+      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Ghost Sequence"
+      ],
+      "animeCandidates": [
+        "A Certain Dark Side's Item",
+        "Toaru Anbu no Item",
+        "Toaru Anbu no Shoujo Kyousei",
+        "とある暗部の少女共棲",
+        "A Certain Dark Item"
+      ],
+      "artistCandidates": [
+        "23856",
+        "East of Eden",
+        "East Of Eden",
+        "3lvaevDiFzsr9cUrMV8HYn",
+        "1696602595",
+        "107676",
+        "UCrGFuEGlsGSGtVmqlYlyDQg"
       ],
       "animethemesVideo": null
     }
@@ -3259,13 +3213,6 @@
       "detailUrl": "https://aniplaylist.com/play/fool-night-ending"
     },
     {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening"
-    },
-    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
@@ -3278,13 +3225,6 @@
       "song": "Onogami",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening"
-    },
-    {
-      "id": "28468",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack"
     },
     {
       "id": "27900",
@@ -3341,6 +3281,13 @@
       "song": "Shinu ka Ikiru ka",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-ending"
+    },
+    {
+      "id": "28318",
+      "anime": "Tetsuryou! Meet with Tetsudou Musume",
+      "song": "GO! GO! RAILWAY!!",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening"
     },
     {
       "id": "28130",
@@ -3427,6 +3374,20 @@
       "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-ending"
     },
     {
+      "id": "28271",
+      "anime": "A Wild Last Boss Appeared! Season 2",
+      "song": "Yurete Skirt",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending"
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening"
+    },
+    {
       "id": "27887",
       "anime": "The Cold Sato-san is Only Sweet to Me",
       "song": "Hatsukoi Reply",
@@ -3439,13 +3400,6 @@
       "song": "Triangle",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1"
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10"
     }
   ],
   "usableSamples": [
@@ -3646,70 +3600,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "artist": "Asaka",
-      "artistDisplay": "Asaka",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "GO! GO! RAILWAY!!"
-      ],
-      "animeCandidates": [
-        "Tetsuryou! Meet with Tetsudou Musume",
-        "Tetsuryo! Meet with Railroad Girls",
-        "てつりょー！meet with 鉄道むすめ"
-      ],
-      "artistCandidates": [
-        "397",
-        "Asaka",
-        "亜咲花",
-        "0QwTvn35AQMMELpKDU176h",
-        "1154905403",
-        "13887037",
-        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
@@ -3841,83 +3731,6 @@
         "UCe0GU9CHeC3hbvgYmzXc7OA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28468",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Original Soundtrack",
-      "artist": "Satoru Kousaki",
-      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
-      "artistDisplayCount": 3,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
-      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1ed7d019d4accea067a76e4c95b5c3723ce25e5e@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "『劇場版 薬屋のひとりごと 亡妃の秘宝』オリジナル・サウンドトラック",
-        "『The Apothecary Diaries: The Late Lady's Treasure』Original Soundtrack"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries: The Late Lady's Treasure",
-        "The Apothecary Diaries Movie",
-        "Kusuriya no Hitorigoto Movie",
-        "劇場版 薬屋のひとりごと",
-        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
-        "劇場版 薬屋のひとりごと 亡妃の秘宝"
-      ],
-      "artistCandidates": [
-        "1137",
-        "Satoru Kousaki",
-        "神前暁",
-        "Satoru Kosaki",
-        "神前 暁",
-        "1IdRNuzZylVdtc9oA3wZTk",
-        "404614477",
-        "4663546",
-        "UCOeB9aeHgBVo6Tdpv3My_3w",
-        "725",
-        "Kevin Penkin",
-        "ケビン・ペンキン",
-        "4S33gEeiCjwfD1FJKfMT3Y",
-        "1113369160",
-        "10563699",
-        "UCmUdoXixFr4EffDIQkarfLg"
-      ]
     },
     {
       "id": "27900",
@@ -4427,6 +4240,70 @@
         "1727997785",
         "1337238",
         "UCnPf2oZPzg_pxf6RzjUoCgw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28318",
+      "anime": "Tetsuryou! Meet with Tetsudou Musume",
+      "song": "GO! GO! RAILWAY!!",
+      "artist": "Asaka",
+      "artistDisplay": "Asaka",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
+      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "GO! GO! RAILWAY!!"
+      ],
+      "animeCandidates": [
+        "Tetsuryou! Meet with Tetsudou Musume",
+        "Tetsuryo! Meet with Railroad Girls",
+        "てつりょー！meet with 鉄道むすめ"
+      ],
+      "artistCandidates": [
+        "397",
+        "Asaka",
+        "亜咲花",
+        "0QwTvn35AQMMELpKDU176h",
+        "1154905403",
+        "13887037",
+        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
       ],
       "animethemesVideo": null
     },
@@ -5223,6 +5100,135 @@
       "animethemesVideo": null
     },
     {
+      "id": "28271",
+      "anime": "A Wild Last Boss Appeared! Season 2",
+      "song": "Yurete Skirt",
+      "artist": "Chakura",
+      "artistDisplay": "Chakura",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
+      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/60219ecdffcc07ed67b55a7397d1d7038c0a95c4@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Yurete Skirt",
+        "揺れてスカート"
+      ],
+      "animeCandidates": [
+        "A Wild Last Boss Appeared! Season 2",
+        "野生のラスボスが現れた！ 第2期",
+        "Yasei no Last Boss ga Arawareta! 2nd Season"
+      ],
+      "artistCandidates": [
+        "24213",
+        "Chakura",
+        "ちゃくら",
+        "4y8KqtQgzRVDnQ072O7Vqr",
+        "1659156116",
+        "193022797",
+        "UCOK1WCN-6ucanL1nO0ZmimA"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "artist": "East of Eden",
+      "artistDisplay": "East of Eden",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
+      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Ghost Sequence"
+      ],
+      "animeCandidates": [
+        "A Certain Dark Side's Item",
+        "Toaru Anbu no Item",
+        "Toaru Anbu no Shoujo Kyousei",
+        "とある暗部の少女共棲",
+        "A Certain Dark Item"
+      ],
+      "artistCandidates": [
+        "23856",
+        "East of Eden",
+        "East Of Eden",
+        "3lvaevDiFzsr9cUrMV8HYn",
+        "1696602595",
+        "107676",
+        "UCrGFuEGlsGSGtVmqlYlyDQg"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "27887",
       "anime": "The Cold Sato-san is Only Sweet to Me",
       "song": "Hatsukoi Reply",
@@ -5362,71 +5368,6 @@
         "UC-cXutYzvqARF5wNKx1KCNA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "artist": "Tsuneo Imahori",
-      "artistDisplay": "Tsuneo Imahori",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "10"
-      ],
-      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
-      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Leaving the City"
-      ],
-      "animeCandidates": [
-        "Cyberpunk: Edgerunners 2",
-        "サイバーパンク エッジランナーズ2",
-        "Cyberpunk Edgerunners 2"
-      ],
-      "artistCandidates": [
-        "1837",
-        "Tsuneo Imahori",
-        "今堀恒雄",
-        "5pfYZjQ34Czl0aQcWxQSmp",
-        "370520870",
-        "11976226",
-        "UC7RtDBi02SYEqSUKn2Qf3Uw"
-      ],
-      "animethemesVideo": null
     }
   ],
   "platformSamples": [
@@ -5455,14 +5396,6 @@
       "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music"
     },
     {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music"
-    },
-    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
@@ -5477,14 +5410,6 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/3MZtGZ6btTkifywl6aPPUe",
       "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music"
-    },
-    {
-      "id": "28468",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/4TGxGojRQKyqF1PiC9csDH",
-      "apple": "https://music.apple.com/jp/album/6844870040?at=1001l384j&ct=website-the-apothecary-diaries-the-l-ost&app=music"
     },
     {
       "id": "27900",
@@ -5549,6 +5474,14 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/7vdZztyuzNX1joqkbhWBxX",
       "apple": "https://geo.music.apple.com/album/6809991313?i=6809991318&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-ed&app=music"
+    },
+    {
+      "id": "28318",
+      "anime": "Tetsuryou! Meet with Tetsudou Musume",
+      "song": "GO! GO! RAILWAY!!",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
+      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music"
     },
     {
       "id": "28130",
@@ -5647,6 +5580,22 @@
       "apple": "https://geo.music.apple.com/album/6817167001?i=6817167002&at=1001l384j&ct=website-dragon-ball-super-beerus-ed&app=music"
     },
     {
+      "id": "28271",
+      "anime": "A Wild Last Boss Appeared! Season 2",
+      "song": "Yurete Skirt",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
+      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music"
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
+      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music"
+    },
+    {
       "id": "27887",
       "anime": "The Cold Sato-san is Only Sweet to Me",
       "song": "Hatsukoi Reply",
@@ -5661,14 +5610,6 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
       "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music"
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
-      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music"
     }
   ]
 }
