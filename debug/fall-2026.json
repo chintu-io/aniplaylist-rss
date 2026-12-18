@@ -1679,70 +1679,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "artist": "Asaka",
-      "artistDisplay": "Asaka",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "GO! GO! RAILWAY!!"
-      ],
-      "animeCandidates": [
-        "Tetsuryou! Meet with Tetsudou Musume",
-        "Tetsuryo! Meet with Railroad Girls",
-        "てつりょー！meet with 鉄道むすめ"
-      ],
-      "artistCandidates": [
-        "397",
-        "Asaka",
-        "亜咲花",
-        "0QwTvn35AQMMELpKDU176h",
-        "1154905403",
-        "13887037",
-        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "28130",
       "anime": "Cyberpunk: Edgerunners 2",
       "song": "Watson",
@@ -2178,7 +2114,6 @@
         "display_artists",
         "label",
         "short_link",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
@@ -2660,6 +2595,78 @@
         "1696602595",
         "107676",
         "UCrGFuEGlsGSGtVmqlYlyDQg"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27887",
+      "anime": "The Cold Sato-san is Only Sweet to Me",
+      "song": "Hatsukoi Reply",
+      "artist": "MARUMOCHI from HoneyWorks",
+      "artistDisplay": "MARUMOCHI from HoneyWorks & Sara Hoshikawa",
+      "artistDisplayCount": 2,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/57UeOQ9Ae6o6PdWU4nxzK3",
+      "apple": "https://geo.music.apple.com/album/6810162490?i=6810162494&at=1001l384j&ct=website-the-cold-sato-san-is-only-swe-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a19c5e2e1a82f0c92d603c79966d8bca62543e96@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-cold-sato-san-is-only-sweet-to-me-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Hatsukoi Reply",
+        "初恋リプライ",
+        "First Love Reply"
+      ],
+      "animeCandidates": [
+        "The Cold Sato-san is Only Sweet to Me",
+        "Shiotaiou no Satou-san ga Ore ni dake Amai",
+        "Aren't You Too Sweet Salt-God Sato-san?",
+        "塩対応の佐藤さんが俺にだけ甘い",
+        "Aren't You Too Sweet Salt-God Sato-san",
+        "Shioama"
+      ],
+      "artistCandidates": [
+        "16629",
+        "MARUMOCHI from HoneyWorks",
+        "6SE42YkzK2iVXMph1a3Hbp",
+        "1767973545",
+        "281706071",
+        "UCJxr7YkgS2mEZBFyq39Wkhg",
+        "24250",
+        "Sara Hoshikawa",
+        "星川サラ",
+        "1L3rnizraR5DcYjEhluZU9",
+        "409596672"
       ],
       "animethemesVideo": null
     }
@@ -3283,13 +3290,6 @@
       "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-ending"
     },
     {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening"
-    },
-    {
       "id": "28130",
       "anime": "Cyberpunk: Edgerunners 2",
       "song": "Watson",
@@ -3400,6 +3400,13 @@
       "song": "Triangle",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1"
+    },
+    {
+      "id": "28154",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Leaving the City",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10"
     }
   ],
   "usableSamples": [
@@ -4244,70 +4251,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "artist": "Asaka",
-      "artistDisplay": "Asaka",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/51207a0fa72b116dfac7f23d03e4b4c8bf3efcfb@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/tetsuryou-meet-with-tetsudou-musume-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "GO! GO! RAILWAY!!"
-      ],
-      "animeCandidates": [
-        "Tetsuryou! Meet with Tetsudou Musume",
-        "Tetsuryo! Meet with Railroad Girls",
-        "てつりょー！meet with 鉄道むすめ"
-      ],
-      "artistCandidates": [
-        "397",
-        "Asaka",
-        "亜咲花",
-        "0QwTvn35AQMMELpKDU176h",
-        "1154905403",
-        "13887037",
-        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "28130",
       "anime": "Cyberpunk: Edgerunners 2",
       "song": "Watson",
@@ -4743,7 +4686,6 @@
         "display_artists",
         "label",
         "short_link",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
@@ -5368,6 +5310,71 @@
         "UC-cXutYzvqARF5wNKx1KCNA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28154",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Leaving the City",
+      "artist": "Tsuneo Imahori",
+      "artistDisplay": "Tsuneo Imahori",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "10"
+      ],
+      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
+      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Leaving the City"
+      ],
+      "animeCandidates": [
+        "Cyberpunk: Edgerunners 2",
+        "サイバーパンク エッジランナーズ2",
+        "Cyberpunk Edgerunners 2"
+      ],
+      "artistCandidates": [
+        "1837",
+        "Tsuneo Imahori",
+        "今堀恒雄",
+        "5pfYZjQ34Czl0aQcWxQSmp",
+        "370520870",
+        "11976226",
+        "UC7RtDBi02SYEqSUKn2Qf3Uw"
+      ],
+      "animethemesVideo": null
     }
   ],
   "platformSamples": [
@@ -5474,14 +5481,6 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/7vdZztyuzNX1joqkbhWBxX",
       "apple": "https://geo.music.apple.com/album/6809991313?i=6809991318&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-ed&app=music"
-    },
-    {
-      "id": "28318",
-      "anime": "Tetsuryou! Meet with Tetsudou Musume",
-      "song": "GO! GO! RAILWAY!!",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/2DXIQrUGyXEV4bUWHO0DH0",
-      "apple": "https://geo.music.apple.com/album/6824777853?i=6824777858&at=1001l384j&ct=website-tetsuryou-meet-with-tetsudou-op&app=music"
     },
     {
       "id": "28130",
@@ -5610,6 +5609,14 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
       "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music"
+    },
+    {
+      "id": "28154",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Leaving the City",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
+      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music"
     }
   ]
 }
