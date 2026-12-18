@@ -15,13 +15,160 @@
   "normalized": 269,
   "withSpotify": 236,
   "withApple": 238,
-  "withDetailUrl": 237,
+  "withDetailUrl": 239,
   "resolvedSpotify": 236,
   "recordThumbnails": 269,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "28520",
+      "anime": "FX Fighter Kurumi-chan",
+      "song": "$・¥・€ - Death Hardcore Remix",
+      "artist": "Kurumi Fukuga (CV: Aina Suzuki)",
+      "artistDisplay": "Kurumi Fukuga (CV: Aina Suzuki) & Massive New Krew",
+      "artistDisplayCount": 2,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/46egRJvi0MKYe7VEv58TPo",
+      "apple": "https://geo.music.apple.com/album/6836241529?i=6836241539&at=1001l384j&ct=website-fx-fighter-kurumi-chan-ed-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-ending-ep-12",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "$・¥・€ - Death Hardcore Remix",
+        "Dollar Yen Euro - Death Hardcore Remix"
+      ],
+      "animeCandidates": [
+        "FX Fighter Kurumi-chan",
+        "FX Senshi Kurumi-chan",
+        "FX戦士くるみちゃん"
+      ],
+      "artistCandidates": [
+        "24021",
+        "Kurumi Fukuga (CV: Aina Suzuki)",
+        "福賀くるみ (CV: 鈴木愛奈)",
+        "10imAtJXms1Dx3MKJpXsrp",
+        "6812579036",
+        "416287132",
+        "UClhEcDvAfTHa4mo-Jvo5How",
+        "26183",
+        "Massive New Krew",
+        "1D3hV1Gke8LLRSn1aymglN"
+      ]
+    },
+    {
+      "id": "28521",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Original Soundtrack Vol. 1",
+      "artist": "Satoru Kousaki",
+      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2oM3bdyxeBxznohu4hj5Yx",
+      "apple": "https://music.apple.com/jp/album/6844395536?at=1001l384j&ct=website-the-apothecary-diaries-seas-ost1&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4d468f3e30ac988341d931ff7221ead2c56032ea@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-original-soundtrack-1",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack Vol. 1",
+        "TV アニメ『薬屋のひとりごと』第3期 オリジナル・サウンドトラック (Vol.1)",
+        "The Apothecary Diaries Season 3 Original Soundtrack (Vol.1)"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "The Pharmacist's Monologue",
+        "Drugstore Soliloquy",
+        "薬屋のひとりごと 第3期"
+      ],
+      "artistCandidates": [
+        "1137",
+        "Satoru Kousaki",
+        "神前暁",
+        "Satoru Kosaki",
+        "神前 暁",
+        "1IdRNuzZylVdtc9oA3wZTk",
+        "404614477",
+        "4663546",
+        "UCOeB9aeHgBVo6Tdpv3My_3w",
+        "725",
+        "Kevin Penkin",
+        "ケビン・ペンキン",
+        "4S33gEeiCjwfD1FJKfMT3Y",
+        "1113369160",
+        "10563699",
+        "UCmUdoXixFr4EffDIQkarfLg"
+      ]
+    },
     {
       "id": "28509",
       "anime": "The Apothecary Diaries: The Late Lady's Treasure",
@@ -215,129 +362,30 @@
         "164981917",
         "UCXletLKBp8lJsi7KpItRMNQ"
       ]
-    },
-    {
-      "id": "us_3562",
-      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-      "song": "honey mastered",
-      "artist": "Karen Araragi (CV: Eri Kitamura)",
-      "artistDisplay": "Karen Araragi (CV: Eri Kitamura)",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg",
-      "detailUrl": "",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "honey mastered"
-      ],
-      "animeCandidates": [
-        "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-        "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
-      ],
-      "artistCandidates": [
-        "26166",
-        "Karen Araragi (CV: Eri Kitamura)",
-        "阿良々木火憐（CV: 喜多村英梨）"
-      ]
-    },
-    {
-      "id": "27821",
-      "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-      "song": "SPIN",
-      "artist": "Kroi",
-      "artistDisplay": "Kroi",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/4ZXGrwziSkZg7vu9MojiYn",
-      "apple": "https://music.apple.com/nz/album/6810484114?i=6810484116&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/62f935a021ce799e1890dd2bacab33a446e03999@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "products",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "SPIN"
-      ],
-      "animeCandidates": [
-        "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-        "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd - 3rd STAGE",
-        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd - 3rd STAGE",
-        "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
-        "SBR",
-        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
-        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE"
-      ],
-      "artistCandidates": [
-        "14747",
-        "Kroi",
-        "4S8J8Nct8lHsbzAeNJXcJa",
-        "1439157589",
-        "52711252",
-        "UCssoAGLly9DaABecIZoht_g"
-      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "28520",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LOEcSY1E}c1YFEJ$xHsD$Sw}a#kB",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89@2xl.jpeg"
+    },
+    {
+      "id": "28521",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/4d468f3e30ac988341d931ff7221ead2c56032ea.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LDD9P%5Hngj_0[fdtAWX}P#PS5WF",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/4d468f3e30ac988341d931ff7221ead2c56032ea@2xl.jpeg"
+    },
     {
       "id": "28509",
       "thumbnailType": "string",
@@ -437,26 +485,6 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg"
-    },
-    {
-      "id": "28357",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L7BM=4-;004:01IU_2?a~qjbIBR+",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
-    },
-    {
-      "id": "27992",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/707fd0db5aeec803c5e71530f37d074ce87b58cb.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LLDcdT~DwJ-i_Ms=M|t3R+R*SwRS",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/707fd0db5aeec803c5e71530f37d074ce87b58cb@2xl.jpg"
     }
   ],
   "expectedHits": 269,
@@ -474,7 +502,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -490,7 +518,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -506,7 +534,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -522,7 +550,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -538,7 +566,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -554,7 +582,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -570,7 +598,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -586,7 +614,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -602,7 +630,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -618,7 +646,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -634,7 +662,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -650,7 +678,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -666,7 +694,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -682,7 +710,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -698,7 +726,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -714,7 +742,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -730,13 +758,161 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28899,
+      "nbHits": 28904,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "28520",
+      "anime": "FX Fighter Kurumi-chan",
+      "song": "$・¥・€ - Death Hardcore Remix",
+      "artist": "Kurumi Fukuga (CV: Aina Suzuki)",
+      "artistDisplay": "Kurumi Fukuga (CV: Aina Suzuki) & Massive New Krew",
+      "artistDisplayCount": 2,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/46egRJvi0MKYe7VEv58TPo",
+      "apple": "https://geo.music.apple.com/album/6836241529?i=6836241539&at=1001l384j&ct=website-fx-fighter-kurumi-chan-ed-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-ending-ep-12",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "$・¥・€ - Death Hardcore Remix",
+        "Dollar Yen Euro - Death Hardcore Remix"
+      ],
+      "animeCandidates": [
+        "FX Fighter Kurumi-chan",
+        "FX Senshi Kurumi-chan",
+        "FX戦士くるみちゃん"
+      ],
+      "artistCandidates": [
+        "24021",
+        "Kurumi Fukuga (CV: Aina Suzuki)",
+        "福賀くるみ (CV: 鈴木愛奈)",
+        "10imAtJXms1Dx3MKJpXsrp",
+        "6812579036",
+        "416287132",
+        "UClhEcDvAfTHa4mo-Jvo5How",
+        "26183",
+        "Massive New Krew",
+        "1D3hV1Gke8LLRSn1aymglN"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28521",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Original Soundtrack Vol. 1",
+      "artist": "Satoru Kousaki",
+      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2oM3bdyxeBxznohu4hj5Yx",
+      "apple": "https://music.apple.com/jp/album/6844395536?at=1001l384j&ct=website-the-apothecary-diaries-seas-ost1&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4d468f3e30ac988341d931ff7221ead2c56032ea@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-original-soundtrack-1",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack Vol. 1",
+        "TV アニメ『薬屋のひとりごと』第3期 オリジナル・サウンドトラック (Vol.1)",
+        "The Apothecary Diaries Season 3 Original Soundtrack (Vol.1)"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "The Pharmacist's Monologue",
+        "Drugstore Soliloquy",
+        "薬屋のひとりごと 第3期"
+      ],
+      "artistCandidates": [
+        "1137",
+        "Satoru Kousaki",
+        "神前暁",
+        "Satoru Kosaki",
+        "神前 暁",
+        "1IdRNuzZylVdtc9oA3wZTk",
+        "404614477",
+        "4663546",
+        "UCOeB9aeHgBVo6Tdpv3My_3w",
+        "725",
+        "Kevin Penkin",
+        "ケビン・ペンキン",
+        "4S33gEeiCjwfD1FJKfMT3Y",
+        "1113369160",
+        "10563699",
+        "UCmUdoXixFr4EffDIQkarfLg"
+      ]
+    },
     {
       "id": "28509",
       "anime": "The Apothecary Diaries: The Late Lady's Treasure",
@@ -2532,143 +2708,6 @@
         "UCOK1WCN-6ucanL1nO0ZmimA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "artist": "East of Eden",
-      "artistDisplay": "East of Eden",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
-      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ghost Sequence"
-      ],
-      "animeCandidates": [
-        "A Certain Dark Side's Item",
-        "Toaru Anbu no Item",
-        "Toaru Anbu no Shoujo Kyousei",
-        "とある暗部の少女共棲",
-        "A Certain Dark Item"
-      ],
-      "artistCandidates": [
-        "23856",
-        "East of Eden",
-        "East Of Eden",
-        "3lvaevDiFzsr9cUrMV8HYn",
-        "1696602595",
-        "107676",
-        "UCrGFuEGlsGSGtVmqlYlyDQg"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "27887",
-      "anime": "The Cold Sato-san is Only Sweet to Me",
-      "song": "Hatsukoi Reply",
-      "artist": "MARUMOCHI from HoneyWorks",
-      "artistDisplay": "MARUMOCHI from HoneyWorks & Sara Hoshikawa",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/57UeOQ9Ae6o6PdWU4nxzK3",
-      "apple": "https://geo.music.apple.com/album/6810162490?i=6810162494&at=1001l384j&ct=website-the-cold-sato-san-is-only-swe-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a19c5e2e1a82f0c92d603c79966d8bca62543e96@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-cold-sato-san-is-only-sweet-to-me-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Hatsukoi Reply",
-        "初恋リプライ",
-        "First Love Reply"
-      ],
-      "animeCandidates": [
-        "The Cold Sato-san is Only Sweet to Me",
-        "Shiotaiou no Satou-san ga Ore ni dake Amai",
-        "Aren't You Too Sweet Salt-God Sato-san?",
-        "塩対応の佐藤さんが俺にだけ甘い",
-        "Aren't You Too Sweet Salt-God Sato-san",
-        "Shioama"
-      ],
-      "artistCandidates": [
-        "16629",
-        "MARUMOCHI from HoneyWorks",
-        "6SE42YkzK2iVXMph1a3Hbp",
-        "1767973545",
-        "281706071",
-        "UCJxr7YkgS2mEZBFyq39Wkhg",
-        "24250",
-        "Sara Hoshikawa",
-        "星川サラ",
-        "1L3rnizraR5DcYjEhluZU9",
-        "409596672"
-      ],
-      "animethemesVideo": null
     }
   ],
   "sourceMetadataSamples": [
@@ -3199,6 +3238,20 @@
   ],
   "detailUrlSamples": [
     {
+      "id": "28520",
+      "anime": "FX Fighter Kurumi-chan",
+      "song": "$・¥・€ - Death Hardcore Remix",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-ending-ep-12"
+    },
+    {
+      "id": "28521",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Original Soundtrack Vol. 1",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-original-soundtrack-1"
+    },
+    {
       "id": "28509",
       "anime": "The Apothecary Diaries: The Late Lady's Treasure",
       "song": "Haru ga Tomori",
@@ -3393,23 +3446,157 @@
       "song": "Hatsukoi Reply",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/the-cold-sato-san-is-only-sweet-to-me-ending"
-    },
-    {
-      "id": "27940",
-      "anime": "Ao Ashi Season 2",
-      "song": "Triangle",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1"
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10"
     }
   ],
   "usableSamples": [
+    {
+      "id": "28520",
+      "anime": "FX Fighter Kurumi-chan",
+      "song": "$・¥・€ - Death Hardcore Remix",
+      "artist": "Kurumi Fukuga (CV: Aina Suzuki)",
+      "artistDisplay": "Kurumi Fukuga (CV: Aina Suzuki) & Massive New Krew",
+      "artistDisplayCount": 2,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/46egRJvi0MKYe7VEv58TPo",
+      "apple": "https://geo.music.apple.com/album/6836241529?i=6836241539&at=1001l384j&ct=website-fx-fighter-kurumi-chan-ed-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-ending-ep-12",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "$・¥・€ - Death Hardcore Remix",
+        "Dollar Yen Euro - Death Hardcore Remix"
+      ],
+      "animeCandidates": [
+        "FX Fighter Kurumi-chan",
+        "FX Senshi Kurumi-chan",
+        "FX戦士くるみちゃん"
+      ],
+      "artistCandidates": [
+        "24021",
+        "Kurumi Fukuga (CV: Aina Suzuki)",
+        "福賀くるみ (CV: 鈴木愛奈)",
+        "10imAtJXms1Dx3MKJpXsrp",
+        "6812579036",
+        "416287132",
+        "UClhEcDvAfTHa4mo-Jvo5How",
+        "26183",
+        "Massive New Krew",
+        "1D3hV1Gke8LLRSn1aymglN"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28521",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Original Soundtrack Vol. 1",
+      "artist": "Satoru Kousaki",
+      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2oM3bdyxeBxznohu4hj5Yx",
+      "apple": "https://music.apple.com/jp/album/6844395536?at=1001l384j&ct=website-the-apothecary-diaries-seas-ost1&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4d468f3e30ac988341d931ff7221ead2c56032ea@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-original-soundtrack-1",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack Vol. 1",
+        "TV アニメ『薬屋のひとりごと』第3期 オリジナル・サウンドトラック (Vol.1)",
+        "The Apothecary Diaries Season 3 Original Soundtrack (Vol.1)"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "The Pharmacist's Monologue",
+        "Drugstore Soliloquy",
+        "薬屋のひとりごと 第3期"
+      ],
+      "artistCandidates": [
+        "1137",
+        "Satoru Kousaki",
+        "神前暁",
+        "Satoru Kosaki",
+        "神前 暁",
+        "1IdRNuzZylVdtc9oA3wZTk",
+        "404614477",
+        "4663546",
+        "UCOeB9aeHgBVo6Tdpv3My_3w",
+        "725",
+        "Kevin Penkin",
+        "ケビン・ペンキン",
+        "4S33gEeiCjwfD1FJKfMT3Y",
+        "1113369160",
+        "10563699",
+        "UCmUdoXixFr4EffDIQkarfLg"
+      ]
+    },
     {
       "id": "28509",
       "anime": "The Apothecary Diaries: The Late Lady's Treasure",
@@ -5241,143 +5428,25 @@
         "409596672"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "27940",
-      "anime": "Ao Ashi Season 2",
-      "song": "Triangle",
-      "artist": "Ai Higuchi",
-      "artistDisplay": "Ai Higuchi",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
-      "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e3f333b6a543fc5234d1113bdffe4a3f6b67cebe@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Triangle",
-        "トライアングル"
-      ],
-      "animeCandidates": [
-        "Ao Ashi Season 2",
-        "アオアシ Season2",
-        "Aoashi Season 2"
-      ],
-      "artistCandidates": [
-        "712",
-        "Ai Higuchi",
-        "ヒグチアイ",
-        "4GxWcui9BlMJH9VOOK5wav",
-        "328815944",
-        "46988452",
-        "UC8aw_ot8rVqpwRoN_DGkSTA",
-        "25509",
-        "ShoPro Anime Channel",
-        "ShoProアニメチャンネル",
-        "UC-cXutYzvqARF5wNKx1KCNA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "artist": "Tsuneo Imahori",
-      "artistDisplay": "Tsuneo Imahori",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "10"
-      ],
-      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
-      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending-ep-10",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Leaving the City"
-      ],
-      "animeCandidates": [
-        "Cyberpunk: Edgerunners 2",
-        "サイバーパンク エッジランナーズ2",
-        "Cyberpunk Edgerunners 2"
-      ],
-      "artistCandidates": [
-        "1837",
-        "Tsuneo Imahori",
-        "今堀恒雄",
-        "5pfYZjQ34Czl0aQcWxQSmp",
-        "370520870",
-        "11976226",
-        "UC7RtDBi02SYEqSUKn2Qf3Uw"
-      ],
-      "animethemesVideo": null
     }
   ],
   "platformSamples": [
+    {
+      "id": "28520",
+      "anime": "FX Fighter Kurumi-chan",
+      "song": "$・¥・€ - Death Hardcore Remix",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/46egRJvi0MKYe7VEv58TPo",
+      "apple": "https://geo.music.apple.com/album/6836241529?i=6836241539&at=1001l384j&ct=website-fx-fighter-kurumi-chan-ed-ep-12&app=music"
+    },
+    {
+      "id": "28521",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Original Soundtrack Vol. 1",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/2oM3bdyxeBxznohu4hj5Yx",
+      "apple": "https://music.apple.com/jp/album/6844395536?at=1001l384j&ct=website-the-apothecary-diaries-seas-ost1&app=music"
+    },
     {
       "id": "28509",
       "anime": "The Apothecary Diaries: The Late Lady's Treasure",
@@ -5601,22 +5670,6 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/57UeOQ9Ae6o6PdWU4nxzK3",
       "apple": "https://geo.music.apple.com/album/6810162490?i=6810162494&at=1001l384j&ct=website-the-cold-sato-san-is-only-swe-ed&app=music"
-    },
-    {
-      "id": "27940",
-      "anime": "Ao Ashi Season 2",
-      "song": "Triangle",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
-      "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music"
-    },
-    {
-      "id": "28154",
-      "anime": "Cyberpunk: Edgerunners 2",
-      "song": "Leaving the City",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/0lHVPDGpCFUO6ecDDt2NJf",
-      "apple": "https://geo.music.apple.com/album/6822405484?i=6822406532&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed-ep-10&app=music"
     }
   ]
 }

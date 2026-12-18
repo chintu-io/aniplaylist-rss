@@ -23481,7 +23481,7 @@
     "spotify": "https://open.spotify.com/album/2oM3bdyxeBxznohu4hj5Yx",
     "apple": "https://music.apple.com/jp/album/6844395536?at=1001l384j&ct=website-the-apothecary-diaries-seas-ost1&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4d468f3e30ac988341d931ff7221ead2c56032ea@2xl.jpeg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-original-soundtrack-1",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -23508,8 +23508,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
-      "web",
+      "other_link_ids",
       "unreleased",
       "objectID"
     ],
@@ -23533,15 +23534,15 @@
       "神前 暁",
       "1IdRNuzZylVdtc9oA3wZTk",
       "404614477",
+      "4663546",
+      "UCOeB9aeHgBVo6Tdpv3My_3w",
       "725",
       "Kevin Penkin",
       "ケビン・ペンキン",
       "4S33gEeiCjwfD1FJKfMT3Y",
       "1113369160",
-      "5917",
-      "Alisa Okehazama",
-      "桶狭間ありさ",
-      "Arisa Okehazama"
+      "10563699",
+      "UCmUdoXixFr4EffDIQkarfLg"
     ],
     "firstSeen": "2026-12-17T16:29:25.000Z"
   },
@@ -23558,9 +23559,9 @@
       "12"
     ],
     "spotify": "https://open.spotify.com/track/46egRJvi0MKYe7VEv58TPo",
-    "apple": "https://music.apple.com/nz/album/6836241529?i=6836241539&at=1001l384j&ct=website-fx-fighter-kurumi-chan-ed-ep-12&app=music",
+    "apple": "https://geo.music.apple.com/album/6836241529?i=6836241539&at=1001l384j&ct=website-fx-fighter-kurumi-chan-ed-ep-12&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89@2xl.jpeg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-ending-ep-12",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -23587,9 +23588,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
       "other_link_ids",
-      "web",
       "unreleased",
       "objectID"
     ],
@@ -23609,6 +23610,7 @@
       "10imAtJXms1Dx3MKJpXsrp",
       "6812579036",
       "416287132",
+      "UClhEcDvAfTHa4mo-Jvo5How",
       "26183",
       "Massive New Krew",
       "1D3hV1Gke8LLRSn1aymglN"
@@ -23627,9 +23629,9 @@
     "kindLabel": "Theme Song",
     "episodes": [],
     "spotify": "https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd",
-    "apple": "https://music.apple.com/nz/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music",
+    "apple": "https://geo.music.apple.com/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-theme-song",
     "season": "Winter 2027",
     "rawKeys": [
       "id",
@@ -23655,9 +23657,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
       "other_link_ids",
-      "web",
       "unreleased",
       "objectID"
     ],
@@ -23678,7 +23680,8 @@
       "紫 今",
       "0iWST9kIo1KHBRQ5mYAqmY",
       "1599545168",
-      "248520532"
+      "248520532",
+      "UC3atnuaadwis0OEvtk0p_aA"
     ],
     "firstSeen": "2026-12-17T16:29:25.000Z"
   }
