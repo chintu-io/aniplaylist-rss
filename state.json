@@ -11932,7 +11932,7 @@
     "season": "Fall 2026",
     "id": "27928",
     "anime": "Vertex Force",
-    "song": "Original Soundtrack Vol.1",
+    "song": "Original Soundtrack Vol. 1",
     "artist": "Nobuaki Nobusawa",
     "kind": "OST",
     "spotify": "https://open.spotify.com/album/51XcFLF5VZtoTKvwnByXfm",
@@ -11964,14 +11964,13 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
     ],
     "titleCandidates": [
-      "Original Soundtrack Vol.1",
-      "バーテックスフォース オリジナルサウンドトラック Vol.1"
+      "Original Soundtrack Vol. 1",
+      "バーテックスフォース オリジナルサウンドトラック Vol. 1"
     ],
     "animeCandidates": [
       "Vertex Force",
@@ -23689,5 +23688,67 @@
       "UC3atnuaadwis0OEvtk0p_aA"
     ],
     "firstSeen": "2026-12-17T16:29:25.000Z"
+  },
+  "caa0c5624a469984": {
+    "id": "28524",
+    "anime": "Vertex Force",
+    "song": "Original Soundtrack Vol. 3",
+    "artist": "Nobuaki Nobusawa",
+    "artistDisplay": "Nobuaki Nobusawa",
+    "artistDisplayCount": 1,
+    "kind": "OST",
+    "kindLabel": "OST",
+    "episodes": [],
+    "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
+    "apple": "https://music.apple.com/nz/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
+    "detailUrl": "",
+    "season": "Fall 2026",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "song_number",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "tags",
+      "web",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "Original Soundtrack Vol. 3",
+      "バーテックスフォース オリジナルサウンドトラック Vol. 3"
+    ],
+    "animeCandidates": [
+      "Vertex Force",
+      "バーテックスフォース"
+    ],
+    "artistCandidates": [
+      "1003",
+      "Nobuaki Nobusawa",
+      "信澤宣明",
+      "4q4tYjUtx81Sfmm17JkH5I",
+      "877551022"
+    ],
+    "firstSeen": "2026-12-19T17:52:32.000Z"
   }
 }
