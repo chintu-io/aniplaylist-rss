@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 126,
+  "resultCount": 129,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
-  "jsonResponses": 18,
-  "algoliaResponses": 8,
-  "hitArrays": 16,
-  "rawHits": 126,
-  "uniqueHits": 126,
-  "normalized": 126,
+  "jsonResponses": 20,
+  "algoliaResponses": 9,
+  "hitArrays": 18,
+  "rawHits": 129,
+  "uniqueHits": 129,
+  "normalized": 129,
   "withSpotify": 7,
   "withApple": 7,
   "withDetailUrl": 7,
   "resolvedSpotify": 7,
-  "recordThumbnails": 126,
+  "recordThumbnails": 129,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -201,6 +201,54 @@
       ]
     },
     {
+      "id": "us_3575",
+      "anime": "Aikatsu Stars!: Hoshiboshi no Progress",
+      "song": "Original Soundtrack",
+      "artist": "",
+      "artistDisplay": "",
+      "artistDisplayCount": 0,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "Aikatsu Stars!: Hoshiboshi no Progress",
+        "アイカツスターズ！ ～星々のProgress～",
+        "Aikatsu Stars: Progress of Stars"
+      ],
+      "artistCandidates": []
+    },
+    {
       "id": "us_3568",
       "anime": "Bride of the Barrier Master",
       "song": "Koishiteru,",
@@ -267,65 +315,6 @@
         "Yoh Kamiyama",
         "神山羊"
       ]
-    },
-    {
-      "id": "us_3564",
-      "anime": "BanG Dream! It's MyGO!!!!! / Ave Mujica",
-      "song": "Ijiwaru",
-      "artist": "MyGO!!!!!",
-      "artistDisplay": "MyGO!!!!!",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ijiwaru",
-        "いじわる"
-      ],
-      "animeCandidates": [
-        "BanG Dream! It's MyGO!!!!! / Ave Mujica",
-        "BanG Dream! It's MyGO!!!!! BanG Dream! Ave Mujica 続編",
-        "BanG Dream! MyGO!!!!! / Ave Mujica"
-      ],
-      "artistCandidates": [
-        "14386",
-        "MyGO!!!!!",
-        "5o5tkWvWYdyyAKhNr8vlMq",
-        "1653702916",
-        "186623207",
-        "UCnLzMFzqZHQBFXji4nZXk_w"
-      ]
     }
   ],
   "errors": [],
@@ -361,6 +350,16 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg"
     },
     {
+      "id": "us_3575",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LJJ[G9o~1BRo03r;+exZEVS5^xt6",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d@2xl.jpg"
+    },
+    {
       "id": "us_3568",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/1b7e9393cf2db813c20fed8a4cc2f7a0c7a1c08b.jpg",
@@ -369,6 +368,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/1b7e9393cf2db813c20fed8a4cc2f7a0c7a1c08b@2xl.jpg"
+    },
+    {
+      "id": "us_3574",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/711ccd10b142d09552c40be0cfd55f3bc8c5bc40.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LAEWdmak6]8y8xpd_M%LQT.8xcM{",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/711ccd10b142d09552c40be0cfd55f3bc8c5bc40@2xl.jpg"
     },
     {
       "id": "us_3564",
@@ -429,44 +438,24 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
-    },
-    {
-      "id": "us_3567",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/64bf4cf8999e05ebc9e225da4be0071bf4768a17.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LgG+2SR-E2oy~qWBIUofx]aeniWB",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/64bf4cf8999e05ebc9e225da4be0071bf4768a17@2xl.jpg"
-    },
-    {
-      "id": "us_3555",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/5d107bfaf5d530ddc4c4db64ba42d1cd3bd7e095.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LFOMG{n7*dDi_KDn+DV?XWM~M|WA",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/5d107bfaf5d530ddc4c4db64ba42d1cd3bd7e095@2xl.jpg"
     }
   ],
-  "expectedHits": 126,
-  "expectedPages": 8,
-  "receivedPages": 8,
+  "expectedHits": 129,
+  "expectedPages": 9,
+  "receivedPages": 9,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 126,
+      "nbHits": 129,
       "hitsPerPage": 16,
-      "nbPages": 8,
+      "nbPages": 9,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28904,
+      "nbHits": 28908,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -474,15 +463,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 126,
+      "nbHits": 129,
       "hitsPerPage": 16,
-      "nbPages": 8,
+      "nbPages": 9,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28904,
+      "nbHits": 28908,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -490,15 +479,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 126,
+      "nbHits": 129,
       "hitsPerPage": 16,
-      "nbPages": 8,
+      "nbPages": 9,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28904,
+      "nbHits": 28908,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -506,15 +495,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 126,
+      "nbHits": 129,
       "hitsPerPage": 16,
-      "nbPages": 8,
+      "nbPages": 9,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28904,
+      "nbHits": 28908,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -522,15 +511,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 126,
+      "nbHits": 129,
       "hitsPerPage": 16,
-      "nbPages": 8,
+      "nbPages": 9,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28904,
+      "nbHits": 28908,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -538,15 +527,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 126,
+      "nbHits": 129,
       "hitsPerPage": 16,
-      "nbPages": 8,
+      "nbPages": 9,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28904,
+      "nbHits": 28908,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -554,15 +543,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 126,
+      "nbHits": 129,
       "hitsPerPage": 16,
-      "nbPages": 8,
+      "nbPages": 9,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28904,
+      "nbHits": 28908,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -570,15 +559,31 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 126,
+      "nbHits": 129,
       "hitsPerPage": 16,
-      "nbPages": 8,
-      "count": 14
+      "nbPages": 9,
+      "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28904,
+      "nbHits": 28908,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 8,
+      "nbHits": 129,
+      "hitsPerPage": 16,
+      "nbPages": 9,
+      "count": 1
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 28908,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -764,6 +769,54 @@
       ]
     },
     {
+      "id": "us_3575",
+      "anime": "Aikatsu Stars!: Hoshiboshi no Progress",
+      "song": "Original Soundtrack",
+      "artist": "",
+      "artistDisplay": "",
+      "artistDisplayCount": 0,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "Aikatsu Stars!: Hoshiboshi no Progress",
+        "アイカツスターズ！ ～星々のProgress～",
+        "Aikatsu Stars: Progress of Stars"
+      ],
+      "artistCandidates": []
+    },
+    {
       "id": "us_3568",
       "anime": "Bride of the Barrier Master",
       "song": "Koishiteru,",
@@ -829,6 +882,63 @@
         "2693",
         "Yoh Kamiyama",
         "神山羊"
+      ]
+    },
+    {
+      "id": "us_3574",
+      "anime": "Sakamoto Days 2nd Season",
+      "song": "MARK",
+      "artist": "WurtS",
+      "artistDisplay": "WurtS",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/711ccd10b142d09552c40be0cfd55f3bc8c5bc40@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "MARK"
+      ],
+      "animeCandidates": [
+        "Sakamoto Days 2nd Season",
+        "SAKAMOTO DAYS 第2期",
+        "Sakamoto Days Season 2"
+      ],
+      "artistCandidates": [
+        "14247",
+        "WurtS",
+        "6oued35Hkg7GIEXqVfBrQK",
+        "1539148264",
+        "124263812",
+        "UC6H_7uSepAzrlayBjAb9rrg"
       ]
     },
     {
@@ -1188,6 +1298,59 @@
         "283473471",
         "333628081",
         "UCN6CRLFQD6VmYzSE2zsIjyw"
+      ]
+    },
+    {
+      "id": "us_3571",
+      "anime": "Mairimashita! Iruma-kun: If Episode of Mafia",
+      "song": "Target & Iris",
+      "artist": "Billyrrom",
+      "artistDisplay": "Billyrrom",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bc56730f909f36ef78241abe77727c72c891fab1@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Target & Iris"
+      ],
+      "animeCandidates": [
+        "Mairimashita! Iruma-kun: If Episode of Mafia",
+        "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "魔入りました!入間くん if Episode of 魔フィア"
+      ],
+      "artistCandidates": [
+        "26218",
+        "Billyrrom"
       ]
     },
     {
@@ -2202,208 +2365,6 @@
         "13290779",
         "UCnZK-AT0Yrx8uXcFRqUy87g"
       ]
-    },
-    {
-      "id": "27894",
-      "anime": "Inherit the Winds",
-      "song": "Jinsuke no Theme",
-      "artist": "Shigeru Kishida",
-      "artistDisplay": "Shigeru Kishida",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/2ITxTFvNQ5LkODTM1kmnXF",
-      "apple": "https://geo.music.apple.com/album/6807781215?at=1001l384j&ct=website-inherit-the-winds-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "substitute",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Jinsuke no Theme",
-        "迅助のテーマ"
-      ],
-      "animeCandidates": [
-        "Inherit the Winds",
-        "Kaze wo Tsugumono",
-        "風を継ぐもの",
-        "Kazetsugu"
-      ],
-      "artistCandidates": [
-        "1277",
-        "Shigeru Kishida",
-        "岸田繁",
-        "62TpalmxXUjLKyxJUgZt6W",
-        "219771500",
-        "4897530",
-        "UCE7UTii69j5WCDZSWgkIjiw"
-      ]
-    },
-    {
-      "id": "28315",
-      "anime": "Inherit the Winds",
-      "song": "Jokyoku \"Reimei\"",
-      "artist": "Shigeru Kishida",
-      "artistDisplay": "Shigeru Kishida",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/4PGsYpXx7jjqfio1qlWc8N",
-      "apple": "https://geo.music.apple.com/album/6828269476?at=1001l384j&ct=website-inherit-the-winds-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/eff3c11c29034611350289f7982b84784c96c1c6@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack-jokyoku-reimei",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "substitute",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Jokyoku \"Reimei\"",
-        "序曲『黎明』",
-        "Overture: Dawn"
-      ],
-      "animeCandidates": [
-        "Inherit the Winds",
-        "Kaze wo Tsugumono",
-        "風を継ぐもの",
-        "Kazetsugu"
-      ],
-      "artistCandidates": [
-        "1277",
-        "Shigeru Kishida",
-        "岸田繁",
-        "62TpalmxXUjLKyxJUgZt6W",
-        "219771500",
-        "4897530",
-        "UCE7UTii69j5WCDZSWgkIjiw"
-      ]
-    },
-    {
-      "id": "28075",
-      "anime": "Inherit the Winds",
-      "song": "Namida no Kawa",
-      "artist": "Hitsujibungaku",
-      "artistDisplay": "Hitsujibungaku & Quruli",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/7nTfLzbYOOti4DFHD0s7bG",
-      "apple": "https://geo.music.apple.com/album/6816009943?i=6816009946&at=1001l384j&ct=website-inherit-the-winds-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9002c8857d927eda5b925958cfd75d5176e38685@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-ending",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Namida no Kawa",
-        "涙の河"
-      ],
-      "animeCandidates": [
-        "Inherit the Winds",
-        "Kaze wo Tsugumono",
-        "風を継ぐもの",
-        "Kazetsugu"
-      ],
-      "artistCandidates": [
-        "7233",
-        "Hitsujibungaku",
-        "羊文学",
-        "6S8w5rLsEwjN21jQeRES0n",
-        "1281384242",
-        "13290779",
-        "UCnZK-AT0Yrx8uXcFRqUy87g",
-        "315",
-        "Quruli",
-        "26WuprsX7JRG69T0PXkze4",
-        "105025123",
-        "418290562",
-        "UCLIFRNQRDAaD5H4REYsRdmA"
-      ],
-      "animethemesVideo": null
     }
   ],
   "sourceMetadataSamples": [],
