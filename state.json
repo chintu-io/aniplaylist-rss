@@ -14318,7 +14318,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -14450,7 +14449,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -21697,7 +21695,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -21899,7 +21896,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "tags",
       "other_link_ids",
       "unreleased",

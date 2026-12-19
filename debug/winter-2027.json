@@ -1483,72 +1483,6 @@
       ]
     },
     {
-      "id": "28320",
-      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-      "song": "Sai",
-      "artist": "LIL LEAGUE from EXILE TRIBE",
-      "artistDisplay": "LIL LEAGUE from EXILE TRIBE",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
-      "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sai",
-        "賽"
-      ],
-      "animeCandidates": [
-        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-        "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
-        "Another World Munchkin: Conquering the Dungeon as the Strongest and the Fastest with Only 1 HP",
-        "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
-        "Otherworldly Munchkin"
-      ],
-      "artistCandidates": [
-        "15798",
-        "LIL LEAGUE from EXILE TRIBE",
-        "6B51WqiWwRf7LytXwWhmHJ",
-        "1659320546",
-        "221568625",
-        "UCBX8q1IAtEBE5-ZGVdS1HbA"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "us_3550",
       "anime": "Arcanadea",
       "song": "Dear You",
@@ -2143,6 +2077,71 @@
       ]
     },
     {
+      "id": "28320",
+      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+      "song": "Sai",
+      "artist": "LIL LEAGUE from EXILE TRIBE",
+      "artistDisplay": "LIL LEAGUE from EXILE TRIBE",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
+      "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Sai",
+        "賽"
+      ],
+      "animeCandidates": [
+        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+        "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+        "Another World Munchkin: Conquering the Dungeon as the Strongest and the Fastest with Only 1 HP",
+        "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
+        "Otherworldly Munchkin"
+      ],
+      "artistCandidates": [
+        "15798",
+        "LIL LEAGUE from EXILE TRIBE",
+        "6B51WqiWwRf7LytXwWhmHJ",
+        "1659320546",
+        "221568625",
+        "UCBX8q1IAtEBE5-ZGVdS1HbA"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "28302",
       "anime": "ghost / Yoru no Hate",
       "song": "Sugar",
@@ -2417,18 +2416,18 @@
       "detailUrl": "https://aniplaylist.com/play/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-theme-song"
     },
     {
-      "id": "28320",
-      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-      "song": "Sai",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening"
-    },
-    {
       "id": "27297",
       "anime": "The Guy She Was Interested in Wasn't a Guy at All",
       "song": "Breed",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/the-guy-she-was-interested-in-wasnt-a-guy-at-all-opening"
+    },
+    {
+      "id": "28320",
+      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+      "song": "Sai",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening"
     },
     {
       "id": "28302",
@@ -2527,72 +2526,6 @@
       ]
     },
     {
-      "id": "28320",
-      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-      "song": "Sai",
-      "artist": "LIL LEAGUE from EXILE TRIBE",
-      "artistDisplay": "LIL LEAGUE from EXILE TRIBE",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
-      "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sai",
-        "賽"
-      ],
-      "animeCandidates": [
-        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-        "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
-        "Another World Munchkin: Conquering the Dungeon as the Strongest and the Fastest with Only 1 HP",
-        "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
-        "Otherworldly Munchkin"
-      ],
-      "artistCandidates": [
-        "15798",
-        "LIL LEAGUE from EXILE TRIBE",
-        "6B51WqiWwRf7LytXwWhmHJ",
-        "1659320546",
-        "221568625",
-        "UCBX8q1IAtEBE5-ZGVdS1HbA"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "27297",
       "anime": "The Guy She Was Interested in Wasn't a Guy at All",
       "song": "Breed",
@@ -2652,6 +2585,71 @@
         "112018",
         "415",
         "UCrPe3hLA51968GwxHSZ1llw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28320",
+      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+      "song": "Sai",
+      "artist": "LIL LEAGUE from EXILE TRIBE",
+      "artistDisplay": "LIL LEAGUE from EXILE TRIBE",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
+      "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Sai",
+        "賽"
+      ],
+      "animeCandidates": [
+        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+        "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+        "Another World Munchkin: Conquering the Dungeon as the Strongest and the Fastest with Only 1 HP",
+        "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
+        "Otherworldly Munchkin"
+      ],
+      "artistCandidates": [
+        "15798",
+        "LIL LEAGUE from EXILE TRIBE",
+        "6B51WqiWwRf7LytXwWhmHJ",
+        "1659320546",
+        "221568625",
+        "UCBX8q1IAtEBE5-ZGVdS1HbA"
       ],
       "animethemesVideo": null
     },
@@ -2930,20 +2928,20 @@
       "apple": "https://geo.music.apple.com/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music"
     },
     {
-      "id": "28320",
-      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-      "song": "Sai",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
-      "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music"
-    },
-    {
       "id": "27297",
       "anime": "The Guy She Was Interested in Wasn't a Guy at All",
       "song": "Breed",
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/5mJGLBNJM0GULqAoL5mb9C",
       "apple": "https://music.apple.com/us/album/1586410660?i=1586410664&at=1001l384j&ct=website-the-guy-she-was-interested-in-op&app=music"
+    },
+    {
+      "id": "28320",
+      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+      "song": "Sai",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
+      "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music"
     },
     {
       "id": "28302",
