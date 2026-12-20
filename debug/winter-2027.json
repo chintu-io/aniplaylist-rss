@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 129,
+  "resultCount": 133,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 20,
   "algoliaResponses": 9,
   "hitArrays": 18,
-  "rawHits": 129,
-  "uniqueHits": 129,
-  "normalized": 129,
+  "rawHits": 133,
+  "uniqueHits": 133,
+  "normalized": 133,
   "withSpotify": 7,
   "withApple": 7,
   "withDetailUrl": 7,
   "resolvedSpotify": 7,
-  "recordThumbnails": 129,
+  "recordThumbnails": 133,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -201,6 +201,66 @@
       ]
     },
     {
+      "id": "us_3579",
+      "anime": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+      "song": "Gu-Pan",
+      "artist": "Pilaf Alien",
+      "artistDisplay": "Pilaf Alien",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a1a6adb81cf93a9f6aa9a35b8ae274b0a48b69a6@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Gu-Pan"
+      ],
+      "animeCandidates": [
+        "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+        "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+        "Mashle 3rd Season",
+        "マッシュル-MASHLE- 続編 三魔対争神覚者最終試験編"
+      ],
+      "artistCandidates": [
+        "19727",
+        "Pilaf Alien",
+        "ピラフ星人",
+        "Pilaf Seijin",
+        "7LCvObtg5MA10WBd4DiK1E",
+        "1734364866",
+        "256950812",
+        "UCFfk80ABZlG0C0zDIXHPACA"
+      ]
+    },
+    {
       "id": "us_3575",
       "anime": "Aikatsu Stars!: Hoshiboshi no Progress",
       "song": "Original Soundtrack",
@@ -247,74 +307,6 @@
         "Aikatsu Stars: Progress of Stars"
       ],
       "artistCandidates": []
-    },
-    {
-      "id": "us_3568",
-      "anime": "Bride of the Barrier Master",
-      "song": "Koishiteru,",
-      "artist": "MAISONdes",
-      "artistDisplay": "MAISONdes, DAZBEE & Yoh Kamiyama",
-      "artistDisplayCount": 3,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1b7e9393cf2db813c20fed8a4cc2f7a0c7a1c08b@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Koishiteru,",
-        "恋してる、"
-      ],
-      "animeCandidates": [
-        "Bride of the Barrier Master",
-        "Kekkaishi no Ichirinka",
-        "結界師の一輪華"
-      ],
-      "artistCandidates": [
-        "13117",
-        "MAISONdes",
-        "7LTiBdByoaUd329wCpmMcM",
-        "1551768752",
-        "123769252",
-        "UC8_DFGziuc7PCaiTbpu5pxQ",
-        "13553",
-        "DAZBEE",
-        "ダズビー",
-        "1m0fLOy3wFNcSpwKn75qJz",
-        "1250364643",
-        "14186311",
-        "UCWVicaoco6MB5EV1zg2H6kw",
-        "2693",
-        "Yoh Kamiyama",
-        "神山羊"
-      ]
     }
   ],
   "errors": [],
@@ -348,6 +340,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg"
+    },
+    {
+      "id": "us_3579",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/a1a6adb81cf93a9f6aa9a35b8ae274b0a48b69a6.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LiLgUX_Lw~M}IBNZ-,EMo{f5RjR*",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/a1a6adb81cf93a9f6aa9a35b8ae274b0a48b69a6@2xl.jpg"
     },
     {
       "id": "us_3575",
@@ -410,6 +412,16 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg"
     },
     {
+      "id": "us_3578",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/a1a6adb81cf93a9f6aa9a35b8ae274b0a48b69a6.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LiLgUX_Lw~M}IBNZ-,EMo{f5RjR*",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/a1a6adb81cf93a9f6aa9a35b8ae274b0a48b69a6@2xl.jpg"
+    },
+    {
       "id": "us_3557",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
@@ -418,36 +430,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
-    },
-    {
-      "id": "us_3556",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L5C5;t=_009G00bcp0OY.A$iR50L",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
-    },
-    {
-      "id": "us_3571",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/bc56730f909f36ef78241abe77727c72c891fab1.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LCBo:vJB00W9HvNa_4Ri-?V@9Fxu",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/bc56730f909f36ef78241abe77727c72c891fab1@2xl.jpg"
     }
   ],
-  "expectedHits": 129,
+  "expectedHits": 133,
   "expectedPages": 9,
   "receivedPages": 9,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 129,
+      "nbHits": 133,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -455,7 +447,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28910,
+      "nbHits": 28929,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -463,7 +455,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 129,
+      "nbHits": 133,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -471,7 +463,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28910,
+      "nbHits": 28929,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -479,7 +471,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 129,
+      "nbHits": 133,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -487,7 +479,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28910,
+      "nbHits": 28929,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -495,7 +487,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 129,
+      "nbHits": 133,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -503,7 +495,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28910,
+      "nbHits": 28929,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -511,7 +503,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 129,
+      "nbHits": 133,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -519,7 +511,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28910,
+      "nbHits": 28929,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -527,7 +519,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 129,
+      "nbHits": 133,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -535,7 +527,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28910,
+      "nbHits": 28929,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -543,7 +535,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 129,
+      "nbHits": 133,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -551,7 +543,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28910,
+      "nbHits": 28929,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -559,7 +551,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 129,
+      "nbHits": 133,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -567,7 +559,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28910,
+      "nbHits": 28929,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -575,15 +567,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 129,
+      "nbHits": 133,
       "hitsPerPage": 16,
       "nbPages": 9,
-      "count": 1
+      "count": 5
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28910,
+      "nbHits": 28929,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -766,6 +758,66 @@
       "artistCandidates": [
         "26140",
         "LIGHTSUM"
+      ]
+    },
+    {
+      "id": "us_3579",
+      "anime": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+      "song": "Gu-Pan",
+      "artist": "Pilaf Alien",
+      "artistDisplay": "Pilaf Alien",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a1a6adb81cf93a9f6aa9a35b8ae274b0a48b69a6@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Gu-Pan"
+      ],
+      "animeCandidates": [
+        "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+        "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+        "Mashle 3rd Season",
+        "マッシュル-MASHLE- 続編 三魔対争神覚者最終試験編"
+      ],
+      "artistCandidates": [
+        "19727",
+        "Pilaf Alien",
+        "ピラフ星人",
+        "Pilaf Seijin",
+        "7LCvObtg5MA10WBd4DiK1E",
+        "1734364866",
+        "256950812",
+        "UCFfk80ABZlG0C0zDIXHPACA"
       ]
     },
     {
@@ -1115,6 +1167,64 @@
       ]
     },
     {
+      "id": "us_3578",
+      "anime": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+      "song": "I'm not the Villain",
+      "artist": "HANA",
+      "artistDisplay": "HANA",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a1a6adb81cf93a9f6aa9a35b8ae274b0a48b69a6@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "I'm not the Villain"
+      ],
+      "animeCandidates": [
+        "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+        "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+        "Mashle 3rd Season",
+        "マッシュル-MASHLE- 続編 三魔対争神覚者最終試験編"
+      ],
+      "artistCandidates": [
+        "19518",
+        "HANA",
+        "7fmXV2O48buswss04YetaN",
+        "1792783458",
+        "300587011",
+        "UCVznsJmPM4qyjLYyORcu0Tg"
+      ]
+    },
+    {
       "id": "us_3557",
       "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
       "song": "Kagami",
@@ -1239,6 +1349,122 @@
         "283473471",
         "333628081",
         "UCN6CRLFQD6VmYzSE2zsIjyw"
+      ]
+    },
+    {
+      "id": "us_3577",
+      "anime": "Akane-banashi 2nd Season",
+      "song": "Hito ni",
+      "artist": "SUPER BEAVER",
+      "artistDisplay": "SUPER BEAVER",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/cbfe8876cdf572086cd888b85ed85758bd961be1@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Hito ni",
+        "ひとに"
+      ],
+      "animeCandidates": [
+        "Akane-banashi 2nd Season",
+        "あかね噺 第2期",
+        "Akane-banashi Season 2"
+      ],
+      "artistCandidates": [
+        "1554",
+        "SUPER BEAVER",
+        "0SMhG4gXGD4gzLMMz08cQU",
+        "207340886",
+        "1878991",
+        "UCv0UWX7TdthyRGm7B05kKlQ"
+      ]
+    },
+    {
+      "id": "us_3576",
+      "anime": "Akane-banashi 2nd Season",
+      "song": "Miserarete Shimatta",
+      "artist": "SUPER BEAVER",
+      "artistDisplay": "SUPER BEAVER",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/cbfe8876cdf572086cd888b85ed85758bd961be1@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Miserarete Shimatta",
+        "魅せられてしまった"
+      ],
+      "animeCandidates": [
+        "Akane-banashi 2nd Season",
+        "あかね噺 第2期",
+        "Akane-banashi Season 2"
+      ],
+      "artistCandidates": [
+        "1554",
+        "SUPER BEAVER",
+        "0SMhG4gXGD4gzLMMz08cQU",
+        "207340886",
+        "1878991",
+        "UCv0UWX7TdthyRGm7B05kKlQ"
       ]
     },
     {
@@ -2123,249 +2349,6 @@
         "1524318838",
         "224043525",
         "UCJI8ldaIM5VGPh_4SkoSRoA"
-      ]
-    },
-    {
-      "id": "us_3544",
-      "anime": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
-      "song": "No Eden",
-      "artist": "Leo Ieiri",
-      "artistDisplay": "Leo Ieiri",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/afc85eb98a73b6aed2d9c7aff93f0e8e26f5fb2b@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "No Eden"
-      ],
-      "animeCandidates": [
-        "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
-        "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
-        "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
-        "Iseleve"
-      ],
-      "artistCandidates": [
-        "176",
-        "Leo Ieiri",
-        "家入レオ",
-        "1XErHyc10VN8bfGKma1Yyc",
-        "485238266",
-        "5743033",
-        "UCuOrtCxSxcmIzNrmmCmQS2w"
-      ]
-    },
-    {
-      "id": "us_3543",
-      "anime": "Gacha Girls Corps",
-      "song": "KAKINKA ☆ KINKA!",
-      "artist": "Norl (CV: Miyu Tomita)",
-      "artistDisplay": "Norl (CV: Miyu Tomita), Estelle (CV: Iori Noguchi) & Shisuha (CV: Ai Kayano)",
-      "artistDisplayCount": 3,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18198b75d24f9ad843953ef6367f1abc1f4e651f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "KAKINKA ☆ KINKA!"
-      ],
-      "animeCandidates": [
-        "Gacha Girls Corps",
-        "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-        "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ"
-      ],
-      "artistCandidates": [
-        "26067",
-        "Norl (CV: Miyu Tomita)",
-        "26068",
-        "Estelle (CV: Iori Noguchi)",
-        "26069",
-        "Shisuha (CV: Ai Kayano)"
-      ]
-    },
-    {
-      "id": "28320",
-      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-      "song": "Sai",
-      "artist": "LIL LEAGUE from EXILE TRIBE",
-      "artistDisplay": "LIL LEAGUE from EXILE TRIBE",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
-      "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sai",
-        "賽"
-      ],
-      "animeCandidates": [
-        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-        "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
-        "Another World Munchkin: Conquering the Dungeon as the Strongest and the Fastest with Only 1 HP",
-        "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
-        "Otherworldly Munchkin"
-      ],
-      "artistCandidates": [
-        "15798",
-        "LIL LEAGUE from EXILE TRIBE",
-        "6B51WqiWwRf7LytXwWhmHJ",
-        "1659320546",
-        "221568625",
-        "UCBX8q1IAtEBE5-ZGVdS1HbA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "artist": "Hitsujibungaku",
-      "artistDisplay": "Hitsujibungaku",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
-      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sugar"
-      ],
-      "animeCandidates": [
-        "ghost / Yoru no Hate",
-        "ghost／夜の果て",
-        "Ghost: Yoru no Hate"
-      ],
-      "artistCandidates": [
-        "7233",
-        "Hitsujibungaku",
-        "羊文学",
-        "6S8w5rLsEwjN21jQeRES0n",
-        "1281384242",
-        "13290779",
-        "UCnZK-AT0Yrx8uXcFRqUy87g"
       ]
     }
   ],

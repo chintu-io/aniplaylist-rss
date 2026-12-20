@@ -12563,7 +12563,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -12574,7 +12573,8 @@
     "animeCandidates": [
       "A Wild Last Boss Appeared! Season 2",
       "野生のラスボスが現れた！ 第2期",
-      "Yasei no Last Boss ga Arawareta! 2nd Season"
+      "Yasei no Last Boss ga Arawareta! 2nd Season",
+      "อุบัติการณ์ลาสบอสสุดแกร่ง ซีซัน 2"
     ],
     "artistCandidates": [
       "24038",
@@ -13633,7 +13633,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -13782,7 +13781,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -20611,7 +20609,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -20623,7 +20620,8 @@
     "animeCandidates": [
       "A Wild Last Boss Appeared! Season 2",
       "野生のラスボスが現れた！ 第2期",
-      "Yasei no Last Boss ga Arawareta! 2nd Season"
+      "Yasei no Last Boss ga Arawareta! 2nd Season",
+      "อุบัติการณ์ลาสบอสสุดแกร่ง ซีซัน 2"
     ],
     "artistCandidates": [
       "24213",
@@ -21831,8 +21829,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -23700,9 +23696,9 @@
     "kindLabel": "OST",
     "episodes": [],
     "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
-    "apple": "https://music.apple.com/nz/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
+    "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -23729,8 +23725,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
-      "web",
+      "other_link_ids",
       "unreleased",
       "objectID"
     ],
@@ -23747,7 +23744,9 @@
       "Nobuaki Nobusawa",
       "信澤宣明",
       "4q4tYjUtx81Sfmm17JkH5I",
-      "877551022"
+      "877551022",
+      "10572287",
+      "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
     ],
     "firstSeen": "2026-12-19T17:52:32.000Z"
   }
