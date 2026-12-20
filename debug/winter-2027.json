@@ -7,7 +7,7 @@
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
-  "jsonResponses": 25,
+  "jsonResponses": 20,
   "algoliaResponses": 9,
   "hitArrays": 18,
   "rawHits": 129,
@@ -410,16 +410,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg"
     },
     {
-      "id": "us_3569",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/ad92ae41b3e62ce7541092de7231f4d4817e84be.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LJRnvjxb_4R$$UM_kRxvkixbM}NF",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/ad92ae41b3e62ce7541092de7231f4d4817e84be@2xl.jpg"
-    },
-    {
       "id": "us_3557",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
@@ -438,6 +428,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
+    },
+    {
+      "id": "us_3571",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/bc56730f909f36ef78241abe77727c72c891fab1.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LCBo:vJB00W9HvNa_4Ri-?V@9Fxu",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/bc56730f909f36ef78241abe77727c72c891fab1@2xl.jpg"
     }
   ],
   "expectedHits": 129,
@@ -1115,65 +1115,6 @@
       ]
     },
     {
-      "id": "us_3569",
-      "anime": "Everyday Host Season2",
-      "song": "KA・BU・KI Butoukai",
-      "artist": "Ebuhosu Players",
-      "artistDisplay": "Ebuhosu Players",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ad92ae41b3e62ce7541092de7231f4d4817e84be@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "KA・BU・KI Butoukai",
-        "KA・BU・KI 舞踏会",
-        "Kabuki Butoukai"
-      ],
-      "animeCandidates": [
-        "Everyday Host Season2",
-        "Everyday Host (Zoku-hen)",
-        "Everyday Host Club",
-        "Ebuhosu",
-        "えぶりでいホスト 続編"
-      ],
-      "artistCandidates": [
-        "17308",
-        "Ebuhosu Players",
-        "えぶホスPlayers",
-        "4vjtGmzkeZra6NVZkOGdm8"
-      ]
-    },
-    {
       "id": "us_3557",
       "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
       "song": "Kagami",
@@ -1643,6 +1584,67 @@
         "1773881946",
         "380142291",
         "UC9QkUv6zHoOT44uajzXiNPw"
+      ]
+    },
+    {
+      "id": "us_3569",
+      "anime": "Everyday Host Season2",
+      "song": "KA・BU・KI Butoukai",
+      "artist": "Ebuhosu Players",
+      "artistDisplay": "Ebuhosu Players",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ad92ae41b3e62ce7541092de7231f4d4817e84be@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "KA・BU・KI Butoukai",
+        "KA・BU・KI 舞踏会",
+        "Kabuki Butoukai"
+      ],
+      "animeCandidates": [
+        "Everyday Host Season2",
+        "Everyday Host (Zoku-hen)",
+        "Everyday Host Club",
+        "Ebuhosu",
+        "えぶりでいホスト 続編",
+        "Everyday Host Season 2",
+        "えぶりでいホスト Season2"
+      ],
+      "artistCandidates": [
+        "17308",
+        "Ebuhosu Players",
+        "えぶホスPlayers",
+        "4vjtGmzkeZra6NVZkOGdm8"
       ]
     },
     {
