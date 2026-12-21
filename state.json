@@ -13286,7 +13286,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -13564,7 +13563,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -14174,7 +14172,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -21961,7 +21958,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -23753,5 +23749,69 @@
       "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
     ],
     "firstSeen": "2026-12-19T17:52:32.000Z"
+  },
+  "a1b1dacb7097e9e6": {
+    "id": "28526",
+    "anime": "Yuruyuru Zukan",
+    "song": "Subarashinka!",
+    "artist": "SHY",
+    "artistDisplay": "SHY",
+    "artistDisplayCount": 1,
+    "kind": "TS",
+    "kindLabel": "Theme Song",
+    "episodes": [],
+    "spotify": "https://open.spotify.com/track/5LCymn4ElPP8JwwvYCzMas",
+    "apple": "https://geo.music.apple.com/album/6811812078?i=6811812080&at=1001l384j&ct=website-yuruyuru-zukan-ts&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/d0af7cbc5ca38625735fb92151d75440d3a64ed7@2xl.jpg",
+    "detailUrl": "https://aniplaylist.com/play/yuruyuru-zukan-theme-song",
+    "season": "Fall 2026",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "status",
+      "tags",
+      "other_link_ids",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "Subarashinka!",
+      "すばら進化！"
+    ],
+    "animeCandidates": [
+      "Yuruyuru Zukan",
+      "ゆるゆる図鑑"
+    ],
+    "artistCandidates": [
+      "25732",
+      "SHY",
+      "Spirit Hope Youth",
+      "0iGvXkWjJiExdA9Ns3tpbH",
+      "1848271511",
+      "342123",
+      "UCtKu2JpRMRNOCMProY5s8SA"
+    ],
+    "firstSeen": "2026-12-21T09:40:47.000Z"
   }
 }
