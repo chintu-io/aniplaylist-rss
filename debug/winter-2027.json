@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 134,
+  "resultCount": 136,
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 20,
   "algoliaResponses": 9,
   "hitArrays": 18,
-  "rawHits": 134,
-  "uniqueHits": 134,
-  "normalized": 134,
+  "rawHits": 136,
+  "uniqueHits": 136,
+  "normalized": 136,
   "withSpotify": 7,
   "withApple": 7,
   "withDetailUrl": 7,
   "resolvedSpotify": 7,
-  "recordThumbnails": 134,
+  "recordThumbnails": 136,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -201,66 +201,18 @@
       ]
     },
     {
-      "id": "us_3575",
-      "anime": "Aikatsu Stars!: Hoshiboshi no Progress",
-      "song": "Original Soundtrack",
-      "artist": "",
-      "artistDisplay": "",
-      "artistDisplayCount": 0,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack"
-      ],
-      "animeCandidates": [
-        "Aikatsu Stars!: Hoshiboshi no Progress",
-        "アイカツスターズ！ ～星々のProgress～",
-        "Aikatsu Stars: Progress of Stars"
-      ],
-      "artistCandidates": []
-    },
-    {
-      "id": "us_3595",
-      "anime": "Though I Am an Inept Villainess Part 2",
-      "song": "Enbu",
-      "artist": "Ren Gochou",
-      "artistDisplay": "Ren Gochou",
+      "id": "us_3597",
+      "anime": "Magic Knight Rayearth (2026)",
+      "song": "Enten",
+      "artist": "POLKADOT STINGRAY",
+      "artistDisplay": "POLKADOT STINGRAY",
       "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
+      "kind": "OP",
+      "kindLabel": "Opening",
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b2bd0d4085e985e4704810eb2b761189ec3e80f4@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -275,6 +227,7 @@
         "season",
         "artists",
         "song_key",
+        "song_number",
         "song_type",
         "song_type_short",
         "anime_titles",
@@ -289,19 +242,81 @@
         "objectID"
       ],
       "titleCandidates": [
-        "Enbu",
-        "炎舞"
+        "Enten",
+        "炎天"
       ],
       "animeCandidates": [
-        "Though I Am an Inept Villainess Part 2",
-        "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
-        "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第2クール",
-        "Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court"
+        "Magic Knight Rayearth (2026)",
+        "Mahou Kishi Rayearth",
+        "魔法騎士レイアース"
       ],
       "artistCandidates": [
-        "26252",
-        "Ren Gochou",
-        "五鳥 蓮"
+        "925",
+        "POLKADOT STINGRAY",
+        "ポルカドットスティングレイ",
+        "5zV9afUO4DVqJeRaZvfNev",
+        "1090230944",
+        "12363878",
+        "UCUSfpWQG8PRpwbE8i7JeElA"
+      ]
+    },
+    {
+      "id": "us_3596",
+      "anime": "Magic Knight Rayearth (2026)",
+      "song": "Watashi ga Iru yo",
+      "artist": "FictionJunction YUUKA",
+      "artistDisplay": "FictionJunction YUUKA",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Watashi ga Iru yo",
+        "私がいるよ"
+      ],
+      "animeCandidates": [
+        "Magic Knight Rayearth (2026)",
+        "Mahou Kishi Rayearth",
+        "魔法騎士レイアース"
+      ],
+      "artistCandidates": [
+        "2689",
+        "FictionJunction YUUKA",
+        "3JGUu5XReRV4PnHYBNFbZf",
+        "150766952",
+        "5392",
+        "UCiRiIYBxS1l0pN9f7AH_UeA"
       ]
     }
   ],
@@ -338,6 +353,26 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg"
     },
     {
+      "id": "us_3597",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L7L2|yjj0E,Kud^709IXDX@u7c]P",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg"
+    },
+    {
+      "id": "us_3596",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L7L2|yjj0E,Kud^709IXDX@u7c]P",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg"
+    },
+    {
       "id": "us_3575",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d.jpg",
@@ -366,16 +401,6 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/1b7e9393cf2db813c20fed8a4cc2f7a0c7a1c08b@2xl.jpg"
-    },
-    {
-      "id": "us_3574",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/711ccd10b142d09552c40be0cfd55f3bc8c5bc40.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LAEWdmak6]8y8xpd_M%LQT.8xcM{",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/711ccd10b142d09552c40be0cfd55f3bc8c5bc40@2xl.jpg"
     },
     {
       "id": "us_3564",
@@ -416,26 +441,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
-    },
-    {
-      "id": "us_3556",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L5C5;t=_009G00bcp0OY.A$iR50L",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
     }
   ],
-  "expectedHits": 134,
+  "expectedHits": 136,
   "expectedPages": 9,
   "receivedPages": 9,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 134,
+      "nbHits": 136,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -443,7 +458,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28932,
+      "nbHits": 28950,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -451,7 +466,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 134,
+      "nbHits": 136,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -459,7 +474,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28932,
+      "nbHits": 28950,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -467,7 +482,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 134,
+      "nbHits": 136,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -475,7 +490,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28932,
+      "nbHits": 28950,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -483,7 +498,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 134,
+      "nbHits": 136,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -491,7 +506,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28932,
+      "nbHits": 28950,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -499,7 +514,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 134,
+      "nbHits": 136,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -507,7 +522,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28932,
+      "nbHits": 28950,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -515,7 +530,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 134,
+      "nbHits": 136,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -523,7 +538,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28932,
+      "nbHits": 28950,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -531,7 +546,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 134,
+      "nbHits": 136,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -539,7 +554,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28932,
+      "nbHits": 28950,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -547,7 +562,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 134,
+      "nbHits": 136,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -555,7 +570,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28932,
+      "nbHits": 28950,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -563,15 +578,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 134,
+      "nbHits": 136,
       "hitsPerPage": 16,
       "nbPages": 9,
-      "count": 6
+      "count": 8
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28932,
+      "nbHits": 28950,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -757,6 +772,125 @@
       ]
     },
     {
+      "id": "us_3597",
+      "anime": "Magic Knight Rayearth (2026)",
+      "song": "Enten",
+      "artist": "POLKADOT STINGRAY",
+      "artistDisplay": "POLKADOT STINGRAY",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Enten",
+        "炎天"
+      ],
+      "animeCandidates": [
+        "Magic Knight Rayearth (2026)",
+        "Mahou Kishi Rayearth",
+        "魔法騎士レイアース"
+      ],
+      "artistCandidates": [
+        "925",
+        "POLKADOT STINGRAY",
+        "ポルカドットスティングレイ",
+        "5zV9afUO4DVqJeRaZvfNev",
+        "1090230944",
+        "12363878",
+        "UCUSfpWQG8PRpwbE8i7JeElA"
+      ]
+    },
+    {
+      "id": "us_3596",
+      "anime": "Magic Knight Rayearth (2026)",
+      "song": "Watashi ga Iru yo",
+      "artist": "FictionJunction YUUKA",
+      "artistDisplay": "FictionJunction YUUKA",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Watashi ga Iru yo",
+        "私がいるよ"
+      ],
+      "animeCandidates": [
+        "Magic Knight Rayearth (2026)",
+        "Mahou Kishi Rayearth",
+        "魔法騎士レイアース"
+      ],
+      "artistCandidates": [
+        "2689",
+        "FictionJunction YUUKA",
+        "3JGUu5XReRV4PnHYBNFbZf",
+        "150766952",
+        "5392",
+        "UCiRiIYBxS1l0pN9f7AH_UeA"
+      ]
+    },
+    {
       "id": "us_3575",
       "anime": "Aikatsu Stars!: Hoshiboshi no Progress",
       "song": "Original Soundtrack",
@@ -926,63 +1060,6 @@
         "2693",
         "Yoh Kamiyama",
         "神山羊"
-      ]
-    },
-    {
-      "id": "us_3574",
-      "anime": "Sakamoto Days 2nd Season",
-      "song": "MARK",
-      "artist": "WurtS",
-      "artistDisplay": "WurtS",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/711ccd10b142d09552c40be0cfd55f3bc8c5bc40@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "MARK"
-      ],
-      "animeCandidates": [
-        "Sakamoto Days 2nd Season",
-        "SAKAMOTO DAYS 第2期",
-        "Sakamoto Days Season 2"
-      ],
-      "artistCandidates": [
-        "14247",
-        "WurtS",
-        "6oued35Hkg7GIEXqVfBrQK",
-        "1539148264",
-        "124263812",
-        "UC6H_7uSepAzrlayBjAb9rrg"
       ]
     },
     {
@@ -1286,116 +1363,6 @@
       ]
     },
     {
-      "id": "us_3571",
-      "anime": "Mairimashita! Iruma-kun: If Episode of Mafia",
-      "song": "Target & Iris",
-      "artist": "Billyrrom",
-      "artistDisplay": "Billyrrom",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bc56730f909f36ef78241abe77727c72c891fab1@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Target & Iris"
-      ],
-      "animeCandidates": [
-        "Mairimashita! Iruma-kun: If Episode of Mafia",
-        "Welcome to Demon School! Iruma-kun: IruMafia Edition",
-        "魔入りました!入間くん if Episode of 魔フィア"
-      ],
-      "artistCandidates": [
-        "26218",
-        "Billyrrom"
-      ]
-    },
-    {
-      "id": "us_3567",
-      "anime": "The Fable 2nd Season",
-      "song": "DIAMOND",
-      "artist": "OKAMOTO'S",
-      "artistDisplay": "OKAMOTO'S",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/64bf4cf8999e05ebc9e225da4be0071bf4768a17@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "DIAMOND"
-      ],
-      "animeCandidates": [
-        "The Fable 2nd Season",
-        "ザ・ファブル 第2期",
-        "The Fable Season 2"
-      ],
-      "artistCandidates": [
-        "316",
-        "OKAMOTO'S",
-        "3X1afU2VL6MV0AJacARH7T",
-        "317115646",
-        "1578358",
-        "UCioFrjpoaQLU2tNe3rdzd_g"
-      ]
-    },
-    {
       "id": "us_3579",
       "anime": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
       "song": "Gu-Pan",
@@ -1627,125 +1594,6 @@
         "207340886",
         "1878991",
         "UCv0UWX7TdthyRGm7B05kKlQ"
-      ]
-    },
-    {
-      "id": "us_3555",
-      "anime": "Isshiki-san wa Koi wo Shiritai.",
-      "song": "Koi no DING♡DONG",
-      "artist": "Asaka",
-      "artistDisplay": "Asaka",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5d107bfaf5d530ddc4c4db64ba42d1cd3bd7e095@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Koi no DING♡DONG",
-        "恋の DING♡DONG",
-        "Koi no DING DONG"
-      ],
-      "animeCandidates": [
-        "Isshiki-san wa Koi wo Shiritai.",
-        "Koutetsu no Rinna wa XX Saretai",
-        "Fullmetal Rinna Wants to XX",
-        "一式さんは恋を知りたい。"
-      ],
-      "artistCandidates": [
-        "397",
-        "Asaka",
-        "亜咲花",
-        "0QwTvn35AQMMELpKDU176h",
-        "1qjr2o9Ryf2Q8nez4Yb4N1",
-        "6salj1HNtQW4jfRxuiaPmK",
-        "1154905403",
-        "8627906",
-        "13887037",
-        "UCMRcsWDXgBZxkGV0E5ZGA2Q"
-      ]
-    },
-    {
-      "id": "us_3554",
-      "anime": "Matsurika Kanriden",
-      "song": "Akirame no Warui Hoshi",
-      "artist": "salasa",
-      "artistDisplay": "salasa",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7324b1f568a61d36245978abe52e120796a20bd5@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Akirame no Warui Hoshi",
-        "諦めの悪い星"
-      ],
-      "animeCandidates": [
-        "Matsurika Kanriden",
-        "The Legend of Bureaucrat Matsurika",
-        "茉莉花官吏伝"
-      ],
-      "artistCandidates": [
-        "26086",
-        "salasa",
-        "さらさ"
       ]
     },
     {
@@ -2040,130 +1888,6 @@
       ]
     },
     {
-      "id": "us_3548",
-      "anime": "Ore to Yuu-nii!",
-      "song": "Pure Heart Beat",
-      "artist": "Tsubaki Sawashiro (CV: Shinnosuke Tokudome)",
-      "artistDisplay": "Tsubaki Sawashiro (CV: Shinnosuke Tokudome) & Yuu Shimizu (CV: Shuuichirou Umeda)",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/189f7afb43a56d5370732898f88feb9886e9607c@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Pure Heart Beat",
-        "ぴゅあ Heart Beat"
-      ],
-      "animeCandidates": [
-        "Ore to Yuu-nii!",
-        "俺と悠兄!"
-      ],
-      "artistCandidates": [
-        "26071",
-        "Tsubaki Sawashiro (CV: Shinnosuke Tokudome)",
-        "沢代 椿（CV：徳留慎乃佑）",
-        "26072",
-        "Yuu Shimizu (CV: Shuuichirou Umeda)",
-        "清水 悠（CV：梅田修一朗）"
-      ]
-    },
-    {
-      "id": "us_3547",
-      "anime": "Ore to Yuu-nii!",
-      "song": "Mismatch March",
-      "artist": "Masayoshi Ooishi",
-      "artistDisplay": "Masayoshi Ooishi & Rinu",
-      "artistDisplayCount": 2,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/189f7afb43a56d5370732898f88feb9886e9607c@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Mismatch March",
-        "ミスマッチマーチ"
-      ],
-      "animeCandidates": [
-        "Ore to Yuu-nii!",
-        "俺と悠兄!"
-      ],
-      "artistCandidates": [
-        "242",
-        "Masayoshi Ooishi",
-        "大石昌良",
-        "オーイシマサヨシ",
-        "Masayoshi Ohishi",
-        "Masayoshi Oishi",
-        "Oishi Masayoshi",
-        "2bHO4c0aYykqvNB1dF9MFT",
-        "2NmgIfLAFl1DD1FZOY4YqC",
-        "0tLEG5ldusAX0SQm6enMYQ",
-        "17gTKeyevi8Qb08pNaesby",
-        "283505569",
-        "908870855",
-        "2DCpkbmYB8FVjI0n15MdSR",
-        "5fuEw5UqrTkW8hVAbBClv2",
-        "6490211"
-      ]
-    },
-    {
       "id": "us_3551",
       "anime": "Arcanadea",
       "song": "Ai Muchi",
@@ -2338,6 +2062,294 @@
         "1524318838",
         "224043525",
         "UCJI8ldaIM5VGPh_4SkoSRoA"
+      ]
+    },
+    {
+      "id": "us_3544",
+      "anime": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
+      "song": "No Eden",
+      "artist": "Leo Ieiri",
+      "artistDisplay": "Leo Ieiri",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/afc85eb98a73b6aed2d9c7aff93f0e8e26f5fb2b@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "No Eden"
+      ],
+      "animeCandidates": [
+        "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
+        "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+        "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
+        "Iseleve"
+      ],
+      "artistCandidates": [
+        "176",
+        "Leo Ieiri",
+        "家入レオ",
+        "1XErHyc10VN8bfGKma1Yyc",
+        "485238266",
+        "5743033",
+        "UCuOrtCxSxcmIzNrmmCmQS2w"
+      ]
+    },
+    {
+      "id": "us_3543",
+      "anime": "Gacha Girls Corps",
+      "song": "KAKINKA ☆ KINKA!",
+      "artist": "Norl (CV: Miyu Tomita)",
+      "artistDisplay": "Norl (CV: Miyu Tomita), Estelle (CV: Iori Noguchi) & Shisuha (CV: Ai Kayano)",
+      "artistDisplayCount": 3,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18198b75d24f9ad843953ef6367f1abc1f4e651f@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "KAKINKA ☆ KINKA!"
+      ],
+      "animeCandidates": [
+        "Gacha Girls Corps",
+        "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+        "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ"
+      ],
+      "artistCandidates": [
+        "26067",
+        "Norl (CV: Miyu Tomita)",
+        "26068",
+        "Estelle (CV: Iori Noguchi)",
+        "26069",
+        "Shisuha (CV: Ai Kayano)"
+      ]
+    },
+    {
+      "id": "us_3574",
+      "anime": "Sakamoto Days 2nd Season",
+      "song": "MARK",
+      "artist": "WurtS",
+      "artistDisplay": "WurtS",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/711ccd10b142d09552c40be0cfd55f3bc8c5bc40@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "MARK"
+      ],
+      "animeCandidates": [
+        "Sakamoto Days 2nd Season",
+        "SAKAMOTO DAYS 第2期",
+        "Sakamoto Days Season 2"
+      ],
+      "artistCandidates": [
+        "14247",
+        "WurtS",
+        "6oued35Hkg7GIEXqVfBrQK",
+        "1539148264",
+        "124263812",
+        "UC6H_7uSepAzrlayBjAb9rrg"
+      ]
+    },
+    {
+      "id": "us_3571",
+      "anime": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+      "song": "Target & Iris",
+      "artist": "Billyrrom",
+      "artistDisplay": "Billyrrom",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bc56730f909f36ef78241abe77727c72c891fab1@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Target & Iris"
+      ],
+      "animeCandidates": [
+        "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "Mairimashita! Iruma-kun: If Episode of Mafia",
+        "魔入りました!入間くん if Episode of 魔フィア"
+      ],
+      "artistCandidates": [
+        "26218",
+        "Billyrrom"
+      ]
+    },
+    {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "artist": "Hitsujibungaku",
+      "artistDisplay": "Hitsujibungaku",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
+      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Sugar"
+      ],
+      "animeCandidates": [
+        "ghost / Yoru no Hate",
+        "ghost／夜の果て",
+        "Ghost: Yoru no Hate"
+      ],
+      "artistCandidates": [
+        "7233",
+        "Hitsujibungaku",
+        "羊文学",
+        "6S8w5rLsEwjN21jQeRES0n",
+        "1281384242",
+        "13290779",
+        "UCnZK-AT0Yrx8uXcFRqUy87g"
       ]
     }
   ],
