@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 273,
+  "resultCount": 275,
   "animeThemesChecked": 163,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 38,
   "algoliaResponses": 18,
   "hitArrays": 36,
-  "rawHits": 273,
-  "uniqueHits": 273,
-  "normalized": 273,
+  "rawHits": 275,
+  "uniqueHits": 275,
+  "normalized": 275,
   "withSpotify": 241,
   "withApple": 243,
   "withDetailUrl": 241,
   "resolvedSpotify": 241,
-  "recordThumbnails": 273,
+  "recordThumbnails": 275,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -480,14 +480,14 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg"
     }
   ],
-  "expectedHits": 273,
+  "expectedHits": 275,
   "expectedPages": 18,
   "receivedPages": 18,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -495,7 +495,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -503,7 +503,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -511,7 +511,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -519,7 +519,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -527,7 +527,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -535,7 +535,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -543,7 +543,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -551,7 +551,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -559,7 +559,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -567,7 +567,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -575,7 +575,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -583,7 +583,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -591,7 +591,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -599,7 +599,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -607,7 +607,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -615,7 +615,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -623,7 +623,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -631,7 +631,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -639,7 +639,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -647,7 +647,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -655,7 +655,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -663,7 +663,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -671,7 +671,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -679,7 +679,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -687,7 +687,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -695,7 +695,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -703,7 +703,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -711,7 +711,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -719,7 +719,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -727,7 +727,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -735,7 +735,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -743,7 +743,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -751,7 +751,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -759,15 +759,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 17,
-      "nbHits": 273,
+      "nbHits": 275,
       "hitsPerPage": 16,
       "nbPages": 18,
-      "count": 1
+      "count": 3
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28954,
+      "nbHits": 28956,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -1561,7 +1561,6 @@
         "display_artists",
         "label",
         "short_link",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
@@ -1823,6 +1822,121 @@
         "UCe0GU9CHeC3hbvgYmzXc7OA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "us_3599",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Makecha Dame",
+      "artist": "Touna",
+      "artistDisplay": "Touna",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 12)",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Makecha Dame",
+        "負けちゃダメ"
+      ],
+      "animeCandidates": [
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
+      ],
+      "artistCandidates": [
+        "26284",
+        "Touna",
+        "とうな"
+      ]
+    },
+    {
+      "id": "us_3598",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Geu Hanmadireul",
+      "artist": "Niz",
+      "artistDisplay": "Niz",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 12)",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Geu Hanmadireul",
+        "그 한마디를"
+      ],
+      "animeCandidates": [
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
+      ],
+      "artistCandidates": [
+        "26283",
+        "Niz"
+      ]
     },
     {
       "id": "27900",
@@ -2590,141 +2704,6 @@
         "UC160OjZevHTl0K8vk_g1vZQ"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "27816",
-      "anime": "Chitose Is in the Ramune Bottle Part 2",
-      "song": "Saku",
-      "artist": "Cidergirl",
-      "artistDisplay": "Cidergirl",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0BEdZNUmMEG21Wt0dGgUfc",
-      "apple": "https://geo.music.apple.com/album/6806963625?i=6806963628&at=1001l384j&ct=website-chitose-is-in-the-ramune-bott-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/c6fe18d65c58205f8fc6f2090dccee9f1fb5a800@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/chitose-is-in-the-ramune-bottle-part-2-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Saku",
-        "咲く"
-      ],
-      "animeCandidates": [
-        "Chitose Is in the Ramune Bottle Part 2",
-        "Chitose-kun wa Ramune Bin no Naka Part 2",
-        "Chiramune",
-        "Chitose-kun is Inside a Ramune Bottle",
-        "Ramune no Bin ni Shizunda Biidama no Tsuki",
-        "千歳くんはラムネ瓶のなか 第2クール"
-      ],
-      "artistCandidates": [
-        "2731",
-        "Cidergirl",
-        "CIDER GIRL",
-        "サイダーガール",
-        "CIDERGIRL",
-        "3hprFQEXS7glX1Jxxwv9Dn",
-        "1159148258",
-        "13082439",
-        "UCPsZegYUPKEsylhuz4Qs1Aw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28509",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Haru ga Tomori",
-      "artist": "Kenshi Yonezu",
-      "artistDisplay": "Kenshi Yonezu",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7",
-      "apple": "https://geo.music.apple.com/album/6843904842?i=6843905102&at=1001l384j&ct=website-the-apothecary-diaries-the-la-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ea7e7e3dc4f42a7218076939f78daa39448eecaf@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-theme-song",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Haru ga Tomori",
-        "春が灯り",
-        "When Spring Glows"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries: The Late Lady's Treasure",
-        "The Apothecary Diaries Movie",
-        "Kusuriya no Hitorigoto Movie",
-        "劇場版 薬屋のひとりごと",
-        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
-        "劇場版 薬屋のひとりごと 亡妃の秘宝"
-      ],
-      "artistCandidates": [
-        "387",
-        "Kenshi Yonezu",
-        "米津玄師",
-        "1snhtMLeb2DYoMOcVbb8iB",
-        "530814268",
-        "5289039",
-        "UCC_OGcKdYY-aWFvVMFVGbzw"
-      ]
     }
   ],
   "sourceMetadataSamples": [
@@ -4251,7 +4230,6 @@
         "display_artists",
         "label",
         "short_link",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
