@@ -7,7 +7,7 @@
   "animeThemesChecked": 3,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
-  "jsonResponses": 20,
+  "jsonResponses": 21,
   "algoliaResponses": 9,
   "hitArrays": 18,
   "rawHits": 136,
@@ -403,16 +403,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/1b7e9393cf2db813c20fed8a4cc2f7a0c7a1c08b@2xl.jpg"
     },
     {
-      "id": "us_3564",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L25Xoyt80Jae00oK}^f,M_Rj%3xu",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg"
-    },
-    {
       "id": "us_3563",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70.jpg",
@@ -423,16 +413,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg"
     },
     {
-      "id": "us_3565",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L25Xoyt80Jae00oK}^f,M_Rj%3xu",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg"
-    },
-    {
       "id": "us_3557",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
@@ -441,6 +421,26 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
+    },
+    {
+      "id": "us_3556",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L5C5;t=_009G00bcp0OY.A$iR50L",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
+    },
+    {
+      "id": "us_3579",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/a1a6adb81cf93a9f6aa9a35b8ae274b0a48b69a6.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LiLgUX_Lw~M}IBNZ-,EMo{f5RjR*",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/a1a6adb81cf93a9f6aa9a35b8ae274b0a48b69a6@2xl.jpg"
     }
   ],
   "expectedHits": 136,
@@ -1063,65 +1063,6 @@
       ]
     },
     {
-      "id": "us_3564",
-      "anime": "BanG Dream! It's MyGO!!!!! / Ave Mujica",
-      "song": "Ijiwaru",
-      "artist": "MyGO!!!!!",
-      "artistDisplay": "MyGO!!!!!",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ijiwaru",
-        "いじわる"
-      ],
-      "animeCandidates": [
-        "BanG Dream! It's MyGO!!!!! / Ave Mujica",
-        "BanG Dream! It's MyGO!!!!! BanG Dream! Ave Mujica 続編",
-        "BanG Dream! MyGO!!!!! / Ave Mujica"
-      ],
-      "artistCandidates": [
-        "14386",
-        "MyGO!!!!!",
-        "5o5tkWvWYdyyAKhNr8vlMq",
-        "1653702916",
-        "186623207",
-        "UCnLzMFzqZHQBFXji4nZXk_w"
-      ]
-    },
-    {
       "id": "us_3563",
       "anime": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
       "song": "Shinu Kurai ni",
@@ -1175,64 +1116,6 @@
         "1413556966",
         "5VxQzcVrakID2E4UxaDPNs",
         "UC368PBi9yaoo17pwQu8ORwA"
-      ]
-    },
-    {
-      "id": "us_3565",
-      "anime": "BanG Dream! It's MyGO!!!!! / Ave Mujica",
-      "song": "Vertigo",
-      "artist": "Ave Mujica",
-      "artistDisplay": "Ave Mujica",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18a894f6dfa1051ec9f3074830d7fb8b95086877@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Vertigo"
-      ],
-      "animeCandidates": [
-        "BanG Dream! It's MyGO!!!!! / Ave Mujica",
-        "BanG Dream! It's MyGO!!!!! BanG Dream! Ave Mujica 続編",
-        "BanG Dream! MyGO!!!!! / Ave Mujica"
-      ],
-      "artistCandidates": [
-        "14696",
-        "Ave Mujica",
-        "5BKIH2Kwc6LbetG04Boai7",
-        "1680440024",
-        "207829687",
-        "UCcUQTshxx-7gwzKa8fZjn6A"
       ]
     },
     {
@@ -2238,6 +2121,71 @@
       ]
     },
     {
+      "id": "28320",
+      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+      "song": "Sai",
+      "artist": "LIL LEAGUE from EXILE TRIBE",
+      "artistDisplay": "LIL LEAGUE from EXILE TRIBE",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
+      "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Sai",
+        "賽"
+      ],
+      "animeCandidates": [
+        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+        "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+        "Another World Munchkin: Conquering the Dungeon as the Strongest and the Fastest with Only 1 HP",
+        "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
+        "Otherworldly Munchkin"
+      ],
+      "artistCandidates": [
+        "15798",
+        "LIL LEAGUE from EXILE TRIBE",
+        "6B51WqiWwRf7LytXwWhmHJ",
+        "1659320546",
+        "221568625",
+        "UCBX8q1IAtEBE5-ZGVdS1HbA"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "us_3571",
       "anime": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
       "song": "Target & Iris",
@@ -2351,6 +2299,71 @@
         "13290779",
         "UCnZK-AT0Yrx8uXcFRqUy87g"
       ]
+    },
+    {
+      "id": "27894",
+      "anime": "Inherit the Winds",
+      "song": "Jinsuke no Theme",
+      "artist": "Shigeru Kishida",
+      "artistDisplay": "Shigeru Kishida",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2ITxTFvNQ5LkODTM1kmnXF",
+      "apple": "https://geo.music.apple.com/album/6807781215?at=1001l384j&ct=website-inherit-the-winds-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b0f07443b406e866c8135ad5a60694a7fedd62cf@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "substitute",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Jinsuke no Theme",
+        "迅助のテーマ"
+      ],
+      "animeCandidates": [
+        "Inherit the Winds",
+        "Kaze wo Tsugumono",
+        "風を継ぐもの",
+        "Kazetsugu"
+      ],
+      "artistCandidates": [
+        "1277",
+        "Shigeru Kishida",
+        "岸田繁",
+        "62TpalmxXUjLKyxJUgZt6W",
+        "219771500",
+        "4897530",
+        "UCE7UTii69j5WCDZSWgkIjiw"
+      ]
     }
   ],
   "sourceMetadataSamples": [],
@@ -2363,18 +2376,18 @@
       "detailUrl": "https://aniplaylist.com/play/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-theme-song"
     },
     {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "kind": "IN",
-      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar"
-    },
-    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening"
+    },
+    {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "kind": "IN",
+      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar"
     },
     {
       "id": "27894",
@@ -2473,68 +2486,6 @@
       ]
     },
     {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "artist": "Hitsujibungaku",
-      "artistDisplay": "Hitsujibungaku",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
-      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sugar"
-      ],
-      "animeCandidates": [
-        "ghost / Yoru no Hate",
-        "ghost／夜の果て",
-        "Ghost: Yoru no Hate"
-      ],
-      "artistCandidates": [
-        "7233",
-        "Hitsujibungaku",
-        "羊文学",
-        "6S8w5rLsEwjN21jQeRES0n",
-        "1281384242",
-        "13290779",
-        "UCnZK-AT0Yrx8uXcFRqUy87g"
-      ]
-    },
-    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
@@ -2598,6 +2549,68 @@
         "UCBX8q1IAtEBE5-ZGVdS1HbA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "artist": "Hitsujibungaku",
+      "artistDisplay": "Hitsujibungaku",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
+      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Sugar"
+      ],
+      "animeCandidates": [
+        "ghost / Yoru no Hate",
+        "ghost／夜の果て",
+        "Ghost: Yoru no Hate"
+      ],
+      "artistCandidates": [
+        "7233",
+        "Hitsujibungaku",
+        "羊文学",
+        "6S8w5rLsEwjN21jQeRES0n",
+        "1281384242",
+        "13290779",
+        "UCnZK-AT0Yrx8uXcFRqUy87g"
+      ]
     },
     {
       "id": "27894",
@@ -2875,20 +2888,20 @@
       "apple": "https://geo.music.apple.com/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music"
     },
     {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "kind": "IN",
-      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
-      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music"
-    },
-    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
       "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music"
+    },
+    {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "kind": "IN",
+      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
+      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music"
     },
     {
       "id": "27894",

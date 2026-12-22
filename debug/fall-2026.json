@@ -86,70 +86,6 @@
       ]
     },
     {
-      "id": "28524",
-      "anime": "Vertex Force",
-      "song": "Original Soundtrack Vol. 3",
-      "artist": "Nobuaki Nobusawa",
-      "artistDisplay": "Nobuaki Nobusawa",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
-      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack Vol. 3",
-        "バーテックスフォース オリジナルサウンドトラック Vol. 3"
-      ],
-      "animeCandidates": [
-        "Vertex Force",
-        "バーテックスフォース"
-      ],
-      "artistCandidates": [
-        "1003",
-        "Nobuaki Nobusawa",
-        "信澤宣明",
-        "4q4tYjUtx81Sfmm17JkH5I",
-        "877551022",
-        "10572287",
-        "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
-      ]
-    },
-    {
       "id": "28520",
       "anime": "FX Fighter Kurumi-chan",
       "song": "$・¥・€ - Death Hardcore Remix",
@@ -217,6 +153,70 @@
         "26183",
         "Massive New Krew",
         "1D3hV1Gke8LLRSn1aymglN"
+      ]
+    },
+    {
+      "id": "28524",
+      "anime": "Vertex Force",
+      "song": "Original Soundtrack Vol. 3",
+      "artist": "Nobuaki Nobusawa",
+      "artistDisplay": "Nobuaki Nobusawa",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
+      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack Vol. 3",
+        "バーテックスフォース オリジナルサウンドトラック Vol. 3"
+      ],
+      "animeCandidates": [
+        "Vertex Force",
+        "バーテックスフォース"
+      ],
+      "artistCandidates": [
+        "1003",
+        "Nobuaki Nobusawa",
+        "信澤宣明",
+        "4q4tYjUtx81Sfmm17JkH5I",
+        "877551022",
+        "10572287",
+        "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
       ]
     },
     {
@@ -370,16 +370,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/d0af7cbc5ca38625735fb92151d75440d3a64ed7@2xl.jpg"
     },
     {
-      "id": "28524",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L6DDO#008wHb^l?p4Uvf8w%e-,UZ",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg"
-    },
-    {
       "id": "28520",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89.jpeg",
@@ -388,6 +378,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89@2xl.jpeg"
+    },
+    {
+      "id": "28524",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L6DDO#008wHb^l?p4Uvf8w%e-,UZ",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg"
     },
     {
       "id": "28521",
@@ -410,16 +410,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
     },
     {
-      "id": "28342",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LAAw9s8_NbD%00.8Di-;~qD$.8IA",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1@2xl.jpeg"
-    },
-    {
       "id": "28335",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/4ce51227ec08d3d8abb329d265054fdd36946dca.jpeg",
@@ -438,6 +428,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/4ce51227ec08d3d8abb329d265054fdd36946dca@2xl.jpeg"
+    },
+    {
+      "id": "28342",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LAAw9s8_NbD%00.8Di-;~qD$.8IA",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1@2xl.jpeg"
     },
     {
       "id": "28338",
@@ -822,70 +822,6 @@
       ]
     },
     {
-      "id": "28524",
-      "anime": "Vertex Force",
-      "song": "Original Soundtrack Vol. 3",
-      "artist": "Nobuaki Nobusawa",
-      "artistDisplay": "Nobuaki Nobusawa",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
-      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack Vol. 3",
-        "バーテックスフォース オリジナルサウンドトラック Vol. 3"
-      ],
-      "animeCandidates": [
-        "Vertex Force",
-        "バーテックスフォース"
-      ],
-      "artistCandidates": [
-        "1003",
-        "Nobuaki Nobusawa",
-        "信澤宣明",
-        "4q4tYjUtx81Sfmm17JkH5I",
-        "877551022",
-        "10572287",
-        "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
-      ]
-    },
-    {
       "id": "28520",
       "anime": "FX Fighter Kurumi-chan",
       "song": "$・¥・€ - Death Hardcore Remix",
@@ -955,6 +891,70 @@
         "1D3hV1Gke8LLRSn1aymglN"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28524",
+      "anime": "Vertex Force",
+      "song": "Original Soundtrack Vol. 3",
+      "artist": "Nobuaki Nobusawa",
+      "artistDisplay": "Nobuaki Nobusawa",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
+      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack Vol. 3",
+        "バーテックスフォース オリジナルサウンドトラック Vol. 3"
+      ],
+      "animeCandidates": [
+        "Vertex Force",
+        "バーテックスフォース"
+      ],
+      "artistCandidates": [
+        "1003",
+        "Nobuaki Nobusawa",
+        "信澤宣明",
+        "4q4tYjUtx81Sfmm17JkH5I",
+        "877551022",
+        "10572287",
+        "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
+      ]
     },
     {
       "id": "28521",
@@ -1093,70 +1093,6 @@
         "UCfbzpFkr-Idf7e4TdLudMEQ"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28342",
-      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
-      "song": "Love You",
-      "artist": "Tele",
-      "artistDisplay": "Tele",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
-      "apple": "https://geo.music.apple.com/album/6828712712?i=6828712713&at=1001l384j&ct=website-takopii-no-genzai-arigatou-ma-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/takopii-no-genzai-arigatou-mata-ashita-theme-song",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Love You",
-        "らびゅー"
-      ],
-      "animeCandidates": [
-        "Takopii no Genzai: Arigatou, Mata Ashita",
-        "タコピーの原罪 -ありがとう、また明日-",
-        "Takopi's Original Sin",
-        "Takopii no Genzai Movie: Arigatou, Mata Ashita",
-        "劇場総集編 タコピーの原罪 -ありがとう、また明日-"
-      ],
-      "artistCandidates": [
-        "18062",
-        "Tele",
-        "2DesRdo7rppo0VC8cR3vsf",
-        "1605513087",
-        "80539",
-        "UCmwHShLM72vkB1K77F5Rwkg"
-      ]
     },
     {
       "id": "28335",
@@ -1300,6 +1236,70 @@
         "UCIdyBeiGorESL-FlrE_88Lw"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28342",
+      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
+      "song": "Love You",
+      "artist": "Tele",
+      "artistDisplay": "Tele",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
+      "apple": "https://geo.music.apple.com/album/6828712712?i=6828712713&at=1001l384j&ct=website-takopii-no-genzai-arigatou-ma-ts&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/takopii-no-genzai-arigatou-mata-ashita-theme-song",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Love You",
+        "らびゅー"
+      ],
+      "animeCandidates": [
+        "Takopii no Genzai: Arigatou, Mata Ashita",
+        "タコピーの原罪 -ありがとう、また明日-",
+        "Takopi's Original Sin",
+        "Takopii no Genzai Movie: Arigatou, Mata Ashita",
+        "劇場総集編 タコピーの原罪 -ありがとう、また明日-"
+      ],
+      "artistCandidates": [
+        "18062",
+        "Tele",
+        "2DesRdo7rppo0VC8cR3vsf",
+        "1605513087",
+        "80539",
+        "UCmwHShLM72vkB1K77F5Rwkg"
+      ]
     },
     {
       "id": "28338",
@@ -2002,6 +2002,68 @@
       "animethemesVideo": null
     },
     {
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "artist": "Nowlu",
+      "artistDisplay": "Nowlu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
+      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Iki",
+        "息"
+      ],
+      "animeCandidates": [
+        "Fool Night",
+        "フールナイト"
+      ],
+      "artistCandidates": [
+        "12154",
+        "Nowlu",
+        "0TAhk9VlgZqLcM4wn5nUpO",
+        "1616530162",
+        "164981917",
+        "UCXletLKBp8lJsi7KpItRMNQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "27992",
       "anime": "Black Clover 2nd Season",
       "song": "Yellow Brick Road",
@@ -2583,19 +2645,19 @@
       "animethemesVideo": null
     },
     {
-      "id": "27895",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "AIYOU",
-      "artist": "Eve",
-      "artistDisplay": "Eve",
+      "id": "28509",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Haru ga Tomori",
+      "artist": "Kenshi Yonezu",
+      "artistDisplay": "Kenshi Yonezu",
       "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
+      "kind": "TS",
+      "kindLabel": "Theme Song",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/1f7KBWNrO9RivlTCfzlOi7",
-      "apple": "https://geo.music.apple.com/album/6833893324?i=6833893325&at=1001l384j&ct=website-the-apothecary-diaries-season-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-ending",
+      "spotify": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7",
+      "apple": "https://geo.music.apple.com/album/6843904842?i=6843905102&at=1001l384j&ct=website-the-apothecary-diaries-the-la-ts&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ea7e7e3dc4f42a7218076939f78daa39448eecaf@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-theme-song",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -2626,91 +2688,27 @@
         "objectID"
       ],
       "titleCandidates": [
-        "AIYOU"
+        "Haru ga Tomori",
+        "春が灯り",
+        "When Spring Glows"
       ],
       "animeCandidates": [
-        "The Apothecary Diaries Season 3",
-        "Kusuriya no Hitorigoto 3rd Season",
-        "The Pharmacist's Monologue",
-        "Drugstore Soliloquy",
-        "薬屋のひとりごと 第3期"
+        "The Apothecary Diaries: The Late Lady's Treasure",
+        "The Apothecary Diaries Movie",
+        "Kusuriya no Hitorigoto Movie",
+        "劇場版 薬屋のひとりごと",
+        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+        "劇場版 薬屋のひとりごと 亡妃の秘宝"
       ],
       "artistCandidates": [
-        "1376",
-        "Eve",
-        "58oPVy7oihAEXE0Ott6JOf",
-        "1080967231",
-        "69128312",
-        "UCcjpUrxD6_eT09KnzIg3U3A",
-        "24642",
-        "TOHO animation",
-        "UC14Yc2Qv92DMuyNRlHvpo2Q"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "27956",
-      "anime": "Blue Box Season 2",
-      "song": "blue in",
-      "artist": "Elsewhere-KIKOU",
-      "artistDisplay": "Elsewhere-KIKOU",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/28IOFXg9DXdO634HLMdJ8T",
-      "apple": "https://geo.music.apple.com/album/6810983447?i=6810983457&at=1001l384j&ct=website-blue-box-season-2-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b78bf209dca7474c0e429e19c89b314e025859fd@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "blue in"
-      ],
-      "animeCandidates": [
-        "Blue Box Season 2",
-        "アオのハコ Season2",
-        "Ao no Hako Season 2"
-      ],
-      "artistCandidates": [
-        "24154",
-        "Elsewhere-KIKOU",
-        "エルスウェア紀行",
-        "elsewhere kikou",
-        "6lWxoCU3pEVd1k3QuP2HVb",
-        "1529421002",
-        "150232572",
-        "UCgNz7-LG-cqv0_WZ-zpdbKg"
-      ],
-      "animethemesVideo": null
+        "387",
+        "Kenshi Yonezu",
+        "米津玄師",
+        "1snhtMLeb2DYoMOcVbb8iB",
+        "530814268",
+        "5289039",
+        "UCC_OGcKdYY-aWFvVMFVGbzw"
+      ]
     }
   ],
   "sourceMetadataSamples": [
@@ -2751,6 +2749,47 @@
         "song_type": "Opening",
         "song_type_short": "OP",
         "label": "Sony Music Labels Inc.",
+        "tags": [
+          "2_airing"
+        ]
+      }
+    },
+    {
+      "id": "28304",
+      "titles": [
+        "Hikari no Soba de",
+        "光の側で"
+      ],
+      "rawArtists": [
+        {
+          "id": 16565,
+          "names": [
+            "Nanashi no Taro",
+            "名無し之太郎"
+          ],
+          "links": [
+            "32xxJA5U8ot0QZPDllZ1po",
+            "1561101450",
+            "233584571",
+            "UCtYIwrBgW5h-nj6vytKbohQ"
+          ]
+        }
+      ],
+      "rawDisplayArtists": [
+        "Nanashi no Taro"
+      ],
+      "type": "track",
+      "song_type": "Ending",
+      "song_type_short": "ED",
+      "label": "Universal Music LLC",
+      "tags": [
+        "2_airing"
+      ],
+      "episodeFields": {
+        "type": "track",
+        "song_type": "Ending",
+        "song_type_short": "ED",
+        "label": "Universal Music LLC",
         "tags": [
           "2_airing"
         ]
@@ -3194,47 +3233,6 @@
         "song_type_short": "IN",
         "label": "Sony Music Labels Inc."
       }
-    },
-    {
-      "id": "28304",
-      "titles": [
-        "Hikari no Soba de",
-        "光の側で"
-      ],
-      "rawArtists": [
-        {
-          "id": 16565,
-          "names": [
-            "Nanashi no Taro",
-            "名無し之太郎"
-          ],
-          "links": [
-            "32xxJA5U8ot0QZPDllZ1po",
-            "1561101450",
-            "233584571",
-            "UCtYIwrBgW5h-nj6vytKbohQ"
-          ]
-        }
-      ],
-      "rawDisplayArtists": [
-        "Nanashi no Taro"
-      ],
-      "type": "track",
-      "song_type": "Ending",
-      "song_type_short": "ED",
-      "label": "Universal Music LLC",
-      "tags": [
-        "2_airing"
-      ],
-      "episodeFields": {
-        "type": "track",
-        "song_type": "Ending",
-        "song_type_short": "ED",
-        "label": "Universal Music LLC",
-        "tags": [
-          "2_airing"
-        ]
-      }
     }
   ],
   "detailUrlSamples": [
@@ -3246,18 +3244,18 @@
       "detailUrl": "https://aniplaylist.com/play/yuruyuru-zukan-theme-song"
     },
     {
-      "id": "28524",
-      "anime": "Vertex Force",
-      "song": "Original Soundtrack Vol. 3",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3"
-    },
-    {
       "id": "28520",
       "anime": "FX Fighter Kurumi-chan",
       "song": "$・¥・€ - Death Hardcore Remix",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-ending-ep-12"
+    },
+    {
+      "id": "28524",
+      "anime": "Vertex Force",
+      "song": "Original Soundtrack Vol. 3",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3"
     },
     {
       "id": "28521",
@@ -3274,13 +3272,6 @@
       "detailUrl": "https://aniplaylist.com/play/fool-night-opening"
     },
     {
-      "id": "28342",
-      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
-      "song": "Love You",
-      "kind": "TS",
-      "detailUrl": "https://aniplaylist.com/play/takopii-no-genzai-arigatou-mata-ashita-theme-song"
-    },
-    {
       "id": "28335",
       "anime": "Digimon: World's Best Picks",
       "song": "Limitless Dreams",
@@ -3293,6 +3284,13 @@
       "song": "SHAKARIKI!!",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/digimon-worlds-best-picks-opening"
+    },
+    {
+      "id": "28342",
+      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
+      "song": "Love You",
+      "kind": "TS",
+      "detailUrl": "https://aniplaylist.com/play/takopii-no-genzai-arigatou-mata-ashita-theme-song"
     },
     {
       "id": "28338",
@@ -3358,6 +3356,13 @@
       "detailUrl": "https://aniplaylist.com/play/the-ramparts-of-ice-season-2-opening"
     },
     {
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-ending"
+    },
+    {
       "id": "27992",
       "anime": "Black Clover 2nd Season",
       "song": "Yellow Brick Road",
@@ -3414,6 +3419,13 @@
       "detailUrl": "https://aniplaylist.com/play/chitose-is-in-the-ramune-bottle-part-2-opening"
     },
     {
+      "id": "28509",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Haru ga Tomori",
+      "kind": "TS",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-theme-song"
+    },
+    {
       "id": "27895",
       "anime": "The Apothecary Diaries Season 3",
       "song": "AIYOU",
@@ -3433,20 +3445,6 @@
       "song": "Kaze no Naka wa Hashirukkyanai!",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-opening"
-    },
-    {
-      "id": "27950",
-      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-      "song": "Mada Uso ni Naranai",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending"
-    },
-    {
-      "id": "28232",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Mist -Hikigatari ver.-",
-      "kind": "IN",
-      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-insert-song-ep-4-mist-hikigatari-ver"
     }
   ],
   "usableSamples": [
@@ -3511,70 +3509,6 @@
         "1848271511",
         "342123",
         "UCtKu2JpRMRNOCMProY5s8SA"
-      ]
-    },
-    {
-      "id": "28524",
-      "anime": "Vertex Force",
-      "song": "Original Soundtrack Vol. 3",
-      "artist": "Nobuaki Nobusawa",
-      "artistDisplay": "Nobuaki Nobusawa",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
-      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack Vol. 3",
-        "バーテックスフォース オリジナルサウンドトラック Vol. 3"
-      ],
-      "animeCandidates": [
-        "Vertex Force",
-        "バーテックスフォース"
-      ],
-      "artistCandidates": [
-        "1003",
-        "Nobuaki Nobusawa",
-        "信澤宣明",
-        "4q4tYjUtx81Sfmm17JkH5I",
-        "877551022",
-        "10572287",
-        "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
       ]
     },
     {
@@ -3647,6 +3581,70 @@
         "1D3hV1Gke8LLRSn1aymglN"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28524",
+      "anime": "Vertex Force",
+      "song": "Original Soundtrack Vol. 3",
+      "artist": "Nobuaki Nobusawa",
+      "artistDisplay": "Nobuaki Nobusawa",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
+      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack Vol. 3",
+        "バーテックスフォース オリジナルサウンドトラック Vol. 3"
+      ],
+      "animeCandidates": [
+        "Vertex Force",
+        "バーテックスフォース"
+      ],
+      "artistCandidates": [
+        "1003",
+        "Nobuaki Nobusawa",
+        "信澤宣明",
+        "4q4tYjUtx81Sfmm17JkH5I",
+        "877551022",
+        "10572287",
+        "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
+      ]
     },
     {
       "id": "28521",
@@ -3785,70 +3783,6 @@
         "UCfbzpFkr-Idf7e4TdLudMEQ"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28342",
-      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
-      "song": "Love You",
-      "artist": "Tele",
-      "artistDisplay": "Tele",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
-      "apple": "https://geo.music.apple.com/album/6828712712?i=6828712713&at=1001l384j&ct=website-takopii-no-genzai-arigatou-ma-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/takopii-no-genzai-arigatou-mata-ashita-theme-song",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Love You",
-        "らびゅー"
-      ],
-      "animeCandidates": [
-        "Takopii no Genzai: Arigatou, Mata Ashita",
-        "タコピーの原罪 -ありがとう、また明日-",
-        "Takopi's Original Sin",
-        "Takopii no Genzai Movie: Arigatou, Mata Ashita",
-        "劇場総集編 タコピーの原罪 -ありがとう、また明日-"
-      ],
-      "artistCandidates": [
-        "18062",
-        "Tele",
-        "2DesRdo7rppo0VC8cR3vsf",
-        "1605513087",
-        "80539",
-        "UCmwHShLM72vkB1K77F5Rwkg"
-      ]
     },
     {
       "id": "28335",
@@ -3992,6 +3926,70 @@
         "UCIdyBeiGorESL-FlrE_88Lw"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28342",
+      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
+      "song": "Love You",
+      "artist": "Tele",
+      "artistDisplay": "Tele",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
+      "apple": "https://geo.music.apple.com/album/6828712712?i=6828712713&at=1001l384j&ct=website-takopii-no-genzai-arigatou-ma-ts&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/takopii-no-genzai-arigatou-mata-ashita-theme-song",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Love You",
+        "らびゅー"
+      ],
+      "animeCandidates": [
+        "Takopii no Genzai: Arigatou, Mata Ashita",
+        "タコピーの原罪 -ありがとう、また明日-",
+        "Takopi's Original Sin",
+        "Takopii no Genzai Movie: Arigatou, Mata Ashita",
+        "劇場総集編 タコピーの原罪 -ありがとう、また明日-"
+      ],
+      "artistCandidates": [
+        "18062",
+        "Tele",
+        "2DesRdo7rppo0VC8cR3vsf",
+        "1605513087",
+        "80539",
+        "UCmwHShLM72vkB1K77F5Rwkg"
+      ]
     },
     {
       "id": "28338",
@@ -4593,6 +4591,68 @@
       "animethemesVideo": null
     },
     {
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "artist": "Nowlu",
+      "artistDisplay": "Nowlu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
+      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Iki",
+        "息"
+      ],
+      "animeCandidates": [
+        "Fool Night",
+        "フールナイト"
+      ],
+      "artistCandidates": [
+        "12154",
+        "Nowlu",
+        "0TAhk9VlgZqLcM4wn5nUpO",
+        "1616530162",
+        "164981917",
+        "UCXletLKBp8lJsi7KpItRMNQ"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "27992",
       "anime": "Black Clover 2nd Season",
       "song": "Yellow Brick Road",
@@ -5120,6 +5180,72 @@
       "animethemesVideo": null
     },
     {
+      "id": "28509",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Haru ga Tomori",
+      "artist": "Kenshi Yonezu",
+      "artistDisplay": "Kenshi Yonezu",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7",
+      "apple": "https://geo.music.apple.com/album/6843904842?i=6843905102&at=1001l384j&ct=website-the-apothecary-diaries-the-la-ts&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ea7e7e3dc4f42a7218076939f78daa39448eecaf@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-theme-song",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Haru ga Tomori",
+        "春が灯り",
+        "When Spring Glows"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries: The Late Lady's Treasure",
+        "The Apothecary Diaries Movie",
+        "Kusuriya no Hitorigoto Movie",
+        "劇場版 薬屋のひとりごと",
+        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+        "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      ],
+      "artistCandidates": [
+        "387",
+        "Kenshi Yonezu",
+        "米津玄師",
+        "1snhtMLeb2DYoMOcVbb8iB",
+        "530814268",
+        "5289039",
+        "UCC_OGcKdYY-aWFvVMFVGbzw"
+      ]
+    },
+    {
       "id": "27895",
       "anime": "The Apothecary Diaries Season 3",
       "song": "AIYOU",
@@ -5314,140 +5440,6 @@
         "UChmAdYjOdnnrSA2kBMKdoYw"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "27950",
-      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-      "song": "Mada Uso ni Naranai",
-      "artist": "Reini",
-      "artistDisplay": "Reini",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
-      "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/54b260fc0380de62dd13287fe93e292832fe21fa@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Mada Uso ni Naranai",
-        "まだ嘘にならない"
-      ],
-      "animeCandidates": [
-        "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-        "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-        "どうも、好きな人に惚れ薬を依頼された魔女です。",
-        "I'm a Witch Who's Crush Requested a Love Potion",
-        "Horemajo",
-        "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!"
-      ],
-      "artistCandidates": [
-        "24219",
-        "Reini",
-        "レイニ",
-        "1KExYvDuSlZMhkM6mLzjM6",
-        "1752611254",
-        "271898872",
-        "UC2PTQOPrZautcQGly-U6Uqw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28232",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Mist -Hikigatari ver.-",
-      "artist": "Kouki (CV: Yuu Kobayashi)",
-      "artistDisplay": "Kouki (CV: Yuu Kobayashi)",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 4)",
-      "episodes": [
-        "4"
-      ],
-      "spotify": "https://open.spotify.com/track/10384jlOLejbIdHinbrFWT",
-      "apple": "https://geo.music.apple.com/album/6819992281?i=6819992716&at=1001l384j&ct=website-even-the-student-council-in-ep-4&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/480ae241e7d0cf46e6db5881aeb896c8e028b18d@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-insert-song-ep-4-mist-hikigatari-ver",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Mist -Hikigatari ver.-",
-        "ミスト-弾き語りver.-"
-      ],
-      "animeCandidates": [
-        "Even the Student Council Has Its Holes!",
-        "Seitokai ni mo Ana wa Aru!",
-        "生徒会にも穴はある！",
-        "There Is Also a Hole in the Student Organization!"
-      ],
-      "artistCandidates": [
-        "25720",
-        "Kouki (CV: Yuu Kobayashi)",
-        "こうき (CV: 小林ゆう)",
-        "5I1RCWRrpcr1YIQ9Yd3qH6",
-        "6819992714",
-        "420777172",
-        "UCO_mhhAStCP9fPAVD8XShVw"
-      ]
     }
   ],
   "platformSamples": [
@@ -5460,20 +5452,20 @@
       "apple": "https://geo.music.apple.com/album/6811812078?i=6811812080&at=1001l384j&ct=website-yuruyuru-zukan-ts&app=music"
     },
     {
-      "id": "28524",
-      "anime": "Vertex Force",
-      "song": "Original Soundtrack Vol. 3",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
-      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music"
-    },
-    {
       "id": "28520",
       "anime": "FX Fighter Kurumi-chan",
       "song": "$・¥・€ - Death Hardcore Remix",
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/46egRJvi0MKYe7VEv58TPo",
       "apple": "https://geo.music.apple.com/album/6836241529?i=6836241539&at=1001l384j&ct=website-fx-fighter-kurumi-chan-ed-ep-12&app=music"
+    },
+    {
+      "id": "28524",
+      "anime": "Vertex Force",
+      "song": "Original Soundtrack Vol. 3",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
+      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music"
     },
     {
       "id": "28521",
@@ -5492,14 +5484,6 @@
       "apple": "https://geo.music.apple.com/album/6832440634?i=6832440635&at=1001l384j&ct=website-fool-night-op&app=music"
     },
     {
-      "id": "28342",
-      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
-      "song": "Love You",
-      "kind": "TS",
-      "spotify": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
-      "apple": "https://geo.music.apple.com/album/6828712712?i=6828712713&at=1001l384j&ct=website-takopii-no-genzai-arigatou-ma-ts&app=music"
-    },
-    {
       "id": "28335",
       "anime": "Digimon: World's Best Picks",
       "song": "Limitless Dreams",
@@ -5514,6 +5498,14 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/6GBSD84J7Q0Bqmtzje4OU2",
       "apple": "https://geo.music.apple.com/album/6831068358?i=6831068359&at=1001l384j&ct=website-digimon-worlds-best-picks-op&app=music"
+    },
+    {
+      "id": "28342",
+      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
+      "song": "Love You",
+      "kind": "TS",
+      "spotify": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
+      "apple": "https://geo.music.apple.com/album/6828712712?i=6828712713&at=1001l384j&ct=website-takopii-no-genzai-arigatou-ma-ts&app=music"
     },
     {
       "id": "28338",
@@ -5588,6 +5580,14 @@
       "apple": "https://geo.music.apple.com/album/6819121866?i=6819121868&at=1001l384j&ct=website-the-ramparts-of-ice-season-2-op&app=music"
     },
     {
+      "id": "28358",
+      "anime": "Fool Night",
+      "song": "Iki",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
+      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music"
+    },
+    {
       "id": "27992",
       "anime": "Black Clover 2nd Season",
       "song": "Yellow Brick Road",
@@ -5652,6 +5652,14 @@
       "apple": "https://geo.music.apple.com/album/6806963625?i=6806963628&at=1001l384j&ct=website-chitose-is-in-the-ramune-bott-op&app=music"
     },
     {
+      "id": "28509",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Haru ga Tomori",
+      "kind": "TS",
+      "spotify": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7",
+      "apple": "https://geo.music.apple.com/album/6843904842?i=6843905102&at=1001l384j&ct=website-the-apothecary-diaries-the-la-ts&app=music"
+    },
+    {
       "id": "27895",
       "anime": "The Apothecary Diaries Season 3",
       "song": "AIYOU",
@@ -5674,22 +5682,6 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/2GDIKOnevhJRqw5m9glYEG",
       "apple": "https://geo.music.apple.com/album/6833426443?i=6833426625&at=1001l384j&ct=website-even-the-student-council-has-op&app=music"
-    },
-    {
-      "id": "27950",
-      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-      "song": "Mada Uso ni Naranai",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
-      "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music"
-    },
-    {
-      "id": "28232",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Mist -Hikigatari ver.-",
-      "kind": "IN",
-      "spotify": "https://open.spotify.com/track/10384jlOLejbIdHinbrFWT",
-      "apple": "https://geo.music.apple.com/album/6819992281?i=6819992716&at=1001l384j&ct=website-even-the-student-council-in-ep-4&app=music"
     }
   ]
 }
