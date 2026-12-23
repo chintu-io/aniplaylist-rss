@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 139,
-  "animeThemesChecked": 3,
+  "resultCount": 142,
+  "animeThemesChecked": 4,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 20,
   "algoliaResponses": 9,
   "hitArrays": 18,
-  "rawHits": 139,
-  "uniqueHits": 139,
-  "normalized": 139,
-  "withSpotify": 7,
-  "withApple": 7,
-  "withDetailUrl": 7,
-  "resolvedSpotify": 7,
-  "recordThumbnails": 139,
+  "rawHits": 142,
+  "uniqueHits": 142,
+  "normalized": 142,
+  "withSpotify": 8,
+  "withApple": 8,
+  "withDetailUrl": 8,
+  "resolvedSpotify": 8,
+  "recordThumbnails": 142,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -373,6 +373,26 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg"
     },
     {
+      "id": "us_3603",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LADvNKD#00~o00XV%K={I|-n=|0M",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca@2xl.jpg"
+    },
+    {
+      "id": "us_3604",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/22b701e9ba721ac8c1f80e2e1a857afa8249718b.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LE72UGaz^-j^x_ozxFoItQafs-ba",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/22b701e9ba721ac8c1f80e2e1a857afa8249718b@2xl.jpg"
+    },
+    {
       "id": "us_3575",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d.jpg",
@@ -421,36 +441,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/bcd9de6193aa6851d08efa06751f78186a631d07@2xl.jpg"
-    },
-    {
-      "id": "us_3557",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L5C5;t=_009G00bcp0OY.A$iR50L",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
-    },
-    {
-      "id": "us_3556",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L5C5;t=_009G00bcp0OY.A$iR50L",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
     }
   ],
-  "expectedHits": 139,
+  "expectedHits": 142,
   "expectedPages": 9,
   "receivedPages": 9,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 139,
+      "nbHits": 142,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -458,7 +458,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -466,7 +466,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 139,
+      "nbHits": 142,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -474,7 +474,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -482,7 +482,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 139,
+      "nbHits": 142,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -490,7 +490,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -498,7 +498,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 139,
+      "nbHits": 142,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -506,7 +506,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -514,7 +514,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 139,
+      "nbHits": 142,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -522,7 +522,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -530,7 +530,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 139,
+      "nbHits": 142,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -538,7 +538,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -546,7 +546,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 139,
+      "nbHits": 142,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -554,7 +554,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -562,7 +562,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 139,
+      "nbHits": 142,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -570,7 +570,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -578,15 +578,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 139,
+      "nbHits": 142,
       "hitsPerPage": 16,
       "nbPages": 9,
-      "count": 11
+      "count": 14
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -888,6 +888,117 @@
         "150766952",
         "5392",
         "UCiRiIYBxS1l0pN9f7AH_UeA"
+      ]
+    },
+    {
+      "id": "us_3603",
+      "anime": "Medalist Movie",
+      "song": "Yakan Hikou",
+      "artist": "Tatsuya Kitani",
+      "artistDisplay": "Tatsuya Kitani",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Yakan Hikou",
+        "夜間飛行"
+      ],
+      "animeCandidates": [
+        "Medalist Movie",
+        "メダリスト 劇場版",
+        "Medalist"
+      ],
+      "artistCandidates": [
+        "7319",
+        "Tatsuya Kitani",
+        "キタニタツヤ",
+        "7mvhRvEAHiCTQHUnH7fgnv",
+        "1289607378",
+        "14476055",
+        "UChMOQ1DOaMPHX_KtFhRQszw"
+      ]
+    },
+    {
+      "id": "us_3604",
+      "anime": "Sekiro: No Defeat (TV)",
+      "song": "KIN-GYO",
+      "artist": "KITAMI",
+      "artistDisplay": "KITAMI",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/22b701e9ba721ac8c1f80e2e1a857afa8249718b@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "KIN-GYO"
+      ],
+      "animeCandidates": [
+        "Sekiro: No Defeat (TV)",
+        "SEKIRO: NO DEFEAT"
+      ],
+      "artistCandidates": [
+        "26315",
+        "KITAMI"
       ]
     },
     {
@@ -2245,128 +2356,6 @@
         "26069",
         "Shisuha (CV: Ai Kayano)"
       ]
-    },
-    {
-      "id": "us_3574",
-      "anime": "Sakamoto Days 2nd Season",
-      "song": "MARK",
-      "artist": "WurtS",
-      "artistDisplay": "WurtS",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/711ccd10b142d09552c40be0cfd55f3bc8c5bc40@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "MARK"
-      ],
-      "animeCandidates": [
-        "Sakamoto Days 2nd Season",
-        "SAKAMOTO DAYS 第2期",
-        "Sakamoto Days Season 2"
-      ],
-      "artistCandidates": [
-        "14247",
-        "WurtS",
-        "6oued35Hkg7GIEXqVfBrQK",
-        "1539148264",
-        "124263812",
-        "UC6H_7uSepAzrlayBjAb9rrg"
-      ]
-    },
-    {
-      "id": "28320",
-      "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-      "song": "Sai",
-      "artist": "LIL LEAGUE from EXILE TRIBE",
-      "artistDisplay": "LIL LEAGUE from EXILE TRIBE",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
-      "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sai",
-        "賽"
-      ],
-      "animeCandidates": [
-        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-        "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
-        "Another World Munchkin: Conquering the Dungeon as the Strongest and the Fastest with Only 1 HP",
-        "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
-        "Otherworldly Munchkin"
-      ],
-      "artistCandidates": [
-        "15798",
-        "LIL LEAGUE from EXILE TRIBE",
-        "6B51WqiWwRf7LytXwWhmHJ",
-        "1659320546",
-        "221568625",
-        "UCBX8q1IAtEBE5-ZGVdS1HbA"
-      ],
-      "animethemesVideo": null
     }
   ],
   "sourceMetadataSamples": [],
@@ -2405,6 +2394,13 @@
       "song": "Jokyoku \"Reimei\"",
       "kind": "OST",
       "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack-jokyoku-reimei"
+    },
+    {
+      "id": "26568",
+      "anime": "Sekiro: No Defeat (TV)",
+      "song": "Blu",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/sekiro-no-defeat-tv-ending"
     },
     {
       "id": "28075",
@@ -2747,6 +2743,68 @@
       ]
     },
     {
+      "id": "26568",
+      "anime": "Sekiro: No Defeat (TV)",
+      "song": "Blu",
+      "artist": "Ryuichi Sakamoto",
+      "artistDisplay": "Ryuichi Sakamoto",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2sKNqfBuZ9Z1Q9JIF3e1D8",
+      "apple": "https://geo.music.apple.com/album/1630170366?i=1630170663&at=1001l384j&ct=website-sekiro-no-defeat-tv-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/22b701e9ba721ac8c1f80e2e1a857afa8249718b@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/sekiro-no-defeat-tv-ending",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Blu"
+      ],
+      "animeCandidates": [
+        "Sekiro: No Defeat (TV)",
+        "SEKIRO: NO DEFEAT"
+      ],
+      "artistCandidates": [
+        "3337",
+        "Ryuichi Sakamoto",
+        "坂本 龍一",
+        "1tcgfoMTT1szjUeaikxRjA",
+        "271593168",
+        "62996",
+        "UCfWELfxrSN1ryuNWZtXqR3g"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "28075",
       "anime": "Inherit the Winds",
       "song": "Namida no Kawa",
@@ -2921,6 +2979,14 @@
       "kind": "OST",
       "spotify": "https://open.spotify.com/album/4PGsYpXx7jjqfio1qlWc8N",
       "apple": "https://geo.music.apple.com/album/6828269476?at=1001l384j&ct=website-inherit-the-winds-ost&app=music"
+    },
+    {
+      "id": "26568",
+      "anime": "Sekiro: No Defeat (TV)",
+      "song": "Blu",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/2sKNqfBuZ9Z1Q9JIF3e1D8",
+      "apple": "https://geo.music.apple.com/album/1630170366?i=1630170663&at=1001l384j&ct=website-sekiro-no-defeat-tv-ed&app=music"
     },
     {
       "id": "28075",

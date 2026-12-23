@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 276,
-  "animeThemesChecked": 163,
+  "resultCount": 277,
+  "animeThemesChecked": 164,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 38,
   "algoliaResponses": 18,
   "hitArrays": 36,
-  "rawHits": 276,
-  "uniqueHits": 276,
-  "normalized": 276,
-  "withSpotify": 242,
-  "withApple": 244,
-  "withDetailUrl": 245,
-  "resolvedSpotify": 242,
-  "recordThumbnails": 276,
+  "rawHits": 277,
+  "uniqueHits": 277,
+  "normalized": 277,
+  "withSpotify": 243,
+  "withApple": 245,
+  "withDetailUrl": 246,
+  "resolvedSpotify": 243,
+  "recordThumbnails": 277,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -152,73 +152,6 @@
       ]
     },
     {
-      "id": "28543",
-      "anime": "Magical Sisters Lulutto Lilly Part 2",
-      "song": "Kitto Never again",
-      "artist": "More : Once More",
-      "artistDisplay": "More : Once More",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 12)",
-      "episodes": [
-        "12"
-      ],
-      "spotify": "https://open.spotify.com/track/3SakoPKW01wtcWi5r2Neqr",
-      "apple": "https://geo.music.apple.com/album/6835282698?i=6835282699&at=1001l384j&ct=website-magical-sisters-lulutto-in-ep-12&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7eaade0f3e8b467aa8fd2c9aca314fe3115cf0a6@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-insert-song-ep-12-kitto-never-again",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kitto Never again",
-        "きっとNever again"
-      ],
-      "animeCandidates": [
-        "Magical Sisters Lulutto Lilly Part 2",
-        "魔法の姉妹ルルットリリィ 第2クール",
-        "Mahou no Shimai Lulutto Lilly Part 2"
-      ],
-      "artistCandidates": [
-        "26272",
-        "More : Once More",
-        "もあ・わんすもあ",
-        "6gqyi80e6sgjE4Otlm8sfh",
-        "6818464199",
-        "419767982",
-        "UCE73bt8stsZPTVv29KVhFIA"
-      ]
-    },
-    {
       "id": "28548",
       "anime": "Magical Sisters Lulutto Lilly Part 2",
       "song": "Song Collection & Soundtrack 2",
@@ -289,19 +222,21 @@
       ]
     },
     {
-      "id": "28526",
-      "anime": "Yuruyuru Zukan",
-      "song": "Subarashinka!",
-      "artist": "SHY",
-      "artistDisplay": "SHY",
+      "id": "28543",
+      "anime": "Magical Sisters Lulutto Lilly Part 2",
+      "song": "Kitto Never again",
+      "artist": "More : Once More",
+      "artistDisplay": "More : Once More",
       "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/5LCymn4ElPP8JwwvYCzMas",
-      "apple": "https://geo.music.apple.com/album/6811812078?i=6811812080&at=1001l384j&ct=website-yuruyuru-zukan-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/d0af7cbc5ca38625735fb92151d75440d3a64ed7@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/yuruyuru-zukan-theme-song",
+      "kind": "IN",
+      "kindLabel": "Insert (ep 12)",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/3SakoPKW01wtcWi5r2Neqr",
+      "apple": "https://geo.music.apple.com/album/6835282698?i=6835282699&at=1001l384j&ct=website-magical-sisters-lulutto-in-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7eaade0f3e8b467aa8fd2c9aca314fe3115cf0a6@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-insert-song-ep-12-kitto-never-again",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -318,6 +253,7 @@
         "platforms",
         "preview_url",
         "song_key",
+        "episodes",
         "song_type",
         "song_type_short",
         "anime_titles",
@@ -334,21 +270,95 @@
         "objectID"
       ],
       "titleCandidates": [
-        "Subarashinka!",
-        "すばら進化！"
+        "Kitto Never again",
+        "きっとNever again"
       ],
       "animeCandidates": [
-        "Yuruyuru Zukan",
-        "ゆるゆる図鑑"
+        "Magical Sisters Lulutto Lilly Part 2",
+        "魔法の姉妹ルルットリリィ 第2クール",
+        "Mahou no Shimai Lulutto Lilly Part 2"
       ],
       "artistCandidates": [
-        "25732",
-        "SHY",
-        "Spirit Hope Youth",
-        "0iGvXkWjJiExdA9Ns3tpbH",
-        "1848271511",
-        "342123",
-        "UCtKu2JpRMRNOCMProY5s8SA"
+        "26272",
+        "More : Once More",
+        "もあ・わんすもあ",
+        "6gqyi80e6sgjE4Otlm8sfh",
+        "6818464199",
+        "419767982",
+        "UCE73bt8stsZPTVv29KVhFIA"
+      ]
+    },
+    {
+      "id": "28561",
+      "anime": "Suikoden: The Anime",
+      "song": "Mangan Zenseki hao Nyannyan",
+      "artist": "Koji Nakamura",
+      "artistDisplay": "Koji Nakamura & Nanami (CV: Ayumi Hinohara)",
+      "artistDisplayCount": 2,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/74xl9KaTj7lWgDU7B2gNQl",
+      "apple": "https://geo.music.apple.com/album/6846917136?i=6846917137&at=1001l384j&ct=website-suikoden-the-anime-op-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1f118cc98f589fd9fa0126553a99b68d07d9f7dc@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/suikoden-the-anime-opening-ep-12",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mangan Zenseki hao Nyannyan",
+        "まんがんぜんせきhao娘々"
+      ],
+      "animeCandidates": [
+        "Suikoden: The Anime",
+        "幻想水滸伝",
+        "Gensou Suikoden"
+      ],
+      "artistCandidates": [
+        "8177",
+        "Koji Nakamura",
+        "中村弘二",
+        "1gXCdzLEaK18Qis2j0eQ0N",
+        "844208422",
+        "6433554",
+        "UCxvJrj2FqcUv8nN683SUkYg",
+        "26313",
+        "Nanami (CV: Ayumi Hinohara)",
+        "ナナミ (CV. 日原あゆみ)",
+        "Nanami (CV. Ayumi Hinohara)",
+        "38SSXRJMNQC3QLVrKcBm5I",
+        "433344702"
       ]
     }
   ],
@@ -375,6 +385,16 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/269d3fc77938b68413029bdee4fbff73b0173b92@2xl.jpeg"
     },
     {
+      "id": "28548",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/4853572a910a94def09d5f0d5cc04f9f64de6de6.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LEP~NjaQ;K{ytcGDT0ww~A=JJV9]",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/4853572a910a94def09d5f0d5cc04f9f64de6de6@2xl.jpeg"
+    },
+    {
       "id": "28543",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/7eaade0f3e8b467aa8fd2c9aca314fe3115cf0a6.jpeg",
@@ -385,14 +405,14 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/7eaade0f3e8b467aa8fd2c9aca314fe3115cf0a6@2xl.jpeg"
     },
     {
-      "id": "28548",
+      "id": "28561",
       "thumbnailType": "string",
-      "thumbnail": "thumbnails/4853572a910a94def09d5f0d5cc04f9f64de6de6.jpeg",
+      "thumbnail": "thumbnails/1f118cc98f589fd9fa0126553a99b68d07d9f7dc.jpeg",
       "thumbnailHashType": "string",
-      "thumbnail_hash": "LEP~NjaQ;K{ytcGDT0ww~A=JJV9]",
+      "thumbnail_hash": "LBMFbf9Yaxj@cbj?WBWBs;oMafay",
       "blurImageType": "number",
       "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/4853572a910a94def09d5f0d5cc04f9f64de6de6@2xl.jpeg"
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1f118cc98f589fd9fa0126553a99b68d07d9f7dc@2xl.jpeg"
     },
     {
       "id": "28526",
@@ -463,26 +483,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/4ce51227ec08d3d8abb329d265054fdd36946dca@2xl.jpeg"
-    },
-    {
-      "id": "28342",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LAAw9s8_NbD%00.8Di-;~qD$.8IA",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1@2xl.jpeg"
     }
   ],
-  "expectedHits": 276,
+  "expectedHits": 277,
   "expectedPages": 18,
   "receivedPages": 18,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -490,7 +500,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -498,7 +508,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -506,7 +516,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -514,7 +524,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -522,7 +532,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -530,7 +540,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -538,7 +548,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -546,7 +556,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -554,7 +564,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -562,7 +572,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -570,7 +580,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -578,7 +588,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -586,7 +596,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -594,7 +604,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -602,7 +612,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -610,7 +620,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -618,7 +628,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -626,7 +636,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -634,7 +644,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -642,7 +652,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -650,7 +660,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -658,7 +668,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -666,7 +676,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -674,7 +684,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -682,7 +692,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -690,7 +700,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -698,7 +708,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -706,7 +716,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -714,7 +724,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -722,7 +732,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -730,7 +740,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -738,7 +748,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -746,7 +756,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -754,15 +764,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 17,
-      "nbHits": 276,
+      "nbHits": 277,
       "hitsPerPage": 16,
       "nbPages": 18,
-      "count": 4
+      "count": 5
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28960,
+      "nbHits": 28983,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -899,73 +909,6 @@
       ]
     },
     {
-      "id": "28543",
-      "anime": "Magical Sisters Lulutto Lilly Part 2",
-      "song": "Kitto Never again",
-      "artist": "More : Once More",
-      "artistDisplay": "More : Once More",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 12)",
-      "episodes": [
-        "12"
-      ],
-      "spotify": "https://open.spotify.com/track/3SakoPKW01wtcWi5r2Neqr",
-      "apple": "https://geo.music.apple.com/album/6835282698?i=6835282699&at=1001l384j&ct=website-magical-sisters-lulutto-in-ep-12&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7eaade0f3e8b467aa8fd2c9aca314fe3115cf0a6@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-insert-song-ep-12-kitto-never-again",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kitto Never again",
-        "きっとNever again"
-      ],
-      "animeCandidates": [
-        "Magical Sisters Lulutto Lilly Part 2",
-        "魔法の姉妹ルルットリリィ 第2クール",
-        "Mahou no Shimai Lulutto Lilly Part 2"
-      ],
-      "artistCandidates": [
-        "26272",
-        "More : Once More",
-        "もあ・わんすもあ",
-        "6gqyi80e6sgjE4Otlm8sfh",
-        "6818464199",
-        "419767982",
-        "UCE73bt8stsZPTVv29KVhFIA"
-      ]
-    },
-    {
       "id": "28548",
       "anime": "Magical Sisters Lulutto Lilly Part 2",
       "song": "Song Collection & Soundtrack 2",
@@ -1034,6 +977,147 @@
         "0LyfQWJT6nXafLPZqxe9Of",
         "108420982"
       ]
+    },
+    {
+      "id": "28543",
+      "anime": "Magical Sisters Lulutto Lilly Part 2",
+      "song": "Kitto Never again",
+      "artist": "More : Once More",
+      "artistDisplay": "More : Once More",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 12)",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/3SakoPKW01wtcWi5r2Neqr",
+      "apple": "https://geo.music.apple.com/album/6835282698?i=6835282699&at=1001l384j&ct=website-magical-sisters-lulutto-in-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7eaade0f3e8b467aa8fd2c9aca314fe3115cf0a6@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-insert-song-ep-12-kitto-never-again",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kitto Never again",
+        "きっとNever again"
+      ],
+      "animeCandidates": [
+        "Magical Sisters Lulutto Lilly Part 2",
+        "魔法の姉妹ルルットリリィ 第2クール",
+        "Mahou no Shimai Lulutto Lilly Part 2"
+      ],
+      "artistCandidates": [
+        "26272",
+        "More : Once More",
+        "もあ・わんすもあ",
+        "6gqyi80e6sgjE4Otlm8sfh",
+        "6818464199",
+        "419767982",
+        "UCE73bt8stsZPTVv29KVhFIA"
+      ]
+    },
+    {
+      "id": "28561",
+      "anime": "Suikoden: The Anime",
+      "song": "Mangan Zenseki hao Nyannyan",
+      "artist": "Koji Nakamura",
+      "artistDisplay": "Koji Nakamura & Nanami (CV: Ayumi Hinohara)",
+      "artistDisplayCount": 2,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/74xl9KaTj7lWgDU7B2gNQl",
+      "apple": "https://geo.music.apple.com/album/6846917136?i=6846917137&at=1001l384j&ct=website-suikoden-the-anime-op-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1f118cc98f589fd9fa0126553a99b68d07d9f7dc@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/suikoden-the-anime-opening-ep-12",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mangan Zenseki hao Nyannyan",
+        "まんがんぜんせきhao娘々"
+      ],
+      "animeCandidates": [
+        "Suikoden: The Anime",
+        "幻想水滸伝",
+        "Gensou Suikoden"
+      ],
+      "artistCandidates": [
+        "8177",
+        "Koji Nakamura",
+        "中村弘二",
+        "1gXCdzLEaK18Qis2j0eQ0N",
+        "844208422",
+        "6433554",
+        "UCxvJrj2FqcUv8nN683SUkYg",
+        "26313",
+        "Nanami (CV: Ayumi Hinohara)",
+        "ナナミ (CV. 日原あゆみ)",
+        "Nanami (CV. Ayumi Hinohara)",
+        "38SSXRJMNQC3QLVrKcBm5I",
+        "433344702"
+      ],
+      "animethemesVideo": null
     },
     {
       "id": "28526",
@@ -2645,60 +2729,6 @@
         "UCNrMzBJs0ZNlRApq80pqrbA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "us_3594",
-      "anime": "Film Grain",
-      "song": "Film Grain",
-      "artist": "Iida Pochi.",
-      "artistDisplay": "Iida Pochi.",
-      "artistDisplayCount": 1,
-      "kind": "MV",
-      "kindLabel": "Music Video",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/459680448aba55b6a4b555c2f81886838a8ba8d4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Film Grain",
-        "フィルムグレイン"
-      ],
-      "animeCandidates": [
-        "Film Grain",
-        "フィルムグレイン"
-      ],
-      "artistCandidates": [
-        "26245",
-        "Iida Pochi.",
-        "飯田ぽち。"
-      ]
     }
   ],
   "sourceMetadataSamples": [
@@ -3241,6 +3271,13 @@
       "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-original-soundtrack"
     },
     {
+      "id": "28548",
+      "anime": "Magical Sisters Lulutto Lilly Part 2",
+      "song": "Song Collection & Soundtrack 2",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-original-soundtrack"
+    },
+    {
       "id": "28543",
       "anime": "Magical Sisters Lulutto Lilly Part 2",
       "song": "Kitto Never again",
@@ -3248,11 +3285,11 @@
       "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-insert-song-ep-12-kitto-never-again"
     },
     {
-      "id": "28548",
-      "anime": "Magical Sisters Lulutto Lilly Part 2",
-      "song": "Song Collection & Soundtrack 2",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-original-soundtrack"
+      "id": "28561",
+      "anime": "Suikoden: The Anime",
+      "song": "Mangan Zenseki hao Nyannyan",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/suikoden-the-anime-opening-ep-12"
     },
     {
       "id": "28526",
@@ -3428,13 +3465,6 @@
       "song": "Fortress Defense",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-opening-1"
-    },
-    {
-      "id": "27976",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Pi",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-ending"
     }
   ],
   "usableSamples": [
@@ -3568,73 +3598,6 @@
       ]
     },
     {
-      "id": "28543",
-      "anime": "Magical Sisters Lulutto Lilly Part 2",
-      "song": "Kitto Never again",
-      "artist": "More : Once More",
-      "artistDisplay": "More : Once More",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 12)",
-      "episodes": [
-        "12"
-      ],
-      "spotify": "https://open.spotify.com/track/3SakoPKW01wtcWi5r2Neqr",
-      "apple": "https://geo.music.apple.com/album/6835282698?i=6835282699&at=1001l384j&ct=website-magical-sisters-lulutto-in-ep-12&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7eaade0f3e8b467aa8fd2c9aca314fe3115cf0a6@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-insert-song-ep-12-kitto-never-again",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kitto Never again",
-        "きっとNever again"
-      ],
-      "animeCandidates": [
-        "Magical Sisters Lulutto Lilly Part 2",
-        "魔法の姉妹ルルットリリィ 第2クール",
-        "Mahou no Shimai Lulutto Lilly Part 2"
-      ],
-      "artistCandidates": [
-        "26272",
-        "More : Once More",
-        "もあ・わんすもあ",
-        "6gqyi80e6sgjE4Otlm8sfh",
-        "6818464199",
-        "419767982",
-        "UCE73bt8stsZPTVv29KVhFIA"
-      ]
-    },
-    {
       "id": "28548",
       "anime": "Magical Sisters Lulutto Lilly Part 2",
       "song": "Song Collection & Soundtrack 2",
@@ -3703,6 +3666,147 @@
         "0LyfQWJT6nXafLPZqxe9Of",
         "108420982"
       ]
+    },
+    {
+      "id": "28543",
+      "anime": "Magical Sisters Lulutto Lilly Part 2",
+      "song": "Kitto Never again",
+      "artist": "More : Once More",
+      "artistDisplay": "More : Once More",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 12)",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/3SakoPKW01wtcWi5r2Neqr",
+      "apple": "https://geo.music.apple.com/album/6835282698?i=6835282699&at=1001l384j&ct=website-magical-sisters-lulutto-in-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7eaade0f3e8b467aa8fd2c9aca314fe3115cf0a6@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-insert-song-ep-12-kitto-never-again",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kitto Never again",
+        "きっとNever again"
+      ],
+      "animeCandidates": [
+        "Magical Sisters Lulutto Lilly Part 2",
+        "魔法の姉妹ルルットリリィ 第2クール",
+        "Mahou no Shimai Lulutto Lilly Part 2"
+      ],
+      "artistCandidates": [
+        "26272",
+        "More : Once More",
+        "もあ・わんすもあ",
+        "6gqyi80e6sgjE4Otlm8sfh",
+        "6818464199",
+        "419767982",
+        "UCE73bt8stsZPTVv29KVhFIA"
+      ]
+    },
+    {
+      "id": "28561",
+      "anime": "Suikoden: The Anime",
+      "song": "Mangan Zenseki hao Nyannyan",
+      "artist": "Koji Nakamura",
+      "artistDisplay": "Koji Nakamura & Nanami (CV: Ayumi Hinohara)",
+      "artistDisplayCount": 2,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/74xl9KaTj7lWgDU7B2gNQl",
+      "apple": "https://geo.music.apple.com/album/6846917136?i=6846917137&at=1001l384j&ct=website-suikoden-the-anime-op-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1f118cc98f589fd9fa0126553a99b68d07d9f7dc@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/suikoden-the-anime-opening-ep-12",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mangan Zenseki hao Nyannyan",
+        "まんがんぜんせきhao娘々"
+      ],
+      "animeCandidates": [
+        "Suikoden: The Anime",
+        "幻想水滸伝",
+        "Gensou Suikoden"
+      ],
+      "artistCandidates": [
+        "8177",
+        "Koji Nakamura",
+        "中村弘二",
+        "1gXCdzLEaK18Qis2j0eQ0N",
+        "844208422",
+        "6433554",
+        "UCxvJrj2FqcUv8nN683SUkYg",
+        "26313",
+        "Nanami (CV: Ayumi Hinohara)",
+        "ナナミ (CV. 日原あゆみ)",
+        "Nanami (CV. Ayumi Hinohara)",
+        "38SSXRJMNQC3QLVrKcBm5I",
+        "433344702"
+      ],
+      "animethemesVideo": null
     },
     {
       "id": "28526",
@@ -5362,73 +5466,6 @@
         "UC-cXutYzvqARF5wNKx1KCNA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "27976",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Pi",
-      "artist": "NANAOAKARI",
-      "artistDisplay": "NANAOAKARI",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6gPzc7BEL31CMiR8xognZ6",
-      "apple": "https://geo.music.apple.com/album/6833369313?i=6833369314&at=1001l384j&ct=website-even-the-student-council-has-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3c211ec26daf10bfeb915d011906f1279c285720@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Pi",
-        "ぴ"
-      ],
-      "animeCandidates": [
-        "Even the Student Council Has Its Holes!",
-        "Seitokai ni mo Ana wa Aru!",
-        "生徒会にも穴はある！",
-        "There Is Also a Hole in the Student Organization!"
-      ],
-      "artistCandidates": [
-        "569",
-        "NANAOAKARI",
-        "Nanawoakari",
-        "ナナヲアカリ",
-        "Akari Nanawo",
-        "06jSjpC81wzjoUoE61Fhdn",
-        "1326067929",
-        "128010782",
-        "UC160OjZevHTl0K8vk_g1vZQ"
-      ],
-      "animethemesVideo": null
     }
   ],
   "platformSamples": [
@@ -5449,6 +5486,14 @@
       "apple": "https://geo.music.apple.com/album/6838614146?at=1001l384j&ct=website-fx-fighter-kurumi-chan-ost&app=music"
     },
     {
+      "id": "28548",
+      "anime": "Magical Sisters Lulutto Lilly Part 2",
+      "song": "Song Collection & Soundtrack 2",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/78a7BbCygmYj6G8TmvqMfm",
+      "apple": "https://geo.music.apple.com/album/6838644006?at=1001l384j&ct=website-magical-sisters-lulutto-lill-ost&app=music"
+    },
+    {
       "id": "28543",
       "anime": "Magical Sisters Lulutto Lilly Part 2",
       "song": "Kitto Never again",
@@ -5457,12 +5502,12 @@
       "apple": "https://geo.music.apple.com/album/6835282698?i=6835282699&at=1001l384j&ct=website-magical-sisters-lulutto-in-ep-12&app=music"
     },
     {
-      "id": "28548",
-      "anime": "Magical Sisters Lulutto Lilly Part 2",
-      "song": "Song Collection & Soundtrack 2",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/78a7BbCygmYj6G8TmvqMfm",
-      "apple": "https://geo.music.apple.com/album/6838644006?at=1001l384j&ct=website-magical-sisters-lulutto-lill-ost&app=music"
+      "id": "28561",
+      "anime": "Suikoden: The Anime",
+      "song": "Mangan Zenseki hao Nyannyan",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/74xl9KaTj7lWgDU7B2gNQl",
+      "apple": "https://geo.music.apple.com/album/6846917136?i=6846917137&at=1001l384j&ct=website-suikoden-the-anime-op-ep-12&app=music"
     },
     {
       "id": "28526",
@@ -5663,14 +5708,6 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/0MVKlIHanWrSMgwtsI7WMS",
       "apple": "https://geo.music.apple.com/album/6811735538?i=6811735539&at=1001l384j&ct=website-ao-ashi-season-2-op1&app=music"
-    },
-    {
-      "id": "27976",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Pi",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/6gPzc7BEL31CMiR8xognZ6",
-      "apple": "https://geo.music.apple.com/album/6833369313?i=6833369314&at=1001l384j&ct=website-even-the-student-council-has-ed&app=music"
     }
   ]
 }
