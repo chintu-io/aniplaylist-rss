@@ -1,5 +1,5 @@
 Fall 2026: results=277 uniqueHits=277 normalized=277 spotify=243 apple=245 accepted=243
-Winter 2027: results=142 uniqueHits=142 normalized=142 spotify=8 apple=8 accepted=8
+Winter 2027: results=144 uniqueHits=144 normalized=144 spotify=8 apple=8 accepted=8
 Spring 2027: results=7 uniqueHits=7 normalized=7 spotify=0 apple=0 accepted=0
 Summer 2027: results=? uniqueHits=0 normalized=0 spotify=0 apple=0 accepted=0
 Fall 2027: results=? uniqueHits=1 normalized=1 spotify=0 apple=0 accepted=0

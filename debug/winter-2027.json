@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 142,
+  "resultCount": 144,
   "animeThemesChecked": 4,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 5,
   "jsonResponses": 20,
   "algoliaResponses": 9,
   "hitArrays": 18,
-  "rawHits": 142,
-  "uniqueHits": 142,
-  "normalized": 142,
+  "rawHits": 144,
+  "uniqueHits": 144,
+  "normalized": 144,
   "withSpotify": 8,
   "withApple": 8,
   "withDetailUrl": 8,
   "resolvedSpotify": 8,
-  "recordThumbnails": 142,
+  "recordThumbnails": 144,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -443,14 +443,14 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/bcd9de6193aa6851d08efa06751f78186a631d07@2xl.jpg"
     }
   ],
-  "expectedHits": 142,
+  "expectedHits": 144,
   "expectedPages": 9,
   "receivedPages": 9,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 142,
+      "nbHits": 144,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -458,7 +458,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28983,
+      "nbHits": 28985,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -466,7 +466,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 142,
+      "nbHits": 144,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -474,7 +474,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28983,
+      "nbHits": 28985,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -482,7 +482,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 142,
+      "nbHits": 144,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -490,7 +490,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28983,
+      "nbHits": 28985,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -498,7 +498,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 142,
+      "nbHits": 144,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -506,7 +506,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28983,
+      "nbHits": 28985,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -514,7 +514,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 142,
+      "nbHits": 144,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -522,7 +522,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28983,
+      "nbHits": 28985,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -530,7 +530,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 142,
+      "nbHits": 144,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -538,7 +538,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28983,
+      "nbHits": 28985,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -546,7 +546,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 142,
+      "nbHits": 144,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -554,7 +554,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28983,
+      "nbHits": 28985,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -562,7 +562,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 142,
+      "nbHits": 144,
       "hitsPerPage": 16,
       "nbPages": 9,
       "count": 16
@@ -570,7 +570,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28983,
+      "nbHits": 28985,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -578,15 +578,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 142,
+      "nbHits": 144,
       "hitsPerPage": 16,
       "nbPages": 9,
-      "count": 14
+      "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28983,
+      "nbHits": 28985,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -1411,6 +1411,127 @@
         "283473471",
         "333628081",
         "UCN6CRLFQD6VmYzSE2zsIjyw"
+      ]
+    },
+    {
+      "id": "us_3606",
+      "anime": "From Far Away",
+      "song": "Hanarenaide",
+      "artist": "CROWN HEAD",
+      "artistDisplay": "CROWN HEAD",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b0434dbd79dc205c1f788c134fbb6987f19b2d2d@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Hanarenaide",
+        "離れないで"
+      ],
+      "animeCandidates": [
+        "From Far Away",
+        "Kanata kara",
+        "From the Other Side",
+        "彼⽅から",
+        "彼方から"
+      ],
+      "artistCandidates": [
+        "18138",
+        "CROWN HEAD",
+        "0RFzlsPSCSgKapPUDwAgtK",
+        "1815762500",
+        "5695314",
+        "UCciExH7dSb2eVg_hQ5qinFw"
+      ]
+    },
+    {
+      "id": "us_3605",
+      "anime": "From Far Away",
+      "song": "Light The Dark",
+      "artist": "ONE N' ONLY",
+      "artistDisplay": "ONE N' ONLY",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b0434dbd79dc205c1f788c134fbb6987f19b2d2d@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Light The Dark"
+      ],
+      "animeCandidates": [
+        "From Far Away",
+        "Kanata kara",
+        "From the Other Side",
+        "彼⽅から",
+        "彼方から"
+      ],
+      "artistCandidates": [
+        "12910",
+        "ONE N' ONLY",
+        "6Pob63g9NOdT7moTAUZ4GB",
+        "1442049224",
+        "64468812",
+        "UCHre4mjFw_6krWktJfzk77w"
       ]
     },
     {
@@ -2239,122 +2360,6 @@
         "1524318838",
         "224043525",
         "UCJI8ldaIM5VGPh_4SkoSRoA"
-      ]
-    },
-    {
-      "id": "us_3544",
-      "anime": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
-      "song": "No Eden",
-      "artist": "Leo Ieiri",
-      "artistDisplay": "Leo Ieiri",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/afc85eb98a73b6aed2d9c7aff93f0e8e26f5fb2b@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "No Eden"
-      ],
-      "animeCandidates": [
-        "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
-        "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
-        "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
-        "Iseleve"
-      ],
-      "artistCandidates": [
-        "176",
-        "Leo Ieiri",
-        "家入レオ",
-        "1XErHyc10VN8bfGKma1Yyc",
-        "485238266",
-        "5743033",
-        "UCuOrtCxSxcmIzNrmmCmQS2w"
-      ]
-    },
-    {
-      "id": "us_3543",
-      "anime": "Gacha Girls Corps",
-      "song": "KAKINKA ☆ KINKA!",
-      "artist": "Norl (CV: Miyu Tomita)",
-      "artistDisplay": "Norl (CV: Miyu Tomita), Estelle (CV: Iori Noguchi) & Shisuha (CV: Ai Kayano)",
-      "artistDisplayCount": 3,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18198b75d24f9ad843953ef6367f1abc1f4e651f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "KAKINKA ☆ KINKA!"
-      ],
-      "animeCandidates": [
-        "Gacha Girls Corps",
-        "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-        "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ"
-      ],
-      "artistCandidates": [
-        "26067",
-        "Norl (CV: Miyu Tomita)",
-        "26068",
-        "Estelle (CV: Iori Noguchi)",
-        "26069",
-        "Shisuha (CV: Ai Kayano)"
       ]
     }
   ],
