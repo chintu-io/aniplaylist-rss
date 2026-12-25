@@ -7,7 +7,7 @@
   "animeThemesChecked": 4,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 6,
-  "jsonResponses": 21,
+  "jsonResponses": 20,
   "algoliaResponses": 9,
   "hitArrays": 18,
   "rawHits": 144,
@@ -23,72 +23,6 @@
   "mismatchedDetailPages": 0,
   "sample": [
     {
-      "id": "28518",
-      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-      "song": "Shelter",
-      "artist": "Mulasaki Ima",
-      "artistDisplay": "Mulasaki Ima",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd",
-      "apple": "https://geo.music.apple.com/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-theme-song",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Shelter",
-        "シェルター"
-      ],
-      "animeCandidates": [
-        "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-        "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
-      ],
-      "artistCandidates": [
-        "15073",
-        "Mulasaki Ima",
-        "紫今",
-        "ムラサキ イマ",
-        "Ima Mulasaki",
-        "紫 今",
-        "0iWST9kIo1KHBRQ5mYAqmY",
-        "1599545168",
-        "248520532",
-        "UC3atnuaadwis0OEvtk0p_aA"
-      ]
-    },
-    {
       "id": "us_3560",
       "anime": "Crowned in a Hundred Days",
       "song": "Re:Faith",
@@ -258,636 +192,6 @@
         "1090230944",
         "12363878",
         "UCUSfpWQG8PRpwbE8i7JeElA"
-      ]
-    },
-    {
-      "id": "us_3596",
-      "anime": "Magic Knight Rayearth (2026)",
-      "song": "Watashi ga Iru yo",
-      "artist": "FictionJunction YUUKA",
-      "artistDisplay": "FictionJunction YUUKA",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Watashi ga Iru yo",
-        "私がいるよ"
-      ],
-      "animeCandidates": [
-        "Magic Knight Rayearth (2026)",
-        "Mahou Kishi Rayearth",
-        "魔法騎士レイアース"
-      ],
-      "artistCandidates": [
-        "2689",
-        "FictionJunction YUUKA",
-        "3JGUu5XReRV4PnHYBNFbZf",
-        "150766952",
-        "5392",
-        "UCiRiIYBxS1l0pN9f7AH_UeA"
-      ]
-    }
-  ],
-  "errors": [],
-  "thumbnailFieldSamples": [
-    {
-      "id": "28518",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L8Nk||{N*K%O00~B9lrs2jJ5%$+w",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg"
-    },
-    {
-      "id": "us_3560",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LICY@M80mP+FBUxBNKe-xLsq-qT1",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg"
-    },
-    {
-      "id": "us_3559",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LICY@M80mP+FBUxBNKe-xLsq-qT1",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg"
-    },
-    {
-      "id": "us_3597",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L7L2|yjj0E,Kud^709IXDX@u7c]P",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg"
-    },
-    {
-      "id": "us_3596",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L7L2|yjj0E,Kud^709IXDX@u7c]P",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg"
-    },
-    {
-      "id": "us_3603",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LADvNKD#00~o00XV%K={I|-n=|0M",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca@2xl.jpg"
-    },
-    {
-      "id": "us_3604",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/22b701e9ba721ac8c1f80e2e1a857afa8249718b.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LE72UGaz^-j^x_ozxFoItQafs-ba",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/22b701e9ba721ac8c1f80e2e1a857afa8249718b@2xl.jpg"
-    },
-    {
-      "id": "us_3575",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LJJ[G9o~1BRo03r;+exZEVS5^xt6",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d@2xl.jpg"
-    },
-    {
-      "id": "us_3595",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/b2bd0d4085e985e4704810eb2b761189ec3e80f4.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LiJ*h;IlNMozTOpFtkN2xvnONbg3",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/b2bd0d4085e985e4704810eb2b761189ec3e80f4@2xl.jpg"
-    },
-    {
-      "id": "us_3568",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/1b7e9393cf2db813c20fed8a4cc2f7a0c7a1c08b.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LRJ%-A14}@^*vzbd-oIo4:R#Rko$",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/1b7e9393cf2db813c20fed8a4cc2f7a0c7a1c08b@2xl.jpg"
-    },
-    {
-      "id": "us_3563",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LCCjz_LN00?HMd-qKOEfMdI:%Mso",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg"
-    },
-    {
-      "id": "us_3602",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/bcd9de6193aa6851d08efa06751f78186a631d07.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LfL5LJo#FOxpY8xWIUM|IWIVWUo#",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/bcd9de6193aa6851d08efa06751f78186a631d07@2xl.jpg"
-    }
-  ],
-  "expectedHits": 144,
-  "expectedPages": 9,
-  "receivedPages": 9,
-  "hitMeta": [
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 144,
-      "hitsPerPage": 16,
-      "nbPages": 9,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28988,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 1,
-      "nbHits": 144,
-      "hitsPerPage": 16,
-      "nbPages": 9,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28988,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 2,
-      "nbHits": 144,
-      "hitsPerPage": 16,
-      "nbPages": 9,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28988,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 3,
-      "nbHits": 144,
-      "hitsPerPage": 16,
-      "nbPages": 9,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28988,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 4,
-      "nbHits": 144,
-      "hitsPerPage": 16,
-      "nbPages": 9,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28988,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 5,
-      "nbHits": 144,
-      "hitsPerPage": 16,
-      "nbPages": 9,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28988,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 6,
-      "nbHits": 144,
-      "hitsPerPage": 16,
-      "nbPages": 9,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28988,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 7,
-      "nbHits": 144,
-      "hitsPerPage": 16,
-      "nbPages": 9,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28988,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 8,
-      "nbHits": 144,
-      "hitsPerPage": 16,
-      "nbPages": 9,
-      "count": 16
-    },
-    {
-      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
-      "page": 0,
-      "nbHits": 28988,
-      "hitsPerPage": 0,
-      "nbPages": 0,
-      "count": 0
-    }
-  ],
-  "normalizedSamples": [
-    {
-      "id": "28518",
-      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-      "song": "Shelter",
-      "artist": "Mulasaki Ima",
-      "artistDisplay": "Mulasaki Ima",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd",
-      "apple": "https://geo.music.apple.com/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-theme-song",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Shelter",
-        "シェルター"
-      ],
-      "animeCandidates": [
-        "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-        "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
-      ],
-      "artistCandidates": [
-        "15073",
-        "Mulasaki Ima",
-        "紫今",
-        "ムラサキ イマ",
-        "Ima Mulasaki",
-        "紫 今",
-        "0iWST9kIo1KHBRQ5mYAqmY",
-        "1599545168",
-        "248520532",
-        "UC3atnuaadwis0OEvtk0p_aA"
-      ]
-    },
-    {
-      "id": "us_3560",
-      "anime": "Crowned in a Hundred Days",
-      "song": "Re:Faith",
-      "artist": "Namidairo no Keshigomu",
-      "artistDisplay": "Namidairo no Keshigomu",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Re:Faith"
-      ],
-      "animeCandidates": [
-        "Crowned in a Hundred Days",
-        "Bai Ri Cheng Wang",
-        "百日成王",
-        "俺が100日で王になる"
-      ],
-      "artistCandidates": [
-        "26141",
-        "Namidairo no Keshigomu",
-        "なみだ色の消しごむ"
-      ]
-    },
-    {
-      "id": "us_3559",
-      "anime": "Crowned in a Hundred Days",
-      "song": "See no de Jump",
-      "artist": "LIGHTSUM",
-      "artistDisplay": "LIGHTSUM",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "See no de Jump",
-        "せーのでジャンプ"
-      ],
-      "animeCandidates": [
-        "Crowned in a Hundred Days",
-        "Bai Ri Cheng Wang",
-        "百日成王",
-        "俺が100日で王になる"
-      ],
-      "artistCandidates": [
-        "26140",
-        "LIGHTSUM"
-      ]
-    },
-    {
-      "id": "us_3597",
-      "anime": "Magic Knight Rayearth (2026)",
-      "song": "Enten",
-      "artist": "POLKADOT STINGRAY",
-      "artistDisplay": "POLKADOT STINGRAY",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Enten",
-        "炎天"
-      ],
-      "animeCandidates": [
-        "Magic Knight Rayearth (2026)",
-        "Mahou Kishi Rayearth",
-        "魔法騎士レイアース"
-      ],
-      "artistCandidates": [
-        "925",
-        "POLKADOT STINGRAY",
-        "ポルカドットスティングレイ",
-        "5zV9afUO4DVqJeRaZvfNev",
-        "1090230944",
-        "12363878",
-        "UCUSfpWQG8PRpwbE8i7JeElA"
-      ]
-    },
-    {
-      "id": "us_3596",
-      "anime": "Magic Knight Rayearth (2026)",
-      "song": "Watashi ga Iru yo",
-      "artist": "FictionJunction YUUKA",
-      "artistDisplay": "FictionJunction YUUKA",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Watashi ga Iru yo",
-        "私がいるよ"
-      ],
-      "animeCandidates": [
-        "Magic Knight Rayearth (2026)",
-        "Mahou Kishi Rayearth",
-        "魔法騎士レイアース"
-      ],
-      "artistCandidates": [
-        "2689",
-        "FictionJunction YUUKA",
-        "3JGUu5XReRV4PnHYBNFbZf",
-        "150766952",
-        "5392",
-        "UCiRiIYBxS1l0pN9f7AH_UeA"
       ]
     },
     {
@@ -950,18 +254,512 @@
       ]
     },
     {
-      "id": "us_3604",
-      "anime": "Sekiro: No Defeat (TV)",
-      "song": "KIN-GYO",
-      "artist": "KITAMI",
-      "artistDisplay": "KITAMI",
+      "id": "us_3575",
+      "anime": "Aikatsu Stars!: Hoshiboshi no Progress",
+      "song": "Original Soundtrack",
+      "artist": "",
+      "artistDisplay": "",
+      "artistDisplayCount": 0,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "Aikatsu Stars!: Hoshiboshi no Progress",
+        "アイカツスターズ！ ～星々のProgress～",
+        "Aikatsu Stars: Progress of Stars"
+      ],
+      "artistCandidates": []
+    }
+  ],
+  "errors": [],
+  "thumbnailFieldSamples": [
+    {
+      "id": "us_3560",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LICY@M80mP+FBUxBNKe-xLsq-qT1",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg"
+    },
+    {
+      "id": "us_3559",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LICY@M80mP+FBUxBNKe-xLsq-qT1",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg"
+    },
+    {
+      "id": "us_3597",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L7L2|yjj0E,Kud^709IXDX@u7c]P",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg"
+    },
+    {
+      "id": "us_3603",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LADvNKD#00~o00XV%K={I|-n=|0M",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca@2xl.jpg"
+    },
+    {
+      "id": "us_3575",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LJJ[G9o~1BRo03r;+exZEVS5^xt6",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/48e47ee2efba790ae3f866d11efc2a9aa1d7957d@2xl.jpg"
+    },
+    {
+      "id": "us_3595",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/b2bd0d4085e985e4704810eb2b761189ec3e80f4.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LiJ*h;IlNMozTOpFtkN2xvnONbg3",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/b2bd0d4085e985e4704810eb2b761189ec3e80f4@2xl.jpg"
+    },
+    {
+      "id": "us_3568",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/1b7e9393cf2db813c20fed8a4cc2f7a0c7a1c08b.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LRJ%-A14}@^*vzbd-oIo4:R#Rko$",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/1b7e9393cf2db813c20fed8a4cc2f7a0c7a1c08b@2xl.jpg"
+    },
+    {
+      "id": "us_3563",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LCCjz_LN00?HMd-qKOEfMdI:%Mso",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/6b9e0ae821b9f3fbdbad11b17706ae5bed2e1a70@2xl.jpg"
+    },
+    {
+      "id": "us_3602",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/bcd9de6193aa6851d08efa06751f78186a631d07.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LfL5LJo#FOxpY8xWIUM|IWIVWUo#",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/bcd9de6193aa6851d08efa06751f78186a631d07@2xl.jpg"
+    },
+    {
+      "id": "us_3557",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L5C5;t=_009G00bcp0OY.A$iR50L",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
+    },
+    {
+      "id": "us_3556",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L5C5;t=_009G00bcp0OY.A$iR50L",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
+    },
+    {
+      "id": "us_3606",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/b0434dbd79dc205c1f788c134fbb6987f19b2d2d.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L9KmYXiVMUTUVAXw%l#O0*R1Vq?I",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/b0434dbd79dc205c1f788c134fbb6987f19b2d2d@2xl.jpg"
+    }
+  ],
+  "expectedHits": 144,
+  "expectedPages": 9,
+  "receivedPages": 9,
+  "hitMeta": [
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 144,
+      "hitsPerPage": 16,
+      "nbPages": 9,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 29001,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 1,
+      "nbHits": 144,
+      "hitsPerPage": 16,
+      "nbPages": 9,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 29001,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 2,
+      "nbHits": 144,
+      "hitsPerPage": 16,
+      "nbPages": 9,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 29001,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 3,
+      "nbHits": 144,
+      "hitsPerPage": 16,
+      "nbPages": 9,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 29001,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 4,
+      "nbHits": 144,
+      "hitsPerPage": 16,
+      "nbPages": 9,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 29001,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 5,
+      "nbHits": 144,
+      "hitsPerPage": 16,
+      "nbPages": 9,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 29001,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 6,
+      "nbHits": 144,
+      "hitsPerPage": 16,
+      "nbPages": 9,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 29001,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 7,
+      "nbHits": 144,
+      "hitsPerPage": 16,
+      "nbPages": 9,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 29001,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 8,
+      "nbHits": 144,
+      "hitsPerPage": 16,
+      "nbPages": 9,
+      "count": 16
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 29001,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    }
+  ],
+  "normalizedSamples": [
+    {
+      "id": "us_3560",
+      "anime": "Crowned in a Hundred Days",
+      "song": "Re:Faith",
+      "artist": "Namidairo no Keshigomu",
+      "artistDisplay": "Namidairo no Keshigomu",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Re:Faith"
+      ],
+      "animeCandidates": [
+        "Crowned in a Hundred Days",
+        "Bai Ri Cheng Wang",
+        "百日成王",
+        "俺が100日で王になる"
+      ],
+      "artistCandidates": [
+        "26141",
+        "Namidairo no Keshigomu",
+        "なみだ色の消しごむ"
+      ]
+    },
+    {
+      "id": "us_3559",
+      "anime": "Crowned in a Hundred Days",
+      "song": "See no de Jump",
+      "artist": "LIGHTSUM",
+      "artistDisplay": "LIGHTSUM",
       "artistDisplayCount": 1,
       "kind": "OP",
       "kindLabel": "Opening",
       "episodes": [],
       "spotify": "",
       "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/22b701e9ba721ac8c1f80e2e1a857afa8249718b@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "See no de Jump",
+        "せーのでジャンプ"
+      ],
+      "animeCandidates": [
+        "Crowned in a Hundred Days",
+        "Bai Ri Cheng Wang",
+        "百日成王",
+        "俺が100日で王になる"
+      ],
+      "artistCandidates": [
+        "26140",
+        "LIGHTSUM"
+      ]
+    },
+    {
+      "id": "us_3597",
+      "anime": "Magic Knight Rayearth (2026)",
+      "song": "Enten",
+      "artist": "POLKADOT STINGRAY",
+      "artistDisplay": "POLKADOT STINGRAY",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/28037ad8aacf689e5ac44b58de79f3e95d713f04@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Enten",
+        "炎天"
+      ],
+      "animeCandidates": [
+        "Magic Knight Rayearth (2026)",
+        "Mahou Kishi Rayearth",
+        "魔法騎士レイアース"
+      ],
+      "artistCandidates": [
+        "925",
+        "POLKADOT STINGRAY",
+        "ポルカドットスティングレイ",
+        "5zV9afUO4DVqJeRaZvfNev",
+        "1090230944",
+        "12363878",
+        "UCUSfpWQG8PRpwbE8i7JeElA"
+      ]
+    },
+    {
+      "id": "us_3603",
+      "anime": "Medalist Movie",
+      "song": "Yakan Hikou",
+      "artist": "Tatsuya Kitani",
+      "artistDisplay": "Tatsuya Kitani",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca@2xl.jpg",
       "detailUrl": "",
       "season": "Winter 2027",
       "rawKeys": [
@@ -990,15 +788,22 @@
         "objectID"
       ],
       "titleCandidates": [
-        "KIN-GYO"
+        "Yakan Hikou",
+        "夜間飛行"
       ],
       "animeCandidates": [
-        "Sekiro: No Defeat (TV)",
-        "SEKIRO: NO DEFEAT"
+        "Medalist Movie",
+        "メダリスト 劇場版",
+        "Medalist"
       ],
       "artistCandidates": [
-        "26315",
-        "KITAMI"
+        "7319",
+        "Tatsuya Kitani",
+        "キタニタツヤ",
+        "7mvhRvEAHiCTQHUnH7fgnv",
+        "1289607378",
+        "14476055",
+        "UChMOQ1DOaMPHX_KtFhRQszw"
       ]
     },
     {
@@ -2072,6 +1877,59 @@
       ]
     },
     {
+      "id": "us_3604",
+      "anime": "Sekiro: No Defeat (TV)",
+      "song": "KIN-GYO",
+      "artist": "KITAMI",
+      "artistDisplay": "KITAMI",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8385c9683956fb1f980335f446cdf6a51a4476b4@2xl.webp",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "KIN-GYO"
+      ],
+      "animeCandidates": [
+        "Sekiro: No Defeat (TV)",
+        "SEKIRO: NO DEFEAT",
+        "Sekiro: No Defeat"
+      ],
+      "artistCandidates": [
+        "26315",
+        "KITAMI"
+      ]
+    },
+    {
       "id": "us_3550",
       "anime": "Arcanadea",
       "song": "Dear You",
@@ -2361,6 +2219,122 @@
         "224043525",
         "UCJI8ldaIM5VGPh_4SkoSRoA"
       ]
+    },
+    {
+      "id": "us_3544",
+      "anime": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
+      "song": "No Eden",
+      "artist": "Leo Ieiri",
+      "artistDisplay": "Leo Ieiri",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/afc85eb98a73b6aed2d9c7aff93f0e8e26f5fb2b@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "No Eden"
+      ],
+      "animeCandidates": [
+        "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
+        "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+        "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
+        "Iseleve"
+      ],
+      "artistCandidates": [
+        "176",
+        "Leo Ieiri",
+        "家入レオ",
+        "1XErHyc10VN8bfGKma1Yyc",
+        "485238266",
+        "5743033",
+        "UCuOrtCxSxcmIzNrmmCmQS2w"
+      ]
+    },
+    {
+      "id": "us_3543",
+      "anime": "Gacha Girls Corps",
+      "song": "KAKINKA ☆ KINKA!",
+      "artist": "Norl (CV: Miyu Tomita)",
+      "artistDisplay": "Norl (CV: Miyu Tomita), Estelle (CV: Iori Noguchi) & Shisuha (CV: Ai Kayano)",
+      "artistDisplayCount": 3,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18198b75d24f9ad843953ef6367f1abc1f4e651f@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "KAKINKA ☆ KINKA!"
+      ],
+      "animeCandidates": [
+        "Gacha Girls Corps",
+        "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+        "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ"
+      ],
+      "artistCandidates": [
+        "26067",
+        "Norl (CV: Miyu Tomita)",
+        "26068",
+        "Estelle (CV: Iori Noguchi)",
+        "26069",
+        "Shisuha (CV: Ai Kayano)"
+      ]
     }
   ],
   "sourceMetadataSamples": [],
@@ -2462,7 +2436,6 @@
         "display_artists",
         "label",
         "short_link",
-        "status",
         "tags",
         "other_link_ids",
         "unreleased",
@@ -2693,7 +2666,7 @@
       "episodes": [],
       "spotify": "https://open.spotify.com/track/2sKNqfBuZ9Z1Q9JIF3e1D8",
       "apple": "https://geo.music.apple.com/album/1630170366?i=1630170663&at=1001l384j&ct=website-sekiro-no-defeat-tv-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/22b701e9ba721ac8c1f80e2e1a857afa8249718b@2xl.jpg",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8385c9683956fb1f980335f446cdf6a51a4476b4@2xl.webp",
       "detailUrl": "https://aniplaylist.com/play/sekiro-no-defeat-tv-ending",
       "season": "Winter 2027",
       "rawKeys": [
@@ -2730,7 +2703,8 @@
       ],
       "animeCandidates": [
         "Sekiro: No Defeat (TV)",
-        "SEKIRO: NO DEFEAT"
+        "SEKIRO: NO DEFEAT",
+        "Sekiro: No Defeat"
       ],
       "artistCandidates": [
         "3337",

@@ -7361,7 +7361,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -8115,7 +8114,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -8767,7 +8765,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -21672,7 +21669,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -23562,8 +23558,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -23631,7 +23625,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "tags",
       "other_link_ids",
       "unreleased",
@@ -24145,7 +24138,7 @@
     "episodes": [],
     "spotify": "https://open.spotify.com/track/2sKNqfBuZ9Z1Q9JIF3e1D8",
     "apple": "https://geo.music.apple.com/album/1630170366?i=1630170663&at=1001l384j&ct=website-sekiro-no-defeat-tv-ed&app=music",
-    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/22b701e9ba721ac8c1f80e2e1a857afa8249718b@2xl.jpg",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8385c9683956fb1f980335f446cdf6a51a4476b4@2xl.webp",
     "detailUrl": "https://aniplaylist.com/play/sekiro-no-defeat-tv-ending",
     "season": "Winter 2027",
     "rawKeys": [
@@ -24182,7 +24175,8 @@
     ],
     "animeCandidates": [
       "Sekiro: No Defeat (TV)",
-      "SEKIRO: NO DEFEAT"
+      "SEKIRO: NO DEFEAT",
+      "Sekiro: No Defeat"
     ],
     "artistCandidates": [
       "3337",
@@ -24195,5 +24189,72 @@
     ],
     "animethemesVideo": null,
     "firstSeen": "2026-12-23T16:31:06.000Z"
+  },
+  "6f9920d1baeee575": {
+    "id": "28572",
+    "anime": "Welsh & Shedar",
+    "song": "I'm in you",
+    "artist": "Hironobu Kageyama",
+    "artistDisplay": "Hironobu Kageyama",
+    "artistDisplayCount": 1,
+    "kind": "IN",
+    "kindLabel": "Insert (ep 7)",
+    "episodes": [
+      "7"
+    ],
+    "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
+    "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg",
+    "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you",
+    "season": "Fall 2026",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "episodes",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "status",
+      "tags",
+      "other_link_ids",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "I'm in you"
+    ],
+    "animeCandidates": [
+      "Welsh & Shedar",
+      "Aoki Denshou Welsh & Shedar",
+      "蒼き伝承 ウェルシュ＆シェダー"
+    ],
+    "artistCandidates": [
+      "2",
+      "Hironobu Kageyama",
+      "影山ヒロノブ",
+      "6qTKdHuHW9MFnjfV3JYmz8",
+      "334391255",
+      "9780734",
+      "UCaSg7S3Cnjg1Hcw28yPQi0w"
+    ],
+    "firstSeen": "2026-12-25T08:55:07.000Z"
   }
 }

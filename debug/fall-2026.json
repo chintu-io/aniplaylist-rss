@@ -3,25 +3,91 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 277,
+  "resultCount": 278,
   "animeThemesChecked": 164,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 38,
   "algoliaResponses": 18,
   "hitArrays": 36,
-  "rawHits": 277,
-  "uniqueHits": 277,
-  "normalized": 277,
-  "withSpotify": 243,
-  "withApple": 245,
-  "withDetailUrl": 246,
-  "resolvedSpotify": 243,
-  "recordThumbnails": 277,
+  "rawHits": 278,
+  "uniqueHits": 278,
+  "normalized": 278,
+  "withSpotify": 244,
+  "withApple": 246,
+  "withDetailUrl": 247,
+  "resolvedSpotify": 244,
+  "recordThumbnails": 278,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "28572",
+      "anime": "Welsh & Shedar",
+      "song": "I'm in you",
+      "artist": "Hironobu Kageyama",
+      "artistDisplay": "Hironobu Kageyama",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 7)",
+      "episodes": [
+        "7"
+      ],
+      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
+      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "I'm in you"
+      ],
+      "animeCandidates": [
+        "Welsh & Shedar",
+        "Aoki Denshou Welsh & Shedar",
+        "蒼き伝承 ウェルシュ＆シェダー"
+      ],
+      "artistCandidates": [
+        "2",
+        "Hironobu Kageyama",
+        "影山ヒロノブ",
+        "6qTKdHuHW9MFnjfV3JYmz8",
+        "334391255",
+        "9780734",
+        "UCaSg7S3Cnjg1Hcw28yPQi0w"
+      ]
+    },
     {
       "id": "28561",
       "anime": "Suikoden: The Anime",
@@ -293,77 +359,20 @@
         "0LyfQWJT6nXafLPZqxe9Of",
         "108420982"
       ]
-    },
-    {
-      "id": "28543",
-      "anime": "Magical Sisters Lulutto Lilly Part 2",
-      "song": "Kitto Never again",
-      "artist": "More : Once More",
-      "artistDisplay": "More : Once More",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 12)",
-      "episodes": [
-        "12"
-      ],
-      "spotify": "https://open.spotify.com/track/3SakoPKW01wtcWi5r2Neqr",
-      "apple": "https://geo.music.apple.com/album/6835282698?i=6835282699&at=1001l384j&ct=website-magical-sisters-lulutto-in-ep-12&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7eaade0f3e8b467aa8fd2c9aca314fe3115cf0a6@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-insert-song-ep-12-kitto-never-again",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kitto Never again",
-        "きっとNever again"
-      ],
-      "animeCandidates": [
-        "Magical Sisters Lulutto Lilly Part 2",
-        "魔法の姉妹ルルットリリィ 第2クール",
-        "Mahou no Shimai Lulutto Lilly Part 2"
-      ],
-      "artistCandidates": [
-        "26272",
-        "More : Once More",
-        "もあ・わんすもあ",
-        "6gqyi80e6sgjE4Otlm8sfh",
-        "6818464199",
-        "419767982",
-        "UCE73bt8stsZPTVv29KVhFIA"
-      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "28572",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LDGkqV}=004.00ElRQxH4TMx?bxv",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg"
+    },
     {
       "id": "28561",
       "thumbnailType": "string",
@@ -435,36 +444,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
     },
     {
-      "id": "28520",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LOEcSY1E}c1YFEJ$xHsD$Sw}a#kB",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89@2xl.jpeg"
-    },
-    {
-      "id": "28524",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L6DDO#008wHb^l?p4Uvf8w%e-,UZ",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg"
-    },
-    {
-      "id": "28521",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/4d468f3e30ac988341d931ff7221ead2c56032ea.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LDD9P%5Hngj_0[fdtAWX}P#PS5WF",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/4d468f3e30ac988341d931ff7221ead2c56032ea@2xl.jpeg"
-    },
-    {
       "id": "28085",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82.jpg",
@@ -483,16 +462,36 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg"
+    },
+    {
+      "id": "us_3612",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/06e5c9def466f6edcdbf38eba6b667aa4aaf2502.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L9J~om|.u3vO4o~V4?KQ035EMyxB",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/06e5c9def466f6edcdbf38eba6b667aa4aaf2502@2xl.jpg"
+    },
+    {
+      "id": "27821",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/62f935a021ce799e1890dd2bacab33a446e03999.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LRPzPz+vn3$i{0K5OsNcJUNaxGs-",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/62f935a021ce799e1890dd2bacab33a446e03999@2xl.jpeg"
     }
   ],
-  "expectedHits": 277,
+  "expectedHits": 278,
   "expectedPages": 18,
   "receivedPages": 18,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -500,7 +499,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -508,7 +507,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -516,7 +515,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -524,7 +523,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -532,7 +531,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -540,7 +539,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -548,7 +547,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -556,7 +555,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -564,7 +563,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -572,7 +571,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -580,7 +579,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -588,7 +587,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -596,7 +595,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -604,7 +603,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -612,7 +611,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -620,7 +619,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -628,7 +627,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -636,7 +635,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -644,7 +643,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -652,7 +651,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -660,7 +659,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -668,7 +667,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -676,7 +675,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -684,7 +683,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -692,7 +691,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -700,7 +699,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -708,7 +707,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -716,7 +715,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -724,7 +723,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -732,7 +731,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -740,7 +739,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -748,7 +747,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -756,7 +755,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -764,21 +763,87 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 17,
-      "nbHits": 277,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
-      "count": 5
+      "count": 6
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 28988,
+      "nbHits": 29001,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "28572",
+      "anime": "Welsh & Shedar",
+      "song": "I'm in you",
+      "artist": "Hironobu Kageyama",
+      "artistDisplay": "Hironobu Kageyama",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 7)",
+      "episodes": [
+        "7"
+      ],
+      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
+      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "I'm in you"
+      ],
+      "animeCandidates": [
+        "Welsh & Shedar",
+        "Aoki Denshou Welsh & Shedar",
+        "蒼き伝承 ウェルシュ＆シェダー"
+      ],
+      "artistCandidates": [
+        "2",
+        "Hironobu Kageyama",
+        "影山ヒロノブ",
+        "6qTKdHuHW9MFnjfV3JYmz8",
+        "334391255",
+        "9780734",
+        "UCaSg7S3Cnjg1Hcw28yPQi0w"
+      ]
+    },
     {
       "id": "28561",
       "anime": "Suikoden: The Anime",
@@ -1244,217 +1309,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28520",
-      "anime": "FX Fighter Kurumi-chan",
-      "song": "$・¥・€ - Death Hardcore Remix",
-      "artist": "Kurumi Fukuga (CV: Aina Suzuki)",
-      "artistDisplay": "Kurumi Fukuga (CV: Aina Suzuki) & Massive New Krew",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "12"
-      ],
-      "spotify": "https://open.spotify.com/track/46egRJvi0MKYe7VEv58TPo",
-      "apple": "https://geo.music.apple.com/album/6836241529?i=6836241539&at=1001l384j&ct=website-fx-fighter-kurumi-chan-ed-ep-12&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-ending-ep-12",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "$・¥・€ - Death Hardcore Remix",
-        "Dollar Yen Euro - Death Hardcore Remix"
-      ],
-      "animeCandidates": [
-        "FX Fighter Kurumi-chan",
-        "FX Senshi Kurumi-chan",
-        "FX戦士くるみちゃん"
-      ],
-      "artistCandidates": [
-        "24021",
-        "Kurumi Fukuga (CV: Aina Suzuki)",
-        "福賀くるみ (CV: 鈴木愛奈)",
-        "10imAtJXms1Dx3MKJpXsrp",
-        "6812579036",
-        "416287132",
-        "UClhEcDvAfTHa4mo-Jvo5How",
-        "26183",
-        "Massive New Krew",
-        "1D3hV1Gke8LLRSn1aymglN"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28524",
-      "anime": "Vertex Force",
-      "song": "Original Soundtrack Vol. 3",
-      "artist": "Nobuaki Nobusawa",
-      "artistDisplay": "Nobuaki Nobusawa",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
-      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack Vol. 3",
-        "バーテックスフォース オリジナルサウンドトラック Vol. 3"
-      ],
-      "animeCandidates": [
-        "Vertex Force",
-        "バーテックスフォース"
-      ],
-      "artistCandidates": [
-        "1003",
-        "Nobuaki Nobusawa",
-        "信澤宣明",
-        "4q4tYjUtx81Sfmm17JkH5I",
-        "877551022",
-        "10572287",
-        "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
-      ]
-    },
-    {
-      "id": "28521",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Original Soundtrack Vol. 1",
-      "artist": "Satoru Kousaki",
-      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
-      "artistDisplayCount": 3,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/2oM3bdyxeBxznohu4hj5Yx",
-      "apple": "https://music.apple.com/jp/album/6844395536?at=1001l384j&ct=website-the-apothecary-diaries-seas-ost1&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4d468f3e30ac988341d931ff7221ead2c56032ea@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-original-soundtrack-1",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack Vol. 1",
-        "TV アニメ『薬屋のひとりごと』第3期 オリジナル・サウンドトラック (Vol.1)",
-        "The Apothecary Diaries Season 3 Original Soundtrack (Vol.1)"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries Season 3",
-        "Kusuriya no Hitorigoto 3rd Season",
-        "The Pharmacist's Monologue",
-        "Drugstore Soliloquy",
-        "薬屋のひとりごと 第3期"
-      ],
-      "artistCandidates": [
-        "1137",
-        "Satoru Kousaki",
-        "神前暁",
-        "Satoru Kosaki",
-        "神前 暁",
-        "1IdRNuzZylVdtc9oA3wZTk",
-        "404614477",
-        "4663546",
-        "UCOeB9aeHgBVo6Tdpv3My_3w",
-        "725",
-        "Kevin Penkin",
-        "ケビン・ペンキン",
-        "4S33gEeiCjwfD1FJKfMT3Y",
-        "1113369160",
-        "10563699",
-        "UCmUdoXixFr4EffDIQkarfLg"
-      ]
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -1571,6 +1425,68 @@
         "26166",
         "Karen Araragi (CV: Eri Kitamura)",
         "阿良々木火憐（CV: 喜多村英梨）"
+      ]
+    },
+    {
+      "id": "us_3612",
+      "anime": "A Returner's Magic Should Be Special Season 2",
+      "song": "Original Soundtrack",
+      "artist": "Kenta Higashiohji",
+      "artistDisplay": "Kenta Higashiohji",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/06e5c9def466f6edcdbf38eba6b667aa4aaf2502@2xl.jpg",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "A Returner's Magic Should Be Special Season 2",
+        "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+        "Gwihwanja-ui Mabeop-eun Teukbyeol-haeya Hamnida",
+        "귀환자의 마법은 특별해야 합니다",
+        "帰還者の魔法は特別です 2期"
+      ],
+      "artistCandidates": [
+        "7157",
+        "Kenta Higashiohji",
+        "東大路憲太",
+        "0Ah8cRG8q40ykSGAfxGU3d",
+        "1133464992",
+        "133400762",
+        "10656671",
+        "UCeryybIzZKFgP1-LruhE-KA",
+        "UC0M4bFK4QI3XaGE6B7OGjMA"
       ]
     },
     {
@@ -2064,213 +1980,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28335",
-      "anime": "Digimon: World's Best Picks",
-      "song": "Limitless Dreams",
-      "artist": "Ayumi Miyazaki",
-      "artistDisplay": "Ayumi Miyazaki & Takayoshi Tanimoto",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2d6HIqT6XD50SKy5kIKiwB",
-      "apple": "https://geo.music.apple.com/album/6831068358?i=6831068360&at=1001l384j&ct=website-digimon-worlds-best-picks-ed1&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4ce51227ec08d3d8abb329d265054fdd36946dca@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/digimon-worlds-best-picks-ending-1",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Limitless Dreams"
-      ],
-      "animeCandidates": [
-        "Digimon: World's Best Picks",
-        "The Best Adventure We Chose",
-        "僕らが選んだベストアドベンチャー",
-        "Bokura ga Eranda Best Adventure"
-      ],
-      "artistCandidates": [
-        "12570",
-        "Ayumi Miyazaki",
-        "宮崎歩",
-        "4Hjely5D21wDWfluTrZRhT",
-        "218732056",
-        "74835282",
-        "UCk0cOzmc7azCdYwVlp9hMKw",
-        "3297",
-        "Takayoshi Tanimoto",
-        "谷本貴義",
-        "5nCVXtvsB2KsngsMbk8Hat",
-        "74954644",
-        "208716347",
-        "UCIdyBeiGorESL-FlrE_88Lw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28334",
-      "anime": "Digimon: World's Best Picks",
-      "song": "SHAKARIKI!!",
-      "artist": "Ayumi Miyazaki",
-      "artistDisplay": "Ayumi Miyazaki & Takayoshi Tanimoto",
-      "artistDisplayCount": 2,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6GBSD84J7Q0Bqmtzje4OU2",
-      "apple": "https://geo.music.apple.com/album/6831068358?i=6831068359&at=1001l384j&ct=website-digimon-worlds-best-picks-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4ce51227ec08d3d8abb329d265054fdd36946dca@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/digimon-worlds-best-picks-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "SHAKARIKI!!"
-      ],
-      "animeCandidates": [
-        "Digimon: World's Best Picks",
-        "The Best Adventure We Chose",
-        "僕らが選んだベストアドベンチャー",
-        "Bokura ga Eranda Best Adventure"
-      ],
-      "artistCandidates": [
-        "12570",
-        "Ayumi Miyazaki",
-        "宮崎歩",
-        "4Hjely5D21wDWfluTrZRhT",
-        "218732056",
-        "74835282",
-        "UCk0cOzmc7azCdYwVlp9hMKw",
-        "3297",
-        "Takayoshi Tanimoto",
-        "谷本貴義",
-        "5nCVXtvsB2KsngsMbk8Hat",
-        "74954644",
-        "208716347",
-        "UCIdyBeiGorESL-FlrE_88Lw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28342",
-      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
-      "song": "Love You",
-      "artist": "Tele",
-      "artistDisplay": "Tele",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
-      "apple": "https://geo.music.apple.com/album/6828712712?i=6828712713&at=1001l384j&ct=website-takopii-no-genzai-arigatou-ma-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/takopii-no-genzai-arigatou-mata-ashita-theme-song",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Love You",
-        "らびゅー"
-      ],
-      "animeCandidates": [
-        "Takopii no Genzai: Arigatou, Mata Ashita",
-        "タコピーの原罪 -ありがとう、また明日-",
-        "Takopi's Original Sin",
-        "Takopii no Genzai Movie: Arigatou, Mata Ashita",
-        "劇場総集編 タコピーの原罪 -ありがとう、また明日-"
-      ],
-      "artistCandidates": [
-        "18062",
-        "Tele",
-        "2DesRdo7rppo0VC8cR3vsf",
-        "1605513087",
-        "80539",
-        "UCmwHShLM72vkB1K77F5Rwkg"
-      ]
-    },
-    {
       "id": "28358",
       "anime": "Fool Night",
       "song": "Iki",
@@ -2459,6 +2168,70 @@
         "UC14Yc2Qv92DMuyNRlHvpo2Q"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28524",
+      "anime": "Vertex Force",
+      "song": "Original Soundtrack Vol. 3",
+      "artist": "Nobuaki Nobusawa",
+      "artistDisplay": "Nobuaki Nobusawa",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
+      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack Vol. 3",
+        "バーテックスフォース オリジナルサウンドトラック Vol. 3"
+      ],
+      "animeCandidates": [
+        "Vertex Force",
+        "バーテックスフォース"
+      ],
+      "artistCandidates": [
+        "1003",
+        "Nobuaki Nobusawa",
+        "信澤宣明",
+        "4q4tYjUtx81Sfmm17JkH5I",
+        "877551022",
+        "10572287",
+        "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
+      ]
     },
     {
       "id": "27905",
@@ -2708,6 +2481,204 @@
         "1727997785",
         "1337238",
         "UCnPf2oZPzg_pxf6RzjUoCgw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28130",
+      "anime": "Cyberpunk: Edgerunners 2",
+      "song": "Watson",
+      "artist": "Petite Meller",
+      "artistDisplay": "Petite Meller & Oslo Green",
+      "artistDisplayCount": 2,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2x6cIXV8np81mpKhHXNbDS",
+      "apple": "https://geo.music.apple.com/album/6823237344?i=6823237558&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/611deec5a26819ffd4f563a6f112f6689439e064@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Watson"
+      ],
+      "animeCandidates": [
+        "Cyberpunk: Edgerunners 2",
+        "サイバーパンク エッジランナーズ2",
+        "Cyberpunk Edgerunners 2"
+      ],
+      "artistCandidates": [
+        "23935",
+        "Petite Meller",
+        "2gUVyV9z7T6cielHCMSpvb",
+        "718238708",
+        "5299859",
+        "UCzhnTfx-ynhNr2irlAGAmRA",
+        "25653",
+        "Oslo Green",
+        "2A6l7lq3xqq2zLTOV3paBY",
+        "151888892"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27937",
+      "anime": "Ao Ashi Season 2",
+      "song": "Fortress Defense",
+      "artist": "10-FEET",
+      "artistDisplay": "10-FEET",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/0MVKlIHanWrSMgwtsI7WMS",
+      "apple": "https://geo.music.apple.com/album/6811735538?i=6811735539&at=1001l384j&ct=website-ao-ashi-season-2-op1&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e3f333b6a543fc5234d1113bdffe4a3f6b67cebe@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-opening-1",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Fortress Defense"
+      ],
+      "animeCandidates": [
+        "Ao Ashi Season 2",
+        "アオアシ Season2",
+        "Aoashi Season 2"
+      ],
+      "artistCandidates": [
+        "6543",
+        "10-FEET",
+        "0QZqdhoRQkn1VphAa5eX8h",
+        "76125500",
+        "3695",
+        "UC133vm68gS3LxTjT9mECW1Q",
+        "25509",
+        "ShoPro Anime Channel",
+        "ShoProアニメチャンネル",
+        "UC-cXutYzvqARF5wNKx1KCNA"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27976",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Pi",
+      "artist": "NANAOAKARI",
+      "artistDisplay": "NANAOAKARI",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6gPzc7BEL31CMiR8xognZ6",
+      "apple": "https://geo.music.apple.com/album/6833369313?i=6833369314&at=1001l384j&ct=website-even-the-student-council-has-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3c211ec26daf10bfeb915d011906f1279c285720@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Pi",
+        "ぴ"
+      ],
+      "animeCandidates": [
+        "Even the Student Council Has Its Holes!",
+        "Seitokai ni mo Ana wa Aru!",
+        "生徒会にも穴はある！",
+        "There Is Also a Hole in the Student Organization!"
+      ],
+      "artistCandidates": [
+        "569",
+        "NANAOAKARI",
+        "Nanawoakari",
+        "ナナヲアカリ",
+        "Akari Nanawo",
+        "06jSjpC81wzjoUoE61Fhdn",
+        "1326067929",
+        "128010782",
+        "UC160OjZevHTl0K8vk_g1vZQ"
       ],
       "animethemesVideo": null
     }
@@ -3227,6 +3198,13 @@
   ],
   "detailUrlSamples": [
     {
+      "id": "28572",
+      "anime": "Welsh & Shedar",
+      "song": "I'm in you",
+      "kind": "IN",
+      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you"
+    },
+    {
       "id": "28561",
       "anime": "Suikoden: The Anime",
       "song": "Mangan Zenseki hao Nyannyan",
@@ -3276,27 +3254,6 @@
       "detailUrl": "https://aniplaylist.com/play/fool-night-opening"
     },
     {
-      "id": "28520",
-      "anime": "FX Fighter Kurumi-chan",
-      "song": "$・¥・€ - Death Hardcore Remix",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-ending-ep-12"
-    },
-    {
-      "id": "28524",
-      "anime": "Vertex Force",
-      "song": "Original Soundtrack Vol. 3",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3"
-    },
-    {
-      "id": "28521",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Original Soundtrack Vol. 1",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-original-soundtrack-1"
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -3339,27 +3296,6 @@
       "detailUrl": "https://aniplaylist.com/play/the-ramparts-of-ice-season-2-opening"
     },
     {
-      "id": "28335",
-      "anime": "Digimon: World's Best Picks",
-      "song": "Limitless Dreams",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/digimon-worlds-best-picks-ending-1"
-    },
-    {
-      "id": "28334",
-      "anime": "Digimon: World's Best Picks",
-      "song": "SHAKARIKI!!",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/digimon-worlds-best-picks-opening"
-    },
-    {
-      "id": "28342",
-      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
-      "song": "Love You",
-      "kind": "TS",
-      "detailUrl": "https://aniplaylist.com/play/takopii-no-genzai-arigatou-mata-ashita-theme-song"
-    },
-    {
       "id": "28358",
       "anime": "Fool Night",
       "song": "Iki",
@@ -3379,6 +3315,13 @@
       "song": "AIYOU",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-ending"
+    },
+    {
+      "id": "28524",
+      "anime": "Vertex Force",
+      "song": "Original Soundtrack Vol. 3",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3"
     },
     {
       "id": "27905",
@@ -3409,13 +3352,6 @@
       "detailUrl": "https://aniplaylist.com/play/cyberpunk-edgerunners-2-ending"
     },
     {
-      "id": "28338",
-      "anime": "Onegai AiPri",
-      "song": "Kanaete Kiseki no Yell!",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/onegai-aipri-opening-2"
-    },
-    {
       "id": "27937",
       "anime": "Ao Ashi Season 2",
       "song": "Fortress Defense",
@@ -3435,9 +3371,110 @@
       "song": "Saku",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/chitose-is-in-the-ramune-bottle-part-2-opening"
+    },
+    {
+      "id": "28509",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Haru ga Tomori",
+      "kind": "TS",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-theme-song"
+    },
+    {
+      "id": "27956",
+      "anime": "Blue Box Season 2",
+      "song": "blue in",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-ending"
+    },
+    {
+      "id": "27953",
+      "anime": "Ranma ½ (2024) 3rd Season",
+      "song": "Sunao Miman",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/ranma-2024-3rd-season-opening"
+    },
+    {
+      "id": "27918",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Kaze no Naka wa Hashirukkyanai!",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-opening"
+    },
+    {
+      "id": "27950",
+      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "song": "Mada Uso ni Naranai",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending"
     }
   ],
   "usableSamples": [
+    {
+      "id": "28572",
+      "anime": "Welsh & Shedar",
+      "song": "I'm in you",
+      "artist": "Hironobu Kageyama",
+      "artistDisplay": "Hironobu Kageyama",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 7)",
+      "episodes": [
+        "7"
+      ],
+      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
+      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "I'm in you"
+      ],
+      "animeCandidates": [
+        "Welsh & Shedar",
+        "Aoki Denshou Welsh & Shedar",
+        "蒼き伝承 ウェルシュ＆シェダー"
+      ],
+      "artistCandidates": [
+        "2",
+        "Hironobu Kageyama",
+        "影山ヒロノブ",
+        "6qTKdHuHW9MFnjfV3JYmz8",
+        "334391255",
+        "9780734",
+        "UCaSg7S3Cnjg1Hcw28yPQi0w"
+      ]
+    },
     {
       "id": "28561",
       "anime": "Suikoden: The Anime",
@@ -3903,217 +3940,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28520",
-      "anime": "FX Fighter Kurumi-chan",
-      "song": "$・¥・€ - Death Hardcore Remix",
-      "artist": "Kurumi Fukuga (CV: Aina Suzuki)",
-      "artistDisplay": "Kurumi Fukuga (CV: Aina Suzuki) & Massive New Krew",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "12"
-      ],
-      "spotify": "https://open.spotify.com/track/46egRJvi0MKYe7VEv58TPo",
-      "apple": "https://geo.music.apple.com/album/6836241529?i=6836241539&at=1001l384j&ct=website-fx-fighter-kurumi-chan-ed-ep-12&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/dbe9167e54f579d0210ace0a1a8a988dae774e89@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-ending-ep-12",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "$・¥・€ - Death Hardcore Remix",
-        "Dollar Yen Euro - Death Hardcore Remix"
-      ],
-      "animeCandidates": [
-        "FX Fighter Kurumi-chan",
-        "FX Senshi Kurumi-chan",
-        "FX戦士くるみちゃん"
-      ],
-      "artistCandidates": [
-        "24021",
-        "Kurumi Fukuga (CV: Aina Suzuki)",
-        "福賀くるみ (CV: 鈴木愛奈)",
-        "10imAtJXms1Dx3MKJpXsrp",
-        "6812579036",
-        "416287132",
-        "UClhEcDvAfTHa4mo-Jvo5How",
-        "26183",
-        "Massive New Krew",
-        "1D3hV1Gke8LLRSn1aymglN"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28524",
-      "anime": "Vertex Force",
-      "song": "Original Soundtrack Vol. 3",
-      "artist": "Nobuaki Nobusawa",
-      "artistDisplay": "Nobuaki Nobusawa",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
-      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack Vol. 3",
-        "バーテックスフォース オリジナルサウンドトラック Vol. 3"
-      ],
-      "animeCandidates": [
-        "Vertex Force",
-        "バーテックスフォース"
-      ],
-      "artistCandidates": [
-        "1003",
-        "Nobuaki Nobusawa",
-        "信澤宣明",
-        "4q4tYjUtx81Sfmm17JkH5I",
-        "877551022",
-        "10572287",
-        "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
-      ]
-    },
-    {
-      "id": "28521",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Original Soundtrack Vol. 1",
-      "artist": "Satoru Kousaki",
-      "artistDisplay": "Satoru Kousaki, Kevin Penkin & Alisa Okehazama",
-      "artistDisplayCount": 3,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/2oM3bdyxeBxznohu4hj5Yx",
-      "apple": "https://music.apple.com/jp/album/6844395536?at=1001l384j&ct=website-the-apothecary-diaries-seas-ost1&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4d468f3e30ac988341d931ff7221ead2c56032ea@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-original-soundtrack-1",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack Vol. 1",
-        "TV アニメ『薬屋のひとりごと』第3期 オリジナル・サウンドトラック (Vol.1)",
-        "The Apothecary Diaries Season 3 Original Soundtrack (Vol.1)"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries Season 3",
-        "Kusuriya no Hitorigoto 3rd Season",
-        "The Pharmacist's Monologue",
-        "Drugstore Soliloquy",
-        "薬屋のひとりごと 第3期"
-      ],
-      "artistCandidates": [
-        "1137",
-        "Satoru Kousaki",
-        "神前暁",
-        "Satoru Kosaki",
-        "神前 暁",
-        "1IdRNuzZylVdtc9oA3wZTk",
-        "404614477",
-        "4663546",
-        "UCOeB9aeHgBVo6Tdpv3My_3w",
-        "725",
-        "Kevin Penkin",
-        "ケビン・ペンキン",
-        "4S33gEeiCjwfD1FJKfMT3Y",
-        "1113369160",
-        "10563699",
-        "UCmUdoXixFr4EffDIQkarfLg"
-      ]
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -4507,213 +4333,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28335",
-      "anime": "Digimon: World's Best Picks",
-      "song": "Limitless Dreams",
-      "artist": "Ayumi Miyazaki",
-      "artistDisplay": "Ayumi Miyazaki & Takayoshi Tanimoto",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2d6HIqT6XD50SKy5kIKiwB",
-      "apple": "https://geo.music.apple.com/album/6831068358?i=6831068360&at=1001l384j&ct=website-digimon-worlds-best-picks-ed1&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4ce51227ec08d3d8abb329d265054fdd36946dca@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/digimon-worlds-best-picks-ending-1",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Limitless Dreams"
-      ],
-      "animeCandidates": [
-        "Digimon: World's Best Picks",
-        "The Best Adventure We Chose",
-        "僕らが選んだベストアドベンチャー",
-        "Bokura ga Eranda Best Adventure"
-      ],
-      "artistCandidates": [
-        "12570",
-        "Ayumi Miyazaki",
-        "宮崎歩",
-        "4Hjely5D21wDWfluTrZRhT",
-        "218732056",
-        "74835282",
-        "UCk0cOzmc7azCdYwVlp9hMKw",
-        "3297",
-        "Takayoshi Tanimoto",
-        "谷本貴義",
-        "5nCVXtvsB2KsngsMbk8Hat",
-        "74954644",
-        "208716347",
-        "UCIdyBeiGorESL-FlrE_88Lw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28334",
-      "anime": "Digimon: World's Best Picks",
-      "song": "SHAKARIKI!!",
-      "artist": "Ayumi Miyazaki",
-      "artistDisplay": "Ayumi Miyazaki & Takayoshi Tanimoto",
-      "artistDisplayCount": 2,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6GBSD84J7Q0Bqmtzje4OU2",
-      "apple": "https://geo.music.apple.com/album/6831068358?i=6831068359&at=1001l384j&ct=website-digimon-worlds-best-picks-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4ce51227ec08d3d8abb329d265054fdd36946dca@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/digimon-worlds-best-picks-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "SHAKARIKI!!"
-      ],
-      "animeCandidates": [
-        "Digimon: World's Best Picks",
-        "The Best Adventure We Chose",
-        "僕らが選んだベストアドベンチャー",
-        "Bokura ga Eranda Best Adventure"
-      ],
-      "artistCandidates": [
-        "12570",
-        "Ayumi Miyazaki",
-        "宮崎歩",
-        "4Hjely5D21wDWfluTrZRhT",
-        "218732056",
-        "74835282",
-        "UCk0cOzmc7azCdYwVlp9hMKw",
-        "3297",
-        "Takayoshi Tanimoto",
-        "谷本貴義",
-        "5nCVXtvsB2KsngsMbk8Hat",
-        "74954644",
-        "208716347",
-        "UCIdyBeiGorESL-FlrE_88Lw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28342",
-      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
-      "song": "Love You",
-      "artist": "Tele",
-      "artistDisplay": "Tele",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
-      "apple": "https://geo.music.apple.com/album/6828712712?i=6828712713&at=1001l384j&ct=website-takopii-no-genzai-arigatou-ma-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/00c5f6ee9cf2265fec3be74f92e04951bbe07da1@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/takopii-no-genzai-arigatou-mata-ashita-theme-song",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Love You",
-        "らびゅー"
-      ],
-      "animeCandidates": [
-        "Takopii no Genzai: Arigatou, Mata Ashita",
-        "タコピーの原罪 -ありがとう、また明日-",
-        "Takopi's Original Sin",
-        "Takopii no Genzai Movie: Arigatou, Mata Ashita",
-        "劇場総集編 タコピーの原罪 -ありがとう、また明日-"
-      ],
-      "artistCandidates": [
-        "18062",
-        "Tele",
-        "2DesRdo7rppo0VC8cR3vsf",
-        "1605513087",
-        "80539",
-        "UCmwHShLM72vkB1K77F5Rwkg"
-      ]
-    },
-    {
       "id": "28358",
       "anime": "Fool Night",
       "song": "Iki",
@@ -4902,6 +4521,70 @@
         "UC14Yc2Qv92DMuyNRlHvpo2Q"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28524",
+      "anime": "Vertex Force",
+      "song": "Original Soundtrack Vol. 3",
+      "artist": "Nobuaki Nobusawa",
+      "artistDisplay": "Nobuaki Nobusawa",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
+      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9fae5aa434d1ed1d33af98202621f0d6031cfb70@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/vertex-force-original-soundtrack-3",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack Vol. 3",
+        "バーテックスフォース オリジナルサウンドトラック Vol. 3"
+      ],
+      "animeCandidates": [
+        "Vertex Force",
+        "バーテックスフォース"
+      ],
+      "artistCandidates": [
+        "1003",
+        "Nobuaki Nobusawa",
+        "信澤宣明",
+        "4q4tYjUtx81Sfmm17JkH5I",
+        "877551022",
+        "10572287",
+        "UCL2YV8cKYu7F3Qr2WkQ7sPQ"
+      ]
     },
     {
       "id": "27905",
@@ -5166,71 +4849,6 @@
       "animethemesVideo": null
     },
     {
-      "id": "28338",
-      "anime": "Onegai AiPri",
-      "song": "Kanaete Kiseki no Yell!",
-      "artist": "Onegai Kanae-tai",
-      "artistDisplay": "Onegai Kanae-tai",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0KVQhOV48fmK7K1bNVjcfO",
-      "apple": "https://geo.music.apple.com/album/6827469778?i=6827469779&at=1001l384j&ct=website-onegai-aipri-op2&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/09c3208a48b175f5686e7e276dc061af0e8055b3@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/onegai-aipri-opening-2",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kanaete Kiseki no Yell!",
-        "かなえてキセキのエール！"
-      ],
-      "animeCandidates": [
-        "Onegai AiPri",
-        "+Himitsu no AiPri 3rd Season",
-        "おねがいアイプリ"
-      ],
-      "artistCandidates": [
-        "19685",
-        "Onegai Kanae-tai",
-        "おねがいかなえ隊",
-        "0KDvjjHDsPzDwWRqssth1r",
-        "6804625080",
-        "412270352"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "27937",
       "anime": "Ao Ashi Season 2",
       "song": "Fortress Defense",
@@ -5431,9 +5049,344 @@
         "UCPsZegYUPKEsylhuz4Qs1Aw"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28509",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Haru ga Tomori",
+      "artist": "Kenshi Yonezu",
+      "artistDisplay": "Kenshi Yonezu",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7",
+      "apple": "https://geo.music.apple.com/album/6843904842?i=6843905102&at=1001l384j&ct=website-the-apothecary-diaries-the-la-ts&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ea7e7e3dc4f42a7218076939f78daa39448eecaf@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-theme-song",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Haru ga Tomori",
+        "春が灯り",
+        "When Spring Glows"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries: The Late Lady's Treasure",
+        "The Apothecary Diaries Movie",
+        "Kusuriya no Hitorigoto Movie",
+        "劇場版 薬屋のひとりごと",
+        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+        "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      ],
+      "artistCandidates": [
+        "387",
+        "Kenshi Yonezu",
+        "米津玄師",
+        "1snhtMLeb2DYoMOcVbb8iB",
+        "530814268",
+        "5289039",
+        "UCC_OGcKdYY-aWFvVMFVGbzw"
+      ]
+    },
+    {
+      "id": "27956",
+      "anime": "Blue Box Season 2",
+      "song": "blue in",
+      "artist": "Elsewhere-KIKOU",
+      "artistDisplay": "Elsewhere-KIKOU",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/28IOFXg9DXdO634HLMdJ8T",
+      "apple": "https://geo.music.apple.com/album/6810983447?i=6810983457&at=1001l384j&ct=website-blue-box-season-2-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b78bf209dca7474c0e429e19c89b314e025859fd@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "blue in"
+      ],
+      "animeCandidates": [
+        "Blue Box Season 2",
+        "アオのハコ Season2",
+        "Ao no Hako Season 2"
+      ],
+      "artistCandidates": [
+        "24154",
+        "Elsewhere-KIKOU",
+        "エルスウェア紀行",
+        "elsewhere kikou",
+        "6lWxoCU3pEVd1k3QuP2HVb",
+        "1529421002",
+        "150232572",
+        "UCgNz7-LG-cqv0_WZ-zpdbKg"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27953",
+      "anime": "Ranma ½ (2024) 3rd Season",
+      "song": "Sunao Miman",
+      "artist": "Fumino",
+      "artistDisplay": "Fumino",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/3UFWG309DWKp4S249wxysd",
+      "apple": "https://geo.music.apple.com/album/6817622046?i=6817622415&at=1001l384j&ct=website-ranma-2024-3rd-season-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a2882c2e2a6cf9abceaf940b0ef91280980a4d05@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/ranma-2024-3rd-season-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Sunao Miman",
+        "素直未満"
+      ],
+      "animeCandidates": [
+        "Ranma ½ (2024) 3rd Season",
+        "Ranma 1/2 (2024) 3rd Season",
+        "らんま1/2 第3期",
+        "Ranma ½ (2024) Season 3"
+      ],
+      "artistCandidates": [
+        "24220",
+        "Fumino",
+        "ふみの",
+        "5aCs1cmbReUSJ4K9SuOYCx",
+        "1723012051",
+        "288597931",
+        "UCpvym4hXdo4fVz0Rpu_LNoA"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27918",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Kaze no Naka wa Hashirukkyanai!",
+      "artist": "Sangatsu no Phantasia",
+      "artistDisplay": "Sangatsu no Phantasia",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2GDIKOnevhJRqw5m9glYEG",
+      "apple": "https://geo.music.apple.com/album/6833426443?i=6833426625&at=1001l384j&ct=website-even-the-student-council-has-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/bd1f6671920b33e04f9eea636548370d79d4ebb9@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kaze no Naka wa Hashirukkyanai!",
+        "風の中は走るっきゃないっ！",
+        "Run, Anyway."
+      ],
+      "animeCandidates": [
+        "Even the Student Council Has Its Holes!",
+        "Seitokai ni mo Ana wa Aru!",
+        "生徒会にも穴はある！",
+        "There Is Also a Hole in the Student Organization!"
+      ],
+      "artistCandidates": [
+        "360",
+        "Sangatsu no Phantasia",
+        "三月のパンタシア",
+        "5WmX340gDNLIAyUcg4MzWN",
+        "1097659633",
+        "10665133",
+        "UChmAdYjOdnnrSA2kBMKdoYw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27950",
+      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "song": "Mada Uso ni Naranai",
+      "artist": "Reini",
+      "artistDisplay": "Reini",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
+      "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/54b260fc0380de62dd13287fe93e292832fe21fa@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mada Uso ni Naranai",
+        "まだ嘘にならない"
+      ],
+      "animeCandidates": [
+        "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+        "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+        "どうも、好きな人に惚れ薬を依頼された魔女です。",
+        "I'm a Witch Who's Crush Requested a Love Potion",
+        "Horemajo",
+        "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!"
+      ],
+      "artistCandidates": [
+        "24219",
+        "Reini",
+        "レイニ",
+        "1KExYvDuSlZMhkM6mLzjM6",
+        "1752611254",
+        "271898872",
+        "UC2PTQOPrZautcQGly-U6Uqw"
+      ],
+      "animethemesVideo": null
     }
   ],
   "platformSamples": [
+    {
+      "id": "28572",
+      "anime": "Welsh & Shedar",
+      "song": "I'm in you",
+      "kind": "IN",
+      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
+      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music"
+    },
     {
       "id": "28561",
       "anime": "Suikoden: The Anime",
@@ -5491,30 +5444,6 @@
       "apple": "https://geo.music.apple.com/album/6832440634?i=6832440635&at=1001l384j&ct=website-fool-night-op&app=music"
     },
     {
-      "id": "28520",
-      "anime": "FX Fighter Kurumi-chan",
-      "song": "$・¥・€ - Death Hardcore Remix",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/46egRJvi0MKYe7VEv58TPo",
-      "apple": "https://geo.music.apple.com/album/6836241529?i=6836241539&at=1001l384j&ct=website-fx-fighter-kurumi-chan-ed-ep-12&app=music"
-    },
-    {
-      "id": "28524",
-      "anime": "Vertex Force",
-      "song": "Original Soundtrack Vol. 3",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
-      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music"
-    },
-    {
-      "id": "28521",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Original Soundtrack Vol. 1",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/2oM3bdyxeBxznohu4hj5Yx",
-      "apple": "https://music.apple.com/jp/album/6844395536?at=1001l384j&ct=website-the-apothecary-diaries-seas-ost1&app=music"
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -5563,30 +5492,6 @@
       "apple": "https://geo.music.apple.com/album/6819121866?i=6819121868&at=1001l384j&ct=website-the-ramparts-of-ice-season-2-op&app=music"
     },
     {
-      "id": "28335",
-      "anime": "Digimon: World's Best Picks",
-      "song": "Limitless Dreams",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/2d6HIqT6XD50SKy5kIKiwB",
-      "apple": "https://geo.music.apple.com/album/6831068358?i=6831068360&at=1001l384j&ct=website-digimon-worlds-best-picks-ed1&app=music"
-    },
-    {
-      "id": "28334",
-      "anime": "Digimon: World's Best Picks",
-      "song": "SHAKARIKI!!",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/6GBSD84J7Q0Bqmtzje4OU2",
-      "apple": "https://geo.music.apple.com/album/6831068358?i=6831068359&at=1001l384j&ct=website-digimon-worlds-best-picks-op&app=music"
-    },
-    {
-      "id": "28342",
-      "anime": "Takopii no Genzai: Arigatou, Mata Ashita",
-      "song": "Love You",
-      "kind": "TS",
-      "spotify": "https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh",
-      "apple": "https://geo.music.apple.com/album/6828712712?i=6828712713&at=1001l384j&ct=website-takopii-no-genzai-arigatou-ma-ts&app=music"
-    },
-    {
       "id": "28358",
       "anime": "Fool Night",
       "song": "Iki",
@@ -5609,6 +5514,14 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/1f7KBWNrO9RivlTCfzlOi7",
       "apple": "https://geo.music.apple.com/album/6833893324?i=6833893325&at=1001l384j&ct=website-the-apothecary-diaries-season-ed&app=music"
+    },
+    {
+      "id": "28524",
+      "anime": "Vertex Force",
+      "song": "Original Soundtrack Vol. 3",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/2eAngzL1ukDH60M4lnza0k",
+      "apple": "https://geo.music.apple.com/album/6841306139?at=1001l384j&ct=website-vertex-force-ost3&app=music"
     },
     {
       "id": "27905",
@@ -5643,14 +5556,6 @@
       "apple": "https://geo.music.apple.com/album/6823237344?i=6823237558&at=1001l384j&ct=website-cyberpunk-edgerunners-2-ed&app=music"
     },
     {
-      "id": "28338",
-      "anime": "Onegai AiPri",
-      "song": "Kanaete Kiseki no Yell!",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/0KVQhOV48fmK7K1bNVjcfO",
-      "apple": "https://geo.music.apple.com/album/6827469778?i=6827469779&at=1001l384j&ct=website-onegai-aipri-op2&app=music"
-    },
-    {
       "id": "27937",
       "anime": "Ao Ashi Season 2",
       "song": "Fortress Defense",
@@ -5673,6 +5578,46 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/0BEdZNUmMEG21Wt0dGgUfc",
       "apple": "https://geo.music.apple.com/album/6806963625?i=6806963628&at=1001l384j&ct=website-chitose-is-in-the-ramune-bott-op&app=music"
+    },
+    {
+      "id": "28509",
+      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
+      "song": "Haru ga Tomori",
+      "kind": "TS",
+      "spotify": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7",
+      "apple": "https://geo.music.apple.com/album/6843904842?i=6843905102&at=1001l384j&ct=website-the-apothecary-diaries-the-la-ts&app=music"
+    },
+    {
+      "id": "27956",
+      "anime": "Blue Box Season 2",
+      "song": "blue in",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/28IOFXg9DXdO634HLMdJ8T",
+      "apple": "https://geo.music.apple.com/album/6810983447?i=6810983457&at=1001l384j&ct=website-blue-box-season-2-ed&app=music"
+    },
+    {
+      "id": "27953",
+      "anime": "Ranma ½ (2024) 3rd Season",
+      "song": "Sunao Miman",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/3UFWG309DWKp4S249wxysd",
+      "apple": "https://geo.music.apple.com/album/6817622046?i=6817622415&at=1001l384j&ct=website-ranma-2024-3rd-season-op&app=music"
+    },
+    {
+      "id": "27918",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Kaze no Naka wa Hashirukkyanai!",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/2GDIKOnevhJRqw5m9glYEG",
+      "apple": "https://geo.music.apple.com/album/6833426443?i=6833426625&at=1001l384j&ct=website-even-the-student-council-has-op&app=music"
+    },
+    {
+      "id": "27950",
+      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "song": "Mada Uso ni Naranai",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
+      "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music"
     }
   ]
 }
