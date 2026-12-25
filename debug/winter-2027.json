@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 144,
+  "resultCount": 145,
   "animeThemesChecked": 4,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 6,
-  "jsonResponses": 20,
-  "algoliaResponses": 9,
-  "hitArrays": 18,
-  "rawHits": 144,
-  "uniqueHits": 144,
-  "normalized": 144,
+  "jsonResponses": 23,
+  "algoliaResponses": 10,
+  "hitArrays": 20,
+  "rawHits": 145,
+  "uniqueHits": 145,
+  "normalized": 145,
   "withSpotify": 8,
   "withApple": 8,
   "withDetailUrl": 8,
   "resolvedSpotify": 8,
-  "recordThumbnails": 144,
+  "recordThumbnails": 145,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -365,6 +365,16 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/b2bd0d4085e985e4704810eb2b761189ec3e80f4@2xl.jpg"
     },
     {
+      "id": "us_3622",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/eaf5b8fe16ed416535535d8785e21843b1e5932b.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LRIrmS0056xu.T9Y%1W@-BkrNFw]",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/eaf5b8fe16ed416535535d8785e21843b1e5932b@2xl.jpg"
+    },
+    {
       "id": "us_3568",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/1b7e9393cf2db813c20fed8a4cc2f7a0c7a1c08b.jpg",
@@ -413,34 +423,24 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/bbde43769869cfcb2e768422ac2c49f90f55d938@2xl.jpg"
-    },
-    {
-      "id": "us_3606",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/b0434dbd79dc205c1f788c134fbb6987f19b2d2d.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L9KmYXiVMUTUVAXw%l#O0*R1Vq?I",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/b0434dbd79dc205c1f788c134fbb6987f19b2d2d@2xl.jpg"
     }
   ],
-  "expectedHits": 144,
-  "expectedPages": 9,
-  "receivedPages": 9,
+  "expectedHits": 145,
+  "expectedPages": 10,
+  "receivedPages": 10,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 144,
+      "nbHits": 145,
       "hitsPerPage": 16,
-      "nbPages": 9,
+      "nbPages": 10,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29001,
+      "nbHits": 29002,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -448,15 +448,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 144,
+      "nbHits": 145,
       "hitsPerPage": 16,
-      "nbPages": 9,
+      "nbPages": 10,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29001,
+      "nbHits": 29002,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -464,15 +464,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 144,
+      "nbHits": 145,
       "hitsPerPage": 16,
-      "nbPages": 9,
+      "nbPages": 10,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29001,
+      "nbHits": 29002,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -480,15 +480,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 144,
+      "nbHits": 145,
       "hitsPerPage": 16,
-      "nbPages": 9,
+      "nbPages": 10,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29001,
+      "nbHits": 29002,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -496,15 +496,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 144,
+      "nbHits": 145,
       "hitsPerPage": 16,
-      "nbPages": 9,
+      "nbPages": 10,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29001,
+      "nbHits": 29002,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -512,15 +512,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 144,
+      "nbHits": 145,
       "hitsPerPage": 16,
-      "nbPages": 9,
+      "nbPages": 10,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29001,
+      "nbHits": 29002,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -528,15 +528,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 144,
+      "nbHits": 145,
       "hitsPerPage": 16,
-      "nbPages": 9,
+      "nbPages": 10,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29001,
+      "nbHits": 29002,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -544,15 +544,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 144,
+      "nbHits": 145,
       "hitsPerPage": 16,
-      "nbPages": 9,
+      "nbPages": 10,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29001,
+      "nbHits": 29002,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -560,15 +560,31 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 144,
+      "nbHits": 145,
       "hitsPerPage": 16,
-      "nbPages": 9,
+      "nbPages": 10,
       "count": 16
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29001,
+      "nbHits": 29002,
+      "hitsPerPage": 0,
+      "nbPages": 0,
+      "count": 0
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 9,
+      "nbHits": 145,
+      "hitsPerPage": 16,
+      "nbPages": 10,
+      "count": 1
+    },
+    {
+      "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
+      "page": 0,
+      "nbHits": 29002,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -908,6 +924,65 @@
         "26252",
         "Ren Gochou",
         "五鳥 蓮"
+      ]
+    },
+    {
+      "id": "us_3622",
+      "anime": "Enjoy New Life with My Daughter",
+      "song": "Okuru",
+      "artist": "MONO NO AWARE",
+      "artistDisplay": "MONO NO AWARE",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/eaf5b8fe16ed416535535d8785e21843b1e5932b@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Okuru",
+        "送る"
+      ],
+      "animeCandidates": [
+        "Enjoy New Life with My Daughter",
+        "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
+        "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
+        "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now"
+      ],
+      "artistCandidates": [
+        "2852",
+        "MONO NO AWARE",
+        "5vFyh7GL35ShoJWrXL9aUR",
+        "1204011959",
+        "310158",
+        "UC-D_OF-GxVFM0kk4EuCX7cw"
       ]
     },
     {
@@ -2277,63 +2352,6 @@
         "485238266",
         "5743033",
         "UCuOrtCxSxcmIzNrmmCmQS2w"
-      ]
-    },
-    {
-      "id": "us_3543",
-      "anime": "Gacha Girls Corps",
-      "song": "KAKINKA ☆ KINKA!",
-      "artist": "Norl (CV: Miyu Tomita)",
-      "artistDisplay": "Norl (CV: Miyu Tomita), Estelle (CV: Iori Noguchi) & Shisuha (CV: Ai Kayano)",
-      "artistDisplayCount": 3,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/18198b75d24f9ad843953ef6367f1abc1f4e651f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "KAKINKA ☆ KINKA!"
-      ],
-      "animeCandidates": [
-        "Gacha Girls Corps",
-        "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-        "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ"
-      ],
-      "artistCandidates": [
-        "26067",
-        "Norl (CV: Miyu Tomita)",
-        "26068",
-        "Estelle (CV: Iori Noguchi)",
-        "26069",
-        "Shisuha (CV: Ai Kayano)"
       ]
     }
   ],
