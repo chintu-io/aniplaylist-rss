@@ -2820,17 +2820,11 @@
       "song_type": "Ending",
       "song_type_short": "ED",
       "label": "Speedstar",
-      "tags": [
-        "2_airing"
-      ],
       "episodeFields": {
         "type": "track",
         "song_type": "Ending",
         "song_type_short": "ED",
-        "label": "Speedstar",
-        "tags": [
-          "2_airing"
-        ]
+        "label": "Speedstar"
       }
     },
     {
