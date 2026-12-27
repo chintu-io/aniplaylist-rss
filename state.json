@@ -22210,15 +22210,16 @@
     "artistDisplay": "Ema Mochinaga (CV: Minori Suzuki) & Inori Konomi (CV: Hanaka Ogawa)",
     "artistDisplayCount": 2,
     "kind": "IN",
-    "kindLabel": "Insert (ep 29, 31, 32, 33)",
+    "kindLabel": "Insert (ep 29, 31, 32, 33, 39)",
     "episodes": [
       "29",
       "31",
       "32",
-      "33"
+      "33",
+      "39"
     ],
     "spotify": "https://open.spotify.com/track/4hdD6f064QwTrR7nB67nH4",
-    "apple": "https://geo.music.apple.com/album/6827469778?i=6827469787&at=1001l384j&ct=website-onegai-aipri-in-ep-29-31-32-33&app=music",
+    "apple": "https://geo.music.apple.com/album/6827469778?i=6827469787&at=1001l384j&ct=website-onegai-aipr-in-ep-29-31-32-33-39&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/09c3208a48b175f5686e7e276dc061af0e8055b3@2xl.jpg",
     "detailUrl": "https://aniplaylist.com/play/onegai-aipri-insert-song-negai-specialist",
     "season": "Fall 2026",
