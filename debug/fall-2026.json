@@ -4,7 +4,7 @@
   "pageLoaded": true,
   "scrapeValidated": true,
   "resultCount": 279,
-  "animeThemesChecked": 164,
+  "animeThemesChecked": 165,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 38,
@@ -13,15 +13,141 @@
   "rawHits": 279,
   "uniqueHits": 279,
   "normalized": 279,
-  "withSpotify": 245,
-  "withApple": 247,
-  "withDetailUrl": 247,
-  "resolvedSpotify": 245,
+  "withSpotify": 246,
+  "withApple": 248,
+  "withDetailUrl": 249,
+  "resolvedSpotify": 246,
   "recordThumbnails": 279,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "artist": "Girls Archives.",
+      "artistDisplay": "Girls Archives.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "ZendaiMimon"
+      ],
+      "animeCandidates": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "artistCandidates": [
+        "23749",
+        "Girls Archives.",
+        "4iAzYOFlBDA9cIJtwWF97h",
+        "6793339708",
+        "407244782",
+        "UCvxRTtOaZuGIWt9tlapDSuA"
+      ]
+    },
+    {
+      "id": "28577",
+      "anime": "Blue Box Season 2",
+      "song": "Original Soundtrack",
+      "artist": "Takashi Ohmama",
+      "artistDisplay": "Takashi Ohmama",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2TR7rXm5LdpyqkUvFOcz7R",
+      "apple": "https://geo.music.apple.com/album/6850587598?at=1001l384j&ct=website-blue-box-season-2-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7e5043a7dbf5fe3add5bebdb9db378f6efb91f41@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "アオのハコ season 2 オリジナル・サウンドトラック",
+        "Blue Box Season 2 Original Sound Track"
+      ],
+      "animeCandidates": [
+        "Blue Box Season 2",
+        "アオのハコ Season2",
+        "Ao no Hako Season 2"
+      ],
+      "artistCandidates": [
+        "3085",
+        "Takashi Ohmama",
+        "大間々昂",
+        "6QnCjiIm1AvYTRQNRGYgOO",
+        "1495777901",
+        "79516522",
+        "UCx1RJPwnIFqpHQkM8fzw8Cw"
+      ]
+    },
     {
       "id": "28572",
       "anime": "Welsh & Shedar",
@@ -162,19 +288,19 @@
       ]
     },
     {
-      "id": "28544",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Original Soundtrack",
-      "artist": "Tomoki Kikuya",
-      "artistDisplay": "Tomoki Kikuya",
+      "id": "28085",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Kumo o Nuke Kazashimo e Watashi dake",
+      "artist": "Yorushika",
+      "artistDisplay": "Yorushika",
       "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
+      "kind": "OP",
+      "kindLabel": "Opening",
       "episodes": [],
-      "spotify": "https://open.spotify.com/album/3gAAQZwPQtSV3tHuwp1vnL",
-      "apple": "https://geo.music.apple.com/album/6848022226?at=1001l384j&ct=website-even-the-student-council-has-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/272499eeaf18c7a907bf87fa5b1c972dc4132aae@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-original-soundtrack",
+      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
+      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -200,169 +326,55 @@
         "display_artists",
         "label",
         "short_link",
-        "status",
-        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "Original Soundtrack",
-        "TVアニメ「生徒会にも穴はある！」オリジナルサウンドトラック"
+        "Kumo o Nuke Kazashimo e Watashi dake",
+        "雲を抜け風下へ私だけ",
+        "Beyond the Clouds, Only Me Downwind"
       ],
       "animeCandidates": [
-        "Even the Student Council Has Its Holes!",
-        "Seitokai ni mo Ana wa Aru!",
-        "生徒会にも穴はある！",
-        "There Is Also a Hole in the Student Organization!"
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "The Pharmacist's Monologue",
+        "Drugstore Soliloquy",
+        "薬屋のひとりごと 第3期"
       ],
       "artistCandidates": [
-        "4476",
-        "Tomoki Kikuya",
-        "菊谷知樹",
-        "7uvQhdA2z9b5Azlk46U4I0",
-        "266649199",
-        "7166596",
-        "UCj2Jo7mHXjld4_CQGWbYAqw"
-      ]
-    },
-    {
-      "id": "28545",
-      "anime": "FX Fighter Kurumi-chan",
-      "song": "Original Soundtrack",
-      "artist": "Takuro Iga",
-      "artistDisplay": "Takuro Iga",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/37YDWJVQQgHdrowN6KmLlI",
-      "apple": "https://geo.music.apple.com/album/6838614146?at=1001l384j&ct=website-fx-fighter-kurumi-chan-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/269d3fc77938b68413029bdee4fbff73b0173b92@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "TVアニメ「FX戦士くるみちゃん」オリジナルサウンドトラック"
-      ],
-      "animeCandidates": [
-        "FX Fighter Kurumi-chan",
-        "FX Senshi Kurumi-chan",
-        "FX戦士くるみちゃん"
-      ],
-      "artistCandidates": [
-        "2217",
-        "Takuro Iga",
-        "伊賀拓郎",
-        "2zAkhP8zXyacAYfcd1qSkb",
-        "1510185273",
-        "13418613",
-        "UCttuvpLXfWxJXprnlQgEqiA"
-      ]
-    },
-    {
-      "id": "28548",
-      "anime": "Magical Sisters Lulutto Lilly Part 2",
-      "song": "Song Collection & Soundtrack 2",
-      "artist": "Various Artists",
-      "artistDisplay": "Various Artists",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/78a7BbCygmYj6G8TmvqMfm",
-      "apple": "https://geo.music.apple.com/album/6838644006?at=1001l384j&ct=website-magical-sisters-lulutto-lill-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/4853572a910a94def09d5f0d5cc04f9f64de6de6@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Song Collection & Soundtrack 2",
-        "TVアニメ『魔法の姉妹ルルットリリィ』Song Collection & Soundtrack 2"
-      ],
-      "animeCandidates": [
-        "Magical Sisters Lulutto Lilly Part 2",
-        "魔法の姉妹ルルットリリィ 第2クール",
-        "Mahou no Shimai Lulutto Lilly Part 2"
-      ],
-      "artistCandidates": [
-        "1007",
-        "Various Artists",
-        "ヴァリアス・アーティスト",
-        "Various Artist",
-        "Various Artisits",
-        "Various",
-        "Various Artists.",
-        "V.A.",
-        "V.A",
-        "Variou Artists",
-        "V. A.",
-        "0LyfQWJT6nXafLPZqxe9Of",
-        "108420982"
+        "3396",
+        "Yorushika",
+        "ヨルシカ",
+        "4UK2Lzi6fBfUi9rpDt6cik",
+        "1250709916",
+        "67898492",
+        "UCabLXblrQG4cO8F9qdd4Xsw"
       ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "28578",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L7IgQ3v}01IU00$j~BM{Q7xZ=Xni",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg"
+    },
+    {
+      "id": "28577",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/7e5043a7dbf5fe3add5bebdb9db378f6efb91f41.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L9L:_;0400.S1S00vxws04$e~o_3",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/7e5043a7dbf5fe3add5bebdb9db378f6efb91f41@2xl.jpeg"
+    },
     {
       "id": "28572",
       "thumbnailType": "string",
@@ -382,6 +394,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/1f118cc98f589fd9fa0126553a99b68d07d9f7dc@2xl.jpeg"
+    },
+    {
+      "id": "28085",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LKJHI64U9+-:0I-+E%V=v|XA=BV_",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg"
     },
     {
       "id": "28544",
@@ -424,26 +446,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/7eaade0f3e8b467aa8fd2c9aca314fe3115cf0a6@2xl.jpeg"
     },
     {
-      "id": "28085",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LKJHI64U9+-:0I-+E%V=v|XA=BV_",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg"
-    },
-    {
-      "id": "28357",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L7BM=4-;004:01IU_2?a~qjbIBR+",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
-    },
-    {
       "id": "us_3562",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2.jpg",
@@ -472,16 +474,6 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/62f935a021ce799e1890dd2bacab33a446e03999@2xl.jpeg"
-    },
-    {
-      "id": "28526",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/d0af7cbc5ca38625735fb92151d75440d3a64ed7.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LVN,MGztM_oz?Ktiv#niTzTvs7ni",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/d0af7cbc5ca38625735fb92151d75440d3a64ed7@2xl.jpg"
     }
   ],
   "expectedHits": 279,
@@ -779,6 +771,133 @@
   ],
   "normalizedSamples": [
     {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "artist": "Girls Archives.",
+      "artistDisplay": "Girls Archives.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "ZendaiMimon"
+      ],
+      "animeCandidates": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "artistCandidates": [
+        "23749",
+        "Girls Archives.",
+        "4iAzYOFlBDA9cIJtwWF97h",
+        "6793339708",
+        "407244782",
+        "UCvxRTtOaZuGIWt9tlapDSuA"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28577",
+      "anime": "Blue Box Season 2",
+      "song": "Original Soundtrack",
+      "artist": "Takashi Ohmama",
+      "artistDisplay": "Takashi Ohmama",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2TR7rXm5LdpyqkUvFOcz7R",
+      "apple": "https://geo.music.apple.com/album/6850587598?at=1001l384j&ct=website-blue-box-season-2-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7e5043a7dbf5fe3add5bebdb9db378f6efb91f41@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "アオのハコ season 2 オリジナル・サウンドトラック",
+        "Blue Box Season 2 Original Sound Track"
+      ],
+      "animeCandidates": [
+        "Blue Box Season 2",
+        "アオのハコ Season2",
+        "Ao no Hako Season 2"
+      ],
+      "artistCandidates": [
+        "3085",
+        "Takashi Ohmama",
+        "大間々昂",
+        "6QnCjiIm1AvYTRQNRGYgOO",
+        "1495777901",
+        "79516522",
+        "UCx1RJPwnIFqpHQkM8fzw8Cw"
+      ]
+    },
+    {
       "id": "28572",
       "anime": "Welsh & Shedar",
       "song": "I'm in you",
@@ -915,6 +1034,72 @@
         "Nanami (CV. Ayumi Hinohara)",
         "38SSXRJMNQC3QLVrKcBm5I",
         "433344702"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28085",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Kumo o Nuke Kazashimo e Watashi dake",
+      "artist": "Yorushika",
+      "artistDisplay": "Yorushika",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
+      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kumo o Nuke Kazashimo e Watashi dake",
+        "雲を抜け風下へ私だけ",
+        "Beyond the Clouds, Only Me Downwind"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "The Pharmacist's Monologue",
+        "Drugstore Soliloquy",
+        "薬屋のひとりごと 第3期"
+      ],
+      "artistCandidates": [
+        "3396",
+        "Yorushika",
+        "ヨルシカ",
+        "4UK2Lzi6fBfUi9rpDt6cik",
+        "1250709916",
+        "67898492",
+        "UCabLXblrQG4cO8F9qdd4Xsw"
       ],
       "animethemesVideo": null
     },
@@ -1185,133 +1370,6 @@
       ]
     },
     {
-      "id": "28085",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Kumo o Nuke Kazashimo e Watashi dake",
-      "artist": "Yorushika",
-      "artistDisplay": "Yorushika",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
-      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kumo o Nuke Kazashimo e Watashi dake",
-        "雲を抜け風下へ私だけ",
-        "Beyond the Clouds, Only Me Downwind"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries Season 3",
-        "Kusuriya no Hitorigoto 3rd Season",
-        "The Pharmacist's Monologue",
-        "Drugstore Soliloquy",
-        "薬屋のひとりごと 第3期"
-      ],
-      "artistCandidates": [
-        "3396",
-        "Yorushika",
-        "ヨルシカ",
-        "4UK2Lzi6fBfUi9rpDt6cik",
-        "1250709916",
-        "67898492",
-        "UCabLXblrQG4cO8F9qdd4Xsw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28357",
-      "anime": "Fool Night",
-      "song": "Shake! spit out",
-      "artist": "Tempalay",
-      "artistDisplay": "Tempalay",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/7JwSY9czYqzYpLiz3oQtep",
-      "apple": "https://geo.music.apple.com/album/6832440634?i=6832440635&at=1001l384j&ct=website-fool-night-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/fool-night-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Shake! spit out"
-      ],
-      "animeCandidates": [
-        "Fool Night",
-        "フールナイト"
-      ],
-      "artistCandidates": [
-        "13788",
-        "Tempalay",
-        "5IlQkA8Lq4X0dOWHBumeJP",
-        "1041632537",
-        "9488316",
-        "UCfbzpFkr-Idf7e4TdLudMEQ"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "us_3562",
       "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
       "song": "honey mastered",
@@ -1493,69 +1551,6 @@
         "UCssoAGLly9DaABecIZoht_g"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28526",
-      "anime": "Yuruyuru Zukan",
-      "song": "Subarashinka!",
-      "artist": "SHY",
-      "artistDisplay": "SHY",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/5LCymn4ElPP8JwwvYCzMas",
-      "apple": "https://geo.music.apple.com/album/6811812078?i=6811812080&at=1001l384j&ct=website-yuruyuru-zukan-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/d0af7cbc5ca38625735fb92151d75440d3a64ed7@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/yuruyuru-zukan-theme-song",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Subarashinka!",
-        "すばら進化！"
-      ],
-      "animeCandidates": [
-        "Yuruyuru Zukan",
-        "ゆるゆる図鑑"
-      ],
-      "artistCandidates": [
-        "25732",
-        "SHY",
-        "Spirit Hope Youth",
-        "0iGvXkWjJiExdA9Ns3tpbH",
-        "1848271511",
-        "342123",
-        "UCtKu2JpRMRNOCMProY5s8SA"
-      ]
     },
     {
       "id": "us_3558",
@@ -1975,68 +1970,6 @@
         "1081410768",
         "12421168",
         "UCx0PImuCTAcomS3v-cZOBDA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28358",
-      "anime": "Fool Night",
-      "song": "Iki",
-      "artist": "Nowlu",
-      "artistDisplay": "Nowlu",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
-      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Iki",
-        "息"
-      ],
-      "animeCandidates": [
-        "Fool Night",
-        "フールナイト"
-      ],
-      "artistCandidates": [
-        "12154",
-        "Nowlu",
-        "0TAhk9VlgZqLcM4wn5nUpO",
-        "1616530162",
-        "164981917",
-        "UCXletLKBp8lJsi7KpItRMNQ"
       ],
       "animethemesVideo": null
     },
@@ -2494,9 +2427,9 @@
       "kindLabel": "Opening",
       "episodes": [],
       "spotify": "https://open.spotify.com/track/0MVKlIHanWrSMgwtsI7WMS",
-      "apple": "https://geo.music.apple.com/album/6811735538?i=6811735539&at=1001l384j&ct=website-ao-ashi-season-2-op1&app=music",
+      "apple": "https://geo.music.apple.com/album/6811735538?i=6811735539&at=1001l384j&ct=website-ao-ashi-season-2-op&app=music",
       "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e3f333b6a543fc5234d1113bdffe4a3f6b67cebe@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-opening-1",
+      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-opening",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -2513,7 +2446,6 @@
         "platforms",
         "preview_url",
         "song_key",
-        "song_number",
         "song_type",
         "song_type_short",
         "anime_titles",
@@ -2680,6 +2612,70 @@
         "1159148258",
         "13082439",
         "UCPsZegYUPKEsylhuz4Qs1Aw"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "27956",
+      "anime": "Blue Box Season 2",
+      "song": "blue in",
+      "artist": "Elsewhere-KIKOU",
+      "artistDisplay": "Elsewhere-KIKOU",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/28IOFXg9DXdO634HLMdJ8T",
+      "apple": "https://geo.music.apple.com/album/6810983447?i=6810983457&at=1001l384j&ct=website-blue-box-season-2-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b78bf209dca7474c0e429e19c89b314e025859fd@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "blue in"
+      ],
+      "animeCandidates": [
+        "Blue Box Season 2",
+        "アオのハコ Season2",
+        "Ao no Hako Season 2"
+      ],
+      "artistCandidates": [
+        "24154",
+        "Elsewhere-KIKOU",
+        "エルスウェア紀行",
+        "elsewhere kikou",
+        "6lWxoCU3pEVd1k3QuP2HVb",
+        "1529421002",
+        "150232572",
+        "UCgNz7-LG-cqv0_WZ-zpdbKg"
       ],
       "animethemesVideo": null
     }
@@ -3199,6 +3195,20 @@
   ],
   "detailUrlSamples": [
     {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening"
+    },
+    {
+      "id": "28577",
+      "anime": "Blue Box Season 2",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-original-soundtrack"
+    },
+    {
       "id": "28572",
       "anime": "Welsh & Shedar",
       "song": "I'm in you",
@@ -3211,6 +3221,13 @@
       "song": "Mangan Zenseki hao Nyannyan",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/suikoden-the-anime-opening-ep-12"
+    },
+    {
+      "id": "28085",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Kumo o Nuke Kazashimo e Watashi dake",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening"
     },
     {
       "id": "28544",
@@ -3241,32 +3258,11 @@
       "detailUrl": "https://aniplaylist.com/play/magical-sisters-lulutto-lilly-part-2-insert-song-ep-12-kitto-never-again"
     },
     {
-      "id": "28085",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Kumo o Nuke Kazashimo e Watashi dake",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening"
-    },
-    {
-      "id": "28357",
-      "anime": "Fool Night",
-      "song": "Shake! spit out",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/fool-night-opening"
-    },
-    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-opening"
-    },
-    {
-      "id": "28526",
-      "anime": "Yuruyuru Zukan",
-      "song": "Subarashinka!",
-      "kind": "TS",
-      "detailUrl": "https://aniplaylist.com/play/yuruyuru-zukan-theme-song"
     },
     {
       "id": "28074",
@@ -3295,13 +3291,6 @@
       "song": "Escort",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/the-ramparts-of-ice-season-2-opening"
-    },
-    {
-      "id": "28358",
-      "anime": "Fool Night",
-      "song": "Iki",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/fool-night-ending"
     },
     {
       "id": "27992",
@@ -3350,7 +3339,7 @@
       "anime": "Ao Ashi Season 2",
       "song": "Fortress Defense",
       "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-opening-1"
+      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-opening"
     },
     {
       "id": "27976",
@@ -3365,13 +3354,6 @@
       "song": "Saku",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/chitose-is-in-the-ramune-bottle-part-2-opening"
-    },
-    {
-      "id": "28509",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Haru ga Tomori",
-      "kind": "TS",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-theme-song"
     },
     {
       "id": "27956",
@@ -3407,9 +3389,150 @@
       "song": "Kanpeki no Peki",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-ending"
+    },
+    {
+      "id": "28271",
+      "anime": "A Wild Last Boss Appeared! Season 2",
+      "song": "Yurete Skirt",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending"
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening"
     }
   ],
   "usableSamples": [
+    {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "artist": "Girls Archives.",
+      "artistDisplay": "Girls Archives.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "ZendaiMimon"
+      ],
+      "animeCandidates": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "artistCandidates": [
+        "23749",
+        "Girls Archives.",
+        "4iAzYOFlBDA9cIJtwWF97h",
+        "6793339708",
+        "407244782",
+        "UCvxRTtOaZuGIWt9tlapDSuA"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28577",
+      "anime": "Blue Box Season 2",
+      "song": "Original Soundtrack",
+      "artist": "Takashi Ohmama",
+      "artistDisplay": "Takashi Ohmama",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2TR7rXm5LdpyqkUvFOcz7R",
+      "apple": "https://geo.music.apple.com/album/6850587598?at=1001l384j&ct=website-blue-box-season-2-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7e5043a7dbf5fe3add5bebdb9db378f6efb91f41@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "アオのハコ season 2 オリジナル・サウンドトラック",
+        "Blue Box Season 2 Original Sound Track"
+      ],
+      "animeCandidates": [
+        "Blue Box Season 2",
+        "アオのハコ Season2",
+        "Ao no Hako Season 2"
+      ],
+      "artistCandidates": [
+        "3085",
+        "Takashi Ohmama",
+        "大間々昂",
+        "6QnCjiIm1AvYTRQNRGYgOO",
+        "1495777901",
+        "79516522",
+        "UCx1RJPwnIFqpHQkM8fzw8Cw"
+      ]
+    },
     {
       "id": "28572",
       "anime": "Welsh & Shedar",
@@ -3547,6 +3670,72 @@
         "Nanami (CV. Ayumi Hinohara)",
         "38SSXRJMNQC3QLVrKcBm5I",
         "433344702"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28085",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Kumo o Nuke Kazashimo e Watashi dake",
+      "artist": "Yorushika",
+      "artistDisplay": "Yorushika",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
+      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Kumo o Nuke Kazashimo e Watashi dake",
+        "雲を抜け風下へ私だけ",
+        "Beyond the Clouds, Only Me Downwind"
+      ],
+      "animeCandidates": [
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "The Pharmacist's Monologue",
+        "Drugstore Soliloquy",
+        "薬屋のひとりごと 第3期"
+      ],
+      "artistCandidates": [
+        "3396",
+        "Yorushika",
+        "ヨルシカ",
+        "4UK2Lzi6fBfUi9rpDt6cik",
+        "1250709916",
+        "67898492",
+        "UCabLXblrQG4cO8F9qdd4Xsw"
       ],
       "animethemesVideo": null
     },
@@ -3817,133 +4006,6 @@
       ]
     },
     {
-      "id": "28085",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Kumo o Nuke Kazashimo e Watashi dake",
-      "artist": "Yorushika",
-      "artistDisplay": "Yorushika",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
-      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kumo o Nuke Kazashimo e Watashi dake",
-        "雲を抜け風下へ私だけ",
-        "Beyond the Clouds, Only Me Downwind"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries Season 3",
-        "Kusuriya no Hitorigoto 3rd Season",
-        "The Pharmacist's Monologue",
-        "Drugstore Soliloquy",
-        "薬屋のひとりごと 第3期"
-      ],
-      "artistCandidates": [
-        "3396",
-        "Yorushika",
-        "ヨルシカ",
-        "4UK2Lzi6fBfUi9rpDt6cik",
-        "1250709916",
-        "67898492",
-        "UCabLXblrQG4cO8F9qdd4Xsw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28357",
-      "anime": "Fool Night",
-      "song": "Shake! spit out",
-      "artist": "Tempalay",
-      "artistDisplay": "Tempalay",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/7JwSY9czYqzYpLiz3oQtep",
-      "apple": "https://geo.music.apple.com/album/6832440634?i=6832440635&at=1001l384j&ct=website-fool-night-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/fool-night-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Shake! spit out"
-      ],
-      "animeCandidates": [
-        "Fool Night",
-        "フールナイト"
-      ],
-      "artistCandidates": [
-        "13788",
-        "Tempalay",
-        "5IlQkA8Lq4X0dOWHBumeJP",
-        "1041632537",
-        "9488316",
-        "UCfbzpFkr-Idf7e4TdLudMEQ"
-      ],
-      "animethemesVideo": null
-    },
-    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
@@ -4010,69 +4072,6 @@
         "UCssoAGLly9DaABecIZoht_g"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28526",
-      "anime": "Yuruyuru Zukan",
-      "song": "Subarashinka!",
-      "artist": "SHY",
-      "artistDisplay": "SHY",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/5LCymn4ElPP8JwwvYCzMas",
-      "apple": "https://geo.music.apple.com/album/6811812078?i=6811812080&at=1001l384j&ct=website-yuruyuru-zukan-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/d0af7cbc5ca38625735fb92151d75440d3a64ed7@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/yuruyuru-zukan-theme-song",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Subarashinka!",
-        "すばら進化！"
-      ],
-      "animeCandidates": [
-        "Yuruyuru Zukan",
-        "ゆるゆる図鑑"
-      ],
-      "artistCandidates": [
-        "25732",
-        "SHY",
-        "Spirit Hope Youth",
-        "0iGvXkWjJiExdA9Ns3tpbH",
-        "1848271511",
-        "342123",
-        "UCtKu2JpRMRNOCMProY5s8SA"
-      ]
     },
     {
       "id": "28074",
@@ -4329,68 +4328,6 @@
         "1081410768",
         "12421168",
         "UCx0PImuCTAcomS3v-cZOBDA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28358",
-      "anime": "Fool Night",
-      "song": "Iki",
-      "artist": "Nowlu",
-      "artistDisplay": "Nowlu",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
-      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/fool-night-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Iki",
-        "息"
-      ],
-      "animeCandidates": [
-        "Fool Night",
-        "フールナイト"
-      ],
-      "artistCandidates": [
-        "12154",
-        "Nowlu",
-        "0TAhk9VlgZqLcM4wn5nUpO",
-        "1616530162",
-        "164981917",
-        "UCXletLKBp8lJsi7KpItRMNQ"
       ],
       "animethemesVideo": null
     },
@@ -4794,9 +4731,9 @@
       "kindLabel": "Opening",
       "episodes": [],
       "spotify": "https://open.spotify.com/track/0MVKlIHanWrSMgwtsI7WMS",
-      "apple": "https://geo.music.apple.com/album/6811735538?i=6811735539&at=1001l384j&ct=website-ao-ashi-season-2-op1&app=music",
+      "apple": "https://geo.music.apple.com/album/6811735538?i=6811735539&at=1001l384j&ct=website-ao-ashi-season-2-op&app=music",
       "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e3f333b6a543fc5234d1113bdffe4a3f6b67cebe@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-opening-1",
+      "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-opening",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -4813,7 +4750,6 @@
         "platforms",
         "preview_url",
         "song_key",
-        "song_number",
         "song_type",
         "song_type_short",
         "anime_titles",
@@ -4982,72 +4918,6 @@
         "UCPsZegYUPKEsylhuz4Qs1Aw"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28509",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Haru ga Tomori",
-      "artist": "Kenshi Yonezu",
-      "artistDisplay": "Kenshi Yonezu",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7",
-      "apple": "https://geo.music.apple.com/album/6843904842?i=6843905102&at=1001l384j&ct=website-the-apothecary-diaries-the-la-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ea7e7e3dc4f42a7218076939f78daa39448eecaf@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-the-late-ladys-treasure-theme-song",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Haru ga Tomori",
-        "春が灯り",
-        "When Spring Glows"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries: The Late Lady's Treasure",
-        "The Apothecary Diaries Movie",
-        "Kusuriya no Hitorigoto Movie",
-        "劇場版 薬屋のひとりごと",
-        "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
-        "劇場版 薬屋のひとりごと 亡妃の秘宝"
-      ],
-      "artistCandidates": [
-        "387",
-        "Kenshi Yonezu",
-        "米津玄師",
-        "1snhtMLeb2DYoMOcVbb8iB",
-        "530814268",
-        "5289039",
-        "UCC_OGcKdYY-aWFvVMFVGbzw"
-      ]
     },
     {
       "id": "27956",
@@ -5372,9 +5242,153 @@
         "UCg2rvXE9x3zg01ZxyIt9DpA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28271",
+      "anime": "A Wild Last Boss Appeared! Season 2",
+      "song": "Yurete Skirt",
+      "artist": "Chakura",
+      "artistDisplay": "Chakura",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
+      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/60219ecdffcc07ed67b55a7397d1d7038c0a95c4@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Yurete Skirt",
+        "揺れてスカート"
+      ],
+      "animeCandidates": [
+        "A Wild Last Boss Appeared! Season 2",
+        "野生のラスボスが現れた！ 第2期",
+        "Yasei no Last Boss ga Arawareta! 2nd Season",
+        "อุบัติการณ์ลาสบอสสุดแกร่ง ซีซัน 2"
+      ],
+      "artistCandidates": [
+        "24213",
+        "Chakura",
+        "ちゃくら",
+        "4y8KqtQgzRVDnQ072O7Vqr",
+        "1659156116",
+        "193022797",
+        "UCOK1WCN-6ucanL1nO0ZmimA"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "artist": "East of Eden",
+      "artistDisplay": "East of Eden",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
+      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Ghost Sequence"
+      ],
+      "animeCandidates": [
+        "A Certain Dark Side's Item",
+        "Toaru Anbu no Item",
+        "Toaru Anbu no Shoujo Kyousei",
+        "とある暗部の少女共棲",
+        "A Certain Dark Item"
+      ],
+      "artistCandidates": [
+        "23856",
+        "East of Eden",
+        "East Of Eden",
+        "3lvaevDiFzsr9cUrMV8HYn",
+        "1696602595",
+        "107676",
+        "UCrGFuEGlsGSGtVmqlYlyDQg"
+      ],
+      "animethemesVideo": null
     }
   ],
   "platformSamples": [
+    {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music"
+    },
+    {
+      "id": "28577",
+      "anime": "Blue Box Season 2",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/2TR7rXm5LdpyqkUvFOcz7R",
+      "apple": "https://geo.music.apple.com/album/6850587598?at=1001l384j&ct=website-blue-box-season-2-ost&app=music"
+    },
     {
       "id": "28572",
       "anime": "Welsh & Shedar",
@@ -5390,6 +5404,14 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/74xl9KaTj7lWgDU7B2gNQl",
       "apple": "https://geo.music.apple.com/album/6846917136?i=6846917137&at=1001l384j&ct=website-suikoden-the-anime-op-ep-12&app=music"
+    },
+    {
+      "id": "28085",
+      "anime": "The Apothecary Diaries Season 3",
+      "song": "Kumo o Nuke Kazashimo e Watashi dake",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
+      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music"
     },
     {
       "id": "28544",
@@ -5424,36 +5446,12 @@
       "apple": "https://geo.music.apple.com/album/6835282698?i=6835282699&at=1001l384j&ct=website-magical-sisters-lulutto-in-ep-12&app=music"
     },
     {
-      "id": "28085",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Kumo o Nuke Kazashimo e Watashi dake",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
-      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music"
-    },
-    {
-      "id": "28357",
-      "anime": "Fool Night",
-      "song": "Shake! spit out",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/7JwSY9czYqzYpLiz3oQtep",
-      "apple": "https://geo.music.apple.com/album/6832440634?i=6832440635&at=1001l384j&ct=website-fool-night-op&app=music"
-    },
-    {
       "id": "27821",
       "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "song": "SPIN",
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/4ZXGrwziSkZg7vu9MojiYn",
       "apple": "https://music.apple.com/nz/album/6810484114?i=6810484116&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-op&app=music"
-    },
-    {
-      "id": "28526",
-      "anime": "Yuruyuru Zukan",
-      "song": "Subarashinka!",
-      "kind": "TS",
-      "spotify": "https://open.spotify.com/track/5LCymn4ElPP8JwwvYCzMas",
-      "apple": "https://geo.music.apple.com/album/6811812078?i=6811812080&at=1001l384j&ct=website-yuruyuru-zukan-ts&app=music"
     },
     {
       "id": "28074",
@@ -5486,14 +5484,6 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/6SN1inZu149TLU3e8Xp2a0",
       "apple": "https://geo.music.apple.com/album/6819121866?i=6819121868&at=1001l384j&ct=website-the-ramparts-of-ice-season-2-op&app=music"
-    },
-    {
-      "id": "28358",
-      "anime": "Fool Night",
-      "song": "Iki",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT",
-      "apple": "https://geo.music.apple.com/album/6832973007?i=6832973015&at=1001l384j&ct=website-fool-night-ed&app=music"
     },
     {
       "id": "27992",
@@ -5549,7 +5539,7 @@
       "song": "Fortress Defense",
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/0MVKlIHanWrSMgwtsI7WMS",
-      "apple": "https://geo.music.apple.com/album/6811735538?i=6811735539&at=1001l384j&ct=website-ao-ashi-season-2-op1&app=music"
+      "apple": "https://geo.music.apple.com/album/6811735538?i=6811735539&at=1001l384j&ct=website-ao-ashi-season-2-op&app=music"
     },
     {
       "id": "27976",
@@ -5566,14 +5556,6 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/0BEdZNUmMEG21Wt0dGgUfc",
       "apple": "https://geo.music.apple.com/album/6806963625?i=6806963628&at=1001l384j&ct=website-chitose-is-in-the-ramune-bott-op&app=music"
-    },
-    {
-      "id": "28509",
-      "anime": "The Apothecary Diaries: The Late Lady's Treasure",
-      "song": "Haru ga Tomori",
-      "kind": "TS",
-      "spotify": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7",
-      "apple": "https://geo.music.apple.com/album/6843904842?i=6843905102&at=1001l384j&ct=website-the-apothecary-diaries-the-la-ts&app=music"
     },
     {
       "id": "27956",
@@ -5614,6 +5596,22 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/0rEmGrzWPhMd41cLn89sza",
       "apple": "https://geo.music.apple.com/album/6817167001?i=6817167002&at=1001l384j&ct=website-dragon-ball-super-beerus-ed&app=music"
+    },
+    {
+      "id": "28271",
+      "anime": "A Wild Last Boss Appeared! Season 2",
+      "song": "Yurete Skirt",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
+      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music"
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
+      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music"
     }
   ]
 }

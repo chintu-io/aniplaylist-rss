@@ -10686,7 +10686,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -10722,9 +10721,9 @@
     "artist": "10-FEET",
     "kind": "OP",
     "spotify": "https://open.spotify.com/track/0MVKlIHanWrSMgwtsI7WMS",
-    "apple": "https://geo.music.apple.com/album/6811735538?i=6811735539&at=1001l384j&ct=website-ao-ashi-season-2-op1&app=music",
+    "apple": "https://geo.music.apple.com/album/6811735538?i=6811735539&at=1001l384j&ct=website-ao-ashi-season-2-op&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e3f333b6a543fc5234d1113bdffe4a3f6b67cebe@2xl.jpg",
-    "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-opening-1",
+    "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-opening",
     "rawKeys": [
       "id",
       "alert_id",
@@ -10740,7 +10739,6 @@
       "platforms",
       "preview_url",
       "song_key",
-      "song_number",
       "song_type",
       "song_type_short",
       "anime_titles",
@@ -10853,9 +10851,9 @@
     "artist": "Ai Higuchi",
     "kind": "ED",
     "spotify": "https://open.spotify.com/track/57pktRziJ7HCZ2YAQA3fkg",
-    "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed1&app=music",
+    "apple": "https://geo.music.apple.com/album/6810885756?i=6810885940&at=1001l384j&ct=website-ao-ashi-season-2-ed&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e3f333b6a543fc5234d1113bdffe4a3f6b67cebe@2xl.jpg",
-    "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending-1",
+    "detailUrl": "https://aniplaylist.com/play/ao-ashi-season-2-ending",
     "rawKeys": [
       "id",
       "alert_id",
@@ -10871,7 +10869,6 @@
       "platforms",
       "preview_url",
       "song_key",
-      "song_number",
       "song_type",
       "song_type_short",
       "anime_titles",
@@ -11544,7 +11541,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -22721,7 +22717,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -22784,7 +22779,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -24239,9 +24233,9 @@
     "kindLabel": "OST",
     "episodes": [],
     "spotify": "https://open.spotify.com/album/2TR7rXm5LdpyqkUvFOcz7R",
-    "apple": "https://music.apple.com/nz/album/6850587598?at=1001l384j&ct=website-blue-box-season-2-ost&app=music",
+    "apple": "https://geo.music.apple.com/album/6850587598?at=1001l384j&ct=website-blue-box-season-2-ost&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7e5043a7dbf5fe3add5bebdb9db378f6efb91f41@2xl.jpeg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-original-soundtrack",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -24267,8 +24261,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
-      "web",
+      "other_link_ids",
       "unreleased",
       "objectID"
     ],
@@ -24287,8 +24282,73 @@
       "Takashi Ohmama",
       "大間々昂",
       "6QnCjiIm1AvYTRQNRGYgOO",
-      "1495777901"
+      "1495777901",
+      "79516522",
+      "UCx1RJPwnIFqpHQkM8fzw8Cw"
     ],
     "firstSeen": "2026-12-28T01:39:42.000Z"
+  },
+  "9c540c1f03ef99e9": {
+    "id": "28578",
+    "anime": "Spirit Circle",
+    "song": "ZendaiMimon",
+    "artist": "Girls Archives.",
+    "artistDisplay": "Girls Archives.",
+    "artistDisplayCount": 1,
+    "kind": "OP",
+    "kindLabel": "Opening",
+    "episodes": [],
+    "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+    "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+    "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+    "season": "Fall 2026",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "status",
+      "tags",
+      "other_link_ids",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "ZendaiMimon"
+    ],
+    "animeCandidates": [
+      "Spirit Circle",
+      "スピリットサークル"
+    ],
+    "artistCandidates": [
+      "23749",
+      "Girls Archives.",
+      "4iAzYOFlBDA9cIJtwWF97h",
+      "6793339708",
+      "407244782",
+      "UCvxRTtOaZuGIWt9tlapDSuA"
+    ],
+    "animethemesVideo": null,
+    "firstSeen": "2026-12-28T09:41:43.000Z"
   }
 }

@@ -2358,13 +2358,6 @@
   "sourceMetadataSamples": [],
   "detailUrlSamples": [
     {
-      "id": "28518",
-      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-      "song": "Shelter",
-      "kind": "TS",
-      "detailUrl": "https://aniplaylist.com/play/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-theme-song"
-    },
-    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
@@ -2407,6 +2400,13 @@
       "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack-jokyoku-reimei"
     },
     {
+      "id": "28518",
+      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+      "song": "Shelter",
+      "kind": "TS",
+      "detailUrl": "https://aniplaylist.com/play/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-theme-song"
+    },
+    {
       "id": "27297",
       "anime": "The Guy She Was Interested in Wasn't a Guy at All",
       "song": "Breed",
@@ -2415,71 +2415,6 @@
     }
   ],
   "usableSamples": [
-    {
-      "id": "28518",
-      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-      "song": "Shelter",
-      "artist": "Mulasaki Ima",
-      "artistDisplay": "Mulasaki Ima",
-      "artistDisplayCount": 1,
-      "kind": "TS",
-      "kindLabel": "Theme Song",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd",
-      "apple": "https://geo.music.apple.com/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-theme-song",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Shelter",
-        "シェルター"
-      ],
-      "animeCandidates": [
-        "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-        "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
-      ],
-      "artistCandidates": [
-        "15073",
-        "Mulasaki Ima",
-        "紫今",
-        "ムラサキ イマ",
-        "Ima Mulasaki",
-        "紫 今",
-        "0iWST9kIo1KHBRQ5mYAqmY",
-        "1599545168",
-        "248520532",
-        "UC3atnuaadwis0OEvtk0p_aA"
-      ]
-    },
     {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
@@ -2873,6 +2808,71 @@
       ]
     },
     {
+      "id": "28518",
+      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+      "song": "Shelter",
+      "artist": "Mulasaki Ima",
+      "artistDisplay": "Mulasaki Ima",
+      "artistDisplayCount": 1,
+      "kind": "TS",
+      "kindLabel": "Theme Song",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd",
+      "apple": "https://geo.music.apple.com/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-theme-song",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Shelter",
+        "シェルター"
+      ],
+      "animeCandidates": [
+        "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+        "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
+      ],
+      "artistCandidates": [
+        "15073",
+        "Mulasaki Ima",
+        "紫今",
+        "ムラサキ イマ",
+        "Ima Mulasaki",
+        "紫 今",
+        "0iWST9kIo1KHBRQ5mYAqmY",
+        "1599545168",
+        "248520532",
+        "UC3atnuaadwis0OEvtk0p_aA"
+      ]
+    },
+    {
       "id": "27297",
       "anime": "The Guy She Was Interested in Wasn't a Guy at All",
       "song": "Breed",
@@ -2938,14 +2938,6 @@
   ],
   "platformSamples": [
     {
-      "id": "28518",
-      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-      "song": "Shelter",
-      "kind": "TS",
-      "spotify": "https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd",
-      "apple": "https://geo.music.apple.com/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music"
-    },
-    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
@@ -2992,6 +2984,14 @@
       "kind": "OST",
       "spotify": "https://open.spotify.com/album/4PGsYpXx7jjqfio1qlWc8N",
       "apple": "https://geo.music.apple.com/album/6828269476?at=1001l384j&ct=website-inherit-the-winds-ost&app=music"
+    },
+    {
+      "id": "28518",
+      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+      "song": "Shelter",
+      "kind": "TS",
+      "spotify": "https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd",
+      "apple": "https://geo.music.apple.com/album/6839950768?i=6839950769&at=1001l384j&ct=website-monogatari-series-off-monster-s-ts&app=music"
     },
     {
       "id": "27297",
