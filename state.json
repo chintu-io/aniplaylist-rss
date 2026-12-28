@@ -6820,7 +6820,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -6886,7 +6885,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -6957,7 +6955,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -24230,5 +24227,68 @@
       "UCaSg7S3Cnjg1Hcw28yPQi0w"
     ],
     "firstSeen": "2026-12-25T08:55:07.000Z"
+  },
+  "c918d8c7c68e0ac9": {
+    "id": "28577",
+    "anime": "Blue Box Season 2",
+    "song": "Original Soundtrack",
+    "artist": "Takashi Ohmama",
+    "artistDisplay": "Takashi Ohmama",
+    "artistDisplayCount": 1,
+    "kind": "OST",
+    "kindLabel": "OST",
+    "episodes": [],
+    "spotify": "https://open.spotify.com/album/2TR7rXm5LdpyqkUvFOcz7R",
+    "apple": "https://music.apple.com/nz/album/6850587598?at=1001l384j&ct=website-blue-box-season-2-ost&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7e5043a7dbf5fe3add5bebdb9db378f6efb91f41@2xl.jpeg",
+    "detailUrl": "",
+    "season": "Fall 2026",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "tags",
+      "web",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "Original Soundtrack",
+      "アオのハコ season 2 オリジナル・サウンドトラック",
+      "Blue Box Season 2 Original Sound Track"
+    ],
+    "animeCandidates": [
+      "Blue Box Season 2",
+      "アオのハコ Season2",
+      "Ao no Hako Season 2"
+    ],
+    "artistCandidates": [
+      "3085",
+      "Takashi Ohmama",
+      "大間々昂",
+      "6QnCjiIm1AvYTRQNRGYgOO",
+      "1495777901"
+    ],
+    "firstSeen": "2026-12-28T01:39:42.000Z"
   }
 }
