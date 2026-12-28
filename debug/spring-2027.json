@@ -23,63 +23,6 @@
   "mismatchedDetailPages": 0,
   "sample": [
     {
-      "id": "us_3561",
-      "anime": "Heavily Armed High School Girls",
-      "song": "CHAIN",
-      "artist": "Faulieu.",
-      "artistDisplay": "Faulieu.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/c1a9cf944b8ab009372ae31331aa8976f2dd4bd2@2xl.jpg",
-      "detailUrl": "",
-      "season": "Spring 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "CHAIN"
-      ],
-      "animeCandidates": [
-        "Heavily Armed High School Girls",
-        "Juuheisou-gata Joshikousei",
-        "重兵装型女子高生"
-      ],
-      "artistCandidates": [
-        "19467",
-        "Faulieu.",
-        "0eC5rngTtu3yytFVddxGpI",
-        "1678448049",
-        "206524887",
-        "UCDVnaQp_h_mZcwiwb3YaJ8g"
-      ]
-    },
-    {
       "id": "us_3573",
       "anime": "Shin Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
       "song": "Kaetteoide yo -Kikyou to Ranman Blues-",
@@ -136,6 +79,63 @@
         "1451293443",
         "91021012",
         "UCcM2nwYSXoS0pRpljTefmpg"
+      ]
+    },
+    {
+      "id": "us_3561",
+      "anime": "Heavily Armed High School Girls",
+      "song": "CHAIN",
+      "artist": "Faulieu.",
+      "artistDisplay": "Faulieu.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/c1a9cf944b8ab009372ae31331aa8976f2dd4bd2@2xl.jpg",
+      "detailUrl": "",
+      "season": "Spring 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "CHAIN"
+      ],
+      "animeCandidates": [
+        "Heavily Armed High School Girls",
+        "Juuheisou-gata Joshikousei",
+        "重兵装型女子高生"
+      ],
+      "artistCandidates": [
+        "19467",
+        "Faulieu.",
+        "0eC5rngTtu3yytFVddxGpI",
+        "1678448049",
+        "206524887",
+        "UCDVnaQp_h_mZcwiwb3YaJ8g"
       ]
     },
     {
@@ -321,16 +321,6 @@
   "errors": [],
   "thumbnailFieldSamples": [
     {
-      "id": "us_3561",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/c1a9cf944b8ab009372ae31331aa8976f2dd4bd2.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LEI5Jm}=ujD~?K#ql;%g00s@56R5",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/c1a9cf944b8ab009372ae31331aa8976f2dd4bd2@2xl.jpg"
-    },
-    {
       "id": "us_3573",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/cd31c0581edb36da5ffdc549921b112554856807.jpg",
@@ -339,6 +329,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/cd31c0581edb36da5ffdc549921b112554856807@2xl.jpg"
+    },
+    {
+      "id": "us_3561",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/c1a9cf944b8ab009372ae31331aa8976f2dd4bd2.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LEI5Jm}=ujD~?K#ql;%g00s@56R5",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/c1a9cf944b8ab009372ae31331aa8976f2dd4bd2@2xl.jpg"
     },
     {
       "id": "us_3424",
@@ -414,63 +414,6 @@
   ],
   "normalizedSamples": [
     {
-      "id": "us_3561",
-      "anime": "Heavily Armed High School Girls",
-      "song": "CHAIN",
-      "artist": "Faulieu.",
-      "artistDisplay": "Faulieu.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/c1a9cf944b8ab009372ae31331aa8976f2dd4bd2@2xl.jpg",
-      "detailUrl": "",
-      "season": "Spring 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "CHAIN"
-      ],
-      "animeCandidates": [
-        "Heavily Armed High School Girls",
-        "Juuheisou-gata Joshikousei",
-        "重兵装型女子高生"
-      ],
-      "artistCandidates": [
-        "19467",
-        "Faulieu.",
-        "0eC5rngTtu3yytFVddxGpI",
-        "1678448049",
-        "206524887",
-        "UCDVnaQp_h_mZcwiwb3YaJ8g"
-      ]
-    },
-    {
       "id": "us_3573",
       "anime": "Shin Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
       "song": "Kaetteoide yo -Kikyou to Ranman Blues-",
@@ -527,6 +470,63 @@
         "1451293443",
         "91021012",
         "UCcM2nwYSXoS0pRpljTefmpg"
+      ]
+    },
+    {
+      "id": "us_3561",
+      "anime": "Heavily Armed High School Girls",
+      "song": "CHAIN",
+      "artist": "Faulieu.",
+      "artistDisplay": "Faulieu.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/c1a9cf944b8ab009372ae31331aa8976f2dd4bd2@2xl.jpg",
+      "detailUrl": "",
+      "season": "Spring 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "CHAIN"
+      ],
+      "animeCandidates": [
+        "Heavily Armed High School Girls",
+        "Juuheisou-gata Joshikousei",
+        "重兵装型女子高生"
+      ],
+      "artistCandidates": [
+        "19467",
+        "Faulieu.",
+        "0eC5rngTtu3yytFVddxGpI",
+        "1678448049",
+        "206524887",
+        "UCDVnaQp_h_mZcwiwb3YaJ8g"
       ]
     },
     {
