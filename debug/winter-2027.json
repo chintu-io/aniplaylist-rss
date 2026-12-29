@@ -3,25 +3,86 @@
   "url": "https://aniplaylist.com/?seasons=Winter%202027",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 145,
-  "animeThemesChecked": 4,
+  "resultCount": 147,
+  "animeThemesChecked": 5,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 7,
-  "jsonResponses": 29,
+  "jsonResponses": 22,
   "algoliaResponses": 10,
   "hitArrays": 20,
-  "rawHits": 145,
-  "uniqueHits": 145,
-  "normalized": 145,
-  "withSpotify": 9,
-  "withApple": 9,
-  "withDetailUrl": 9,
-  "resolvedSpotify": 9,
-  "recordThumbnails": 145,
+  "rawHits": 147,
+  "uniqueHits": 147,
+  "normalized": 147,
+  "withSpotify": 10,
+  "withApple": 10,
+  "withDetailUrl": 10,
+  "resolvedSpotify": 10,
+  "recordThumbnails": 147,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "artist": "Girls Archives.",
+      "artistDisplay": "Girls Archives.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "ZendaiMimon"
+      ],
+      "animeCandidates": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "artistCandidates": [
+        "23749",
+        "Girls Archives.",
+        "4iAzYOFlBDA9cIJtwWF97h",
+        "6793339708",
+        "407244782",
+        "UCvxRTtOaZuGIWt9tlapDSuA"
+      ]
+    },
     {
       "id": "28584",
       "anime": "The Strongest Man, Born from Misfortune",
@@ -277,72 +338,20 @@
         "4897530",
         "UCE7UTii69j5WCDZSWgkIjiw"
       ]
-    },
-    {
-      "id": "26568",
-      "anime": "Sekiro: No Defeat (TV)",
-      "song": "Blu",
-      "artist": "Ryuichi Sakamoto",
-      "artistDisplay": "Ryuichi Sakamoto",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/2sKNqfBuZ9Z1Q9JIF3e1D8",
-      "apple": "https://geo.music.apple.com/album/1630170366?i=1630170663&at=1001l384j&ct=website-sekiro-no-defeat-tv-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8385c9683956fb1f980335f446cdf6a51a4476b4@2xl.webp",
-      "detailUrl": "https://aniplaylist.com/play/sekiro-no-defeat-tv-ending",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Blu"
-      ],
-      "animeCandidates": [
-        "Sekiro: No Defeat (TV)",
-        "SEKIRO: NO DEFEAT",
-        "Sekiro: No Defeat"
-      ],
-      "artistCandidates": [
-        "3337",
-        "Ryuichi Sakamoto",
-        "坂本 龍一",
-        "1tcgfoMTT1szjUeaikxRjA",
-        "271593168",
-        "62996",
-        "UCfWELfxrSN1ryuNWZtXqR3g"
-      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "28578",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L7IgQ3v}01IU00$j~BM{Q7xZ=Xni",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg"
+    },
     {
       "id": "28584",
       "thumbnailType": "string",
@@ -444,16 +453,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/eaf5b8fe16ed416535535d8785e21843b1e5932b@2xl.jpg"
     },
     {
-      "id": "us_3604",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/8385c9683956fb1f980335f446cdf6a51a4476b4.webp",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LE6[:oaz^-j^x_ozxFoItQafodba",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/8385c9683956fb1f980335f446cdf6a51a4476b4@2xl.webp"
-    },
-    {
       "id": "us_3603",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca.jpg",
@@ -464,14 +463,14 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca@2xl.jpg"
     }
   ],
-  "expectedHits": 145,
+  "expectedHits": 147,
   "expectedPages": 10,
   "receivedPages": 10,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 145,
+      "nbHits": 147,
       "hitsPerPage": 16,
       "nbPages": 10,
       "count": 16
@@ -479,7 +478,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -487,7 +486,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 145,
+      "nbHits": 147,
       "hitsPerPage": 16,
       "nbPages": 10,
       "count": 16
@@ -495,7 +494,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -503,7 +502,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 145,
+      "nbHits": 147,
       "hitsPerPage": 16,
       "nbPages": 10,
       "count": 16
@@ -511,7 +510,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -519,7 +518,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 145,
+      "nbHits": 147,
       "hitsPerPage": 16,
       "nbPages": 10,
       "count": 16
@@ -527,7 +526,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -535,7 +534,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 145,
+      "nbHits": 147,
       "hitsPerPage": 16,
       "nbPages": 10,
       "count": 16
@@ -543,7 +542,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -551,7 +550,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 145,
+      "nbHits": 147,
       "hitsPerPage": 16,
       "nbPages": 10,
       "count": 16
@@ -559,7 +558,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -567,7 +566,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 145,
+      "nbHits": 147,
       "hitsPerPage": 16,
       "nbPages": 10,
       "count": 16
@@ -575,7 +574,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -583,7 +582,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 145,
+      "nbHits": 147,
       "hitsPerPage": 16,
       "nbPages": 10,
       "count": 16
@@ -591,7 +590,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -599,7 +598,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 145,
+      "nbHits": 147,
       "hitsPerPage": 16,
       "nbPages": 10,
       "count": 16
@@ -607,7 +606,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -615,21 +614,83 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 145,
+      "nbHits": 147,
       "hitsPerPage": 16,
       "nbPages": 10,
-      "count": 1
+      "count": 3
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "artist": "Girls Archives.",
+      "artistDisplay": "Girls Archives.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "ZendaiMimon"
+      ],
+      "animeCandidates": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "artistCandidates": [
+        "23749",
+        "Girls Archives.",
+        "4iAzYOFlBDA9cIJtwWF97h",
+        "6793339708",
+        "407244782",
+        "UCvxRTtOaZuGIWt9tlapDSuA"
+      ],
+      "animethemesVideo": null
+    },
     {
       "id": "28584",
       "anime": "The Strongest Man, Born from Misfortune",
@@ -1217,7 +1278,7 @@
     },
     {
       "id": "us_3622",
-      "anime": "Enjoy New Life with My Daughter",
+      "anime": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
       "song": "Okuru",
       "artist": "MONO NO AWARE",
       "artistDisplay": "MONO NO AWARE",
@@ -1260,10 +1321,10 @@
         "送る"
       ],
       "animeCandidates": [
-        "Enjoy New Life with My Daughter",
+        "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
         "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
-        "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
-        "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now"
+        "Enjoy New Life with My Daughter",
+        "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する"
       ],
       "artistCandidates": [
         "2852",
@@ -1272,59 +1333,6 @@
         "1204011959",
         "310158",
         "UC-D_OF-GxVFM0kk4EuCX7cw"
-      ]
-    },
-    {
-      "id": "us_3604",
-      "anime": "Sekiro: No Defeat (TV)",
-      "song": "KIN-GYO",
-      "artist": "KITAMI",
-      "artistDisplay": "KITAMI",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8385c9683956fb1f980335f446cdf6a51a4476b4@2xl.webp",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "KIN-GYO"
-      ],
-      "animeCandidates": [
-        "Sekiro: No Defeat (TV)",
-        "SEKIRO: NO DEFEAT",
-        "Sekiro: No Defeat"
-      ],
-      "artistCandidates": [
-        "26315",
-        "KITAMI"
       ]
     },
     {
@@ -1384,67 +1392,6 @@
         "1289607378",
         "14476055",
         "UChMOQ1DOaMPHX_KtFhRQszw"
-      ]
-    },
-    {
-      "id": "us_3606",
-      "anime": "From Far Away",
-      "song": "Hanarenaide",
-      "artist": "CROWN HEAD",
-      "artistDisplay": "CROWN HEAD",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b0434dbd79dc205c1f788c134fbb6987f19b2d2d@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Hanarenaide",
-        "離れないで"
-      ],
-      "animeCandidates": [
-        "From Far Away",
-        "Kanata kara",
-        "From the Other Side",
-        "彼⽅から",
-        "彼方から"
-      ],
-      "artistCandidates": [
-        "18138",
-        "CROWN HEAD",
-        "0RFzlsPSCSgKapPUDwAgtK",
-        "1815762500",
-        "5695314",
-        "UCciExH7dSb2eVg_hQ5qinFw"
       ]
     },
     {
@@ -1565,64 +1512,6 @@
       ]
     },
     {
-      "id": "us_3600",
-      "anime": "Suikoden: The Anime",
-      "song": "Yakusoku no Basho",
-      "artist": "FictionJunction",
-      "artistDisplay": "FictionJunction",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e46437821de9b6959051f50bc12ca601ca89000f@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Yakusoku no Basho",
-        "約束の場所"
-      ],
-      "animeCandidates": [
-        "Suikoden: The Anime",
-        "幻想水滸伝",
-        "Gensou Suikoden"
-      ],
-      "artistCandidates": [
-        "1791",
-        "FictionJunction",
-        "5Q08YLH6CfTdmvhvRJ3iyz",
-        "311757464",
-        "68976552"
-      ]
-    },
-    {
       "id": "us_3601",
       "anime": "Suikoden: The Anime",
       "song": "After the silence",
@@ -1691,6 +1580,59 @@
       ]
     },
     {
+      "id": "us_3604",
+      "anime": "Sekiro: No Defeat (TV)",
+      "song": "KIN-GYO",
+      "artist": "KITAMI",
+      "artistDisplay": "KITAMI",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8385c9683956fb1f980335f446cdf6a51a4476b4@2xl.webp",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "KIN-GYO"
+      ],
+      "animeCandidates": [
+        "Sekiro: No Defeat (TV)",
+        "SEKIRO: NO DEFEAT",
+        "Sekiro: No Defeat"
+      ],
+      "artistCandidates": [
+        "26315",
+        "KITAMI"
+      ]
+    },
+    {
       "id": "us_3552",
       "anime": "Detective Conan",
       "song": "Luv never die",
@@ -1746,6 +1688,125 @@
         "1U1oKFcjwl8Tb3b3APG9lE",
         "256247751",
         "UCAXZoeoNIkTq7fhyqgxd_Vg"
+      ]
+    },
+    {
+      "id": "us_3606",
+      "anime": "From Far Away",
+      "song": "Hanarenaide",
+      "artist": "CROWN HEAD",
+      "artistDisplay": "CROWN HEAD",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b0434dbd79dc205c1f788c134fbb6987f19b2d2d@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Hanarenaide",
+        "離れないで"
+      ],
+      "animeCandidates": [
+        "From Far Away",
+        "Kanata kara",
+        "From the Other Side",
+        "彼⽅から",
+        "彼方から"
+      ],
+      "artistCandidates": [
+        "18138",
+        "CROWN HEAD",
+        "0RFzlsPSCSgKapPUDwAgtK",
+        "1815762500",
+        "5695314",
+        "UCciExH7dSb2eVg_hQ5qinFw"
+      ]
+    },
+    {
+      "id": "us_3600",
+      "anime": "Suikoden: The Anime",
+      "song": "Yakusoku no Basho",
+      "artist": "FictionJunction",
+      "artistDisplay": "FictionJunction",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/e46437821de9b6959051f50bc12ca601ca89000f@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Yakusoku no Basho",
+        "約束の場所"
+      ],
+      "animeCandidates": [
+        "Suikoden: The Anime",
+        "幻想水滸伝",
+        "Gensou Suikoden"
+      ],
+      "artistCandidates": [
+        "1791",
+        "FictionJunction",
+        "5Q08YLH6CfTdmvhvRJ3iyz",
+        "311757464",
+        "68976552"
       ]
     },
     {
@@ -2380,66 +2441,17 @@
         "26140",
         "LIGHTSUM"
       ]
-    },
-    {
-      "id": "us_3595",
-      "anime": "Though I Am an Inept Villainess Part 2",
-      "song": "Enbu",
-      "artist": "Ren Gochou",
-      "artistDisplay": "Ren Gochou",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/b2bd0d4085e985e4704810eb2b761189ec3e80f4@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Enbu",
-        "炎舞"
-      ],
-      "animeCandidates": [
-        "Though I Am an Inept Villainess Part 2",
-        "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
-        "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第2クール",
-        "Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court"
-      ],
-      "artistCandidates": [
-        "26252",
-        "Ren Gochou",
-        "五鳥 蓮"
-      ]
     }
   ],
   "sourceMetadataSamples": [],
   "detailUrlSamples": [
+    {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening"
+    },
     {
       "id": "28584",
       "anime": "The Strongest Man, Born from Misfortune",
@@ -2505,6 +2517,68 @@
     }
   ],
   "usableSamples": [
+    {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "artist": "Girls Archives.",
+      "artistDisplay": "Girls Archives.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "ZendaiMimon"
+      ],
+      "animeCandidates": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "artistCandidates": [
+        "23749",
+        "Girls Archives.",
+        "4iAzYOFlBDA9cIJtwWF97h",
+        "6793339708",
+        "407244782",
+        "UCvxRTtOaZuGIWt9tlapDSuA"
+      ],
+      "animethemesVideo": null
+    },
     {
       "id": "28584",
       "anime": "The Strongest Man, Born from Misfortune",
@@ -3092,6 +3166,14 @@
     }
   ],
   "platformSamples": [
+    {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music"
+    },
     {
       "id": "28584",
       "anime": "The Strongest Man, Born from Misfortune",

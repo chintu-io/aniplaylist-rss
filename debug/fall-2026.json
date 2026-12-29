@@ -3,86 +3,25 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 280,
+  "resultCount": 279,
   "animeThemesChecked": 166,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 38,
   "algoliaResponses": 18,
   "hitArrays": 36,
-  "rawHits": 280,
-  "uniqueHits": 280,
-  "normalized": 280,
-  "withSpotify": 249,
-  "withApple": 251,
-  "withDetailUrl": 250,
-  "resolvedSpotify": 249,
-  "recordThumbnails": 280,
+  "rawHits": 279,
+  "uniqueHits": 279,
+  "normalized": 279,
+  "withSpotify": 251,
+  "withApple": 253,
+  "withDetailUrl": 249,
+  "resolvedSpotify": 251,
+  "recordThumbnails": 279,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
-    {
-      "id": "28578",
-      "anime": "Spirit Circle",
-      "song": "ZendaiMimon",
-      "artist": "Girls Archives.",
-      "artistDisplay": "Girls Archives.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
-      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "ZendaiMimon"
-      ],
-      "animeCandidates": [
-        "Spirit Circle",
-        "スピリットサークル"
-      ],
-      "artistCandidates": [
-        "23749",
-        "Girls Archives.",
-        "4iAzYOFlBDA9cIJtwWF97h",
-        "6793339708",
-        "407244782",
-        "UCvxRTtOaZuGIWt9tlapDSuA"
-      ]
-    },
     {
       "id": "28579",
       "anime": "Grotesqqque",
@@ -93,7 +32,7 @@
       "kind": "ED",
       "kindLabel": "Ending",
       "episodes": [
-        "1 (Netflix ver.)"
+        "1 Netflix ver."
       ],
       "spotify": "https://open.spotify.com/track/4yqTrAYKML3N48E4RZXfru",
       "apple": "https://geo.music.apple.com/album/6817670434?i=6817670656&at=1001l384j&ct=website-grotesqqque-ed-ep-1-netflix-ver&app=music",
@@ -363,20 +302,77 @@
         "67898492",
         "UCabLXblrQG4cO8F9qdd4Xsw"
       ]
+    },
+    {
+      "id": "27821",
+      "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+      "song": "SPIN",
+      "artist": "Kroi",
+      "artistDisplay": "Kroi",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/4ZXGrwziSkZg7vu9MojiYn",
+      "apple": "https://music.apple.com/nz/album/6810484114?i=6810484116&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/62f935a021ce799e1890dd2bacab33a446e03999@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "products",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "SPIN"
+      ],
+      "animeCandidates": [
+        "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+        "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd - 3rd STAGE",
+        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd - 3rd STAGE",
+        "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+        "SBR",
+        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE",
+        "สตีล บอล รัน: โจโจ้ ล่าข้ามศตวรรษ ด่านที่ 2-3"
+      ],
+      "artistCandidates": [
+        "14747",
+        "Kroi",
+        "4S8J8Nct8lHsbzAeNJXcJa",
+        "1439157589",
+        "52711252",
+        "UCssoAGLly9DaABecIZoht_g"
+      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
-    {
-      "id": "28578",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L7IgQ3v}01IU00$j~BM{Q7xZ=Xni",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg"
-    },
     {
       "id": "28579",
       "thumbnailType": "string",
@@ -486,16 +482,26 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
+    },
+    {
+      "id": "28084",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LoM7[Yo~%fMy?wNGM{oJxuWBV@of",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg"
     }
   ],
-  "expectedHits": 280,
+  "expectedHits": 279,
   "expectedPages": 18,
   "receivedPages": 18,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -503,7 +509,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -511,7 +517,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -519,7 +525,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -527,7 +533,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -535,7 +541,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -543,7 +549,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -551,7 +557,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -559,7 +565,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -567,7 +573,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -575,7 +581,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -583,7 +589,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -591,7 +597,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -599,7 +605,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -607,7 +613,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -615,7 +621,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -623,7 +629,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -631,7 +637,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -639,7 +645,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -647,7 +653,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -655,7 +661,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -663,7 +669,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -671,7 +677,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -679,7 +685,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -687,7 +693,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -695,7 +701,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -703,7 +709,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -711,7 +717,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -719,7 +725,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -727,7 +733,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -735,7 +741,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -743,7 +749,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -751,7 +757,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -759,7 +765,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -767,83 +773,21 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 17,
-      "nbHits": 280,
+      "nbHits": 279,
       "hitsPerPage": 16,
       "nbPages": 18,
-      "count": 8
+      "count": 7
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29008,
+      "nbHits": 29009,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
-    {
-      "id": "28578",
-      "anime": "Spirit Circle",
-      "song": "ZendaiMimon",
-      "artist": "Girls Archives.",
-      "artistDisplay": "Girls Archives.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
-      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "ZendaiMimon"
-      ],
-      "animeCandidates": [
-        "Spirit Circle",
-        "スピリットサークル"
-      ],
-      "artistCandidates": [
-        "23749",
-        "Girls Archives.",
-        "4iAzYOFlBDA9cIJtwWF97h",
-        "6793339708",
-        "407244782",
-        "UCvxRTtOaZuGIWt9tlapDSuA"
-      ],
-      "animethemesVideo": null
-    },
     {
       "id": "28579",
       "anime": "Grotesqqque",
@@ -854,7 +798,7 @@
       "kind": "ED",
       "kindLabel": "Ending",
       "episodes": [
-        "1 (Netflix ver.)"
+        "1 Netflix ver."
       ],
       "spotify": "https://open.spotify.com/track/4yqTrAYKML3N48E4RZXfru",
       "apple": "https://geo.music.apple.com/album/6817670434?i=6817670656&at=1001l384j&ct=website-grotesqqque-ed-ep-1-netflix-ver&app=music",
@@ -2750,6 +2694,70 @@
         "1659156116",
         "193022797",
         "UCOK1WCN-6ucanL1nO0ZmimA"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "artist": "East of Eden",
+      "artistDisplay": "East of Eden",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
+      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Ghost Sequence"
+      ],
+      "animeCandidates": [
+        "A Certain Dark Side's Item",
+        "Toaru Anbu no Item",
+        "Toaru Anbu no Shoujo Kyousei",
+        "とある暗部の少女共棲",
+        "A Certain Dark Item"
+      ],
+      "artistCandidates": [
+        "23856",
+        "East of Eden",
+        "East Of Eden",
+        "3lvaevDiFzsr9cUrMV8HYn",
+        "1696602595",
+        "107676",
+        "UCrGFuEGlsGSGtVmqlYlyDQg"
       ],
       "animethemesVideo": null
     }
@@ -3269,13 +3277,6 @@
   ],
   "detailUrlSamples": [
     {
-      "id": "28578",
-      "anime": "Spirit Circle",
-      "song": "ZendaiMimon",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening"
-    },
-    {
       "id": "28579",
       "anime": "Grotesqqque",
       "song": "TERASE",
@@ -3477,71 +3478,16 @@
       "song": "Yurete Skirt",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending"
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening"
     }
   ],
   "usableSamples": [
-    {
-      "id": "28578",
-      "anime": "Spirit Circle",
-      "song": "ZendaiMimon",
-      "artist": "Girls Archives.",
-      "artistDisplay": "Girls Archives.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
-      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "ZendaiMimon"
-      ],
-      "animeCandidates": [
-        "Spirit Circle",
-        "スピリットサークル"
-      ],
-      "artistCandidates": [
-        "23749",
-        "Girls Archives.",
-        "4iAzYOFlBDA9cIJtwWF97h",
-        "6793339708",
-        "407244782",
-        "UCvxRTtOaZuGIWt9tlapDSuA"
-      ],
-      "animethemesVideo": null
-    },
     {
       "id": "28579",
       "anime": "Grotesqqque",
@@ -3552,7 +3498,7 @@
       "kind": "ED",
       "kindLabel": "Ending",
       "episodes": [
-        "1 (Netflix ver.)"
+        "1 Netflix ver."
       ],
       "spotify": "https://open.spotify.com/track/4yqTrAYKML3N48E4RZXfru",
       "apple": "https://geo.music.apple.com/album/6817670434?i=6817670656&at=1001l384j&ct=website-grotesqqque-ed-ep-1-netflix-ver&app=music",
@@ -5450,17 +5396,73 @@
         "UCOK1WCN-6ucanL1nO0ZmimA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "artist": "East of Eden",
+      "artistDisplay": "East of Eden",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
+      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Ghost Sequence"
+      ],
+      "animeCandidates": [
+        "A Certain Dark Side's Item",
+        "Toaru Anbu no Item",
+        "Toaru Anbu no Shoujo Kyousei",
+        "とある暗部の少女共棲",
+        "A Certain Dark Item"
+      ],
+      "artistCandidates": [
+        "23856",
+        "East of Eden",
+        "East Of Eden",
+        "3lvaevDiFzsr9cUrMV8HYn",
+        "1696602595",
+        "107676",
+        "UCrGFuEGlsGSGtVmqlYlyDQg"
+      ],
+      "animethemesVideo": null
     }
   ],
   "platformSamples": [
-    {
-      "id": "28578",
-      "anime": "Spirit Circle",
-      "song": "ZendaiMimon",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
-      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music"
-    },
     {
       "id": "28579",
       "anime": "Grotesqqque",
@@ -5692,6 +5694,14 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
       "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music"
+    },
+    {
+      "id": "28119",
+      "anime": "A Certain Dark Side's Item",
+      "song": "Ghost Sequence",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
+      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music"
     }
   ]
 }

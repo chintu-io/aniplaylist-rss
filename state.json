@@ -24355,7 +24355,7 @@
     "kind": "ED",
     "kindLabel": "Ending",
     "episodes": [
-      "1 (Netflix ver.)"
+      "1 Netflix ver."
     ],
     "spotify": "https://open.spotify.com/track/4yqTrAYKML3N48E4RZXfru",
     "apple": "https://geo.music.apple.com/album/6817670434?i=6817670656&at=1001l384j&ct=website-grotesqqque-ed-ep-1-netflix-ver&app=music",
@@ -24478,6 +24478,7 @@
     ],
     "titleCandidates": [
       "Original Soundtrack",
+      "TVアニメ「超巡！超条先輩」オリジナル・サウンドトラック",
       "TV Anime \"Super Psychic Policeman Chojo\" Original Soundtrack"
     ],
     "animeCandidates": [
@@ -24628,5 +24629,263 @@
       "UCHSXCYM6fSUhw1fuaf_SOKg"
     ],
     "firstSeen": "2026-12-29T12:21:46.000Z"
+  },
+  "de49b7c524fa38c5": {
+    "id": "28587",
+    "anime": "#I'm Looking For a Zombie",
+    "song": "Original Soundtrack",
+    "artist": "Kenta Higashiohji",
+    "artistDisplay": "Kenta Higashiohji",
+    "artistDisplayCount": 1,
+    "kind": "OST",
+    "kindLabel": "OST",
+    "episodes": [],
+    "spotify": "https://open.spotify.com/album/2ZoEspAeaql9YHrYKsSPm5",
+    "apple": "https://music.apple.com/nz/album/6841320177?at=1001l384j&ct=website-im-looking-for-a-zombie-ost&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/f3ed2565f4a485cc8c1d5ee742374900079545e8@2xl.jpeg",
+    "detailUrl": "",
+    "season": "Fall 2026",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "tags",
+      "web",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "Original Soundtrack",
+      "TVアニメ「#ゾンビさがしてます」オリジナルサウンドト"
+    ],
+    "animeCandidates": [
+      "#I'm Looking For a Zombie",
+      "#Zombie Sagashitemasu",
+      "#ゾンビさがしてます",
+      "#I'm Looking for Zombie"
+    ],
+    "artistCandidates": [
+      "7157",
+      "Kenta Higashiohji",
+      "東大路憲太",
+      "0Ah8cRG8q40ykSGAfxGU3d",
+      "1133464992"
+    ],
+    "firstSeen": "2026-12-29T20:25:56.000Z"
+  },
+  "f7770271f19c9d43": {
+    "id": "28586",
+    "anime": "Super Psychic Policeman Chojo",
+    "song": "Makecha Dame",
+    "artist": "Atsuhito Sato",
+    "artistDisplay": "Atsuhito Sato",
+    "artistDisplayCount": 1,
+    "kind": "IN",
+    "kindLabel": "Insert (ep 12)",
+    "episodes": [
+      "12"
+    ],
+    "spotify": "https://open.spotify.com/track/0d1dLujYqtDwAbnqQLwOPE",
+    "apple": "https://music.apple.com/nz/album/6845858181?i=6845858446&at=1001l384j&ct=website-super-psychic-policeman-in-ep-12&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+    "detailUrl": "",
+    "season": "Fall 2026",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "episodes",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "tags",
+      "web",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "Makecha Dame",
+      "負けちゃダメ"
+    ],
+    "animeCandidates": [
+      "Super Psychic Policeman Chojo",
+      "Choujun! Choujou-senpai",
+      "超巡!超条先輩"
+    ],
+    "artistCandidates": [
+      "26368",
+      "Atsuhito Sato",
+      "佐藤厚仁",
+      "3mcb3G5OvLI8RLB1FkMfdK",
+      "42Dt8hA98rMy67CU6niuPj",
+      "6842272940"
+    ],
+    "firstSeen": "2026-12-29T20:25:56.000Z"
+  },
+  "66ff047f8a490522": {
+    "id": "28585",
+    "anime": "Super Psychic Policeman Chojo",
+    "song": "READY!!",
+    "artist": "Atsuhito Sato",
+    "artistDisplay": "Atsuhito Sato",
+    "artistDisplayCount": 1,
+    "kind": "ED",
+    "kindLabel": "Ending",
+    "episodes": [
+      "10"
+    ],
+    "spotify": "https://open.spotify.com/track/3GFhjfUmOgVkJOuYpzAGrh",
+    "apple": "https://music.apple.com/nz/album/6845858181?i=6845858444&at=1001l384j&ct=website-super-psychic-policeman-ed-ep-10&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+    "detailUrl": "",
+    "season": "Fall 2026",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "episodes",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "tags",
+      "web",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "READY!!"
+    ],
+    "animeCandidates": [
+      "Super Psychic Policeman Chojo",
+      "Choujun! Choujou-senpai",
+      "超巡!超条先輩"
+    ],
+    "artistCandidates": [
+      "26368",
+      "Atsuhito Sato",
+      "佐藤厚仁",
+      "3mcb3G5OvLI8RLB1FkMfdK",
+      "42Dt8hA98rMy67CU6niuPj",
+      "6842272940"
+    ],
+    "animethemesVideo": null,
+    "firstSeen": "2026-12-29T20:25:56.000Z"
+  },
+  "2e3a42fb3de3334d": {
+    "id": "28578",
+    "anime": "Spirit Circle",
+    "song": "ZendaiMimon",
+    "artist": "Girls Archives.",
+    "artistDisplay": "Girls Archives.",
+    "artistDisplayCount": 1,
+    "kind": "OP",
+    "kindLabel": "Opening",
+    "episodes": [],
+    "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+    "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+    "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+    "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+    "season": "Winter 2027",
+    "rawKeys": [
+      "id",
+      "alert_id",
+      "anime_id",
+      "type",
+      "score",
+      "titles",
+      "created_at",
+      "updated_at",
+      "season",
+      "artists",
+      "links",
+      "platforms",
+      "preview_url",
+      "song_key",
+      "song_type",
+      "song_type_short",
+      "anime_titles",
+      "thumbnail",
+      "thumbnail_hash",
+      "blur_image",
+      "display_artists",
+      "label",
+      "short_link",
+      "status",
+      "tags",
+      "other_link_ids",
+      "unreleased",
+      "objectID"
+    ],
+    "titleCandidates": [
+      "ZendaiMimon"
+    ],
+    "animeCandidates": [
+      "Spirit Circle",
+      "スピリットサークル"
+    ],
+    "artistCandidates": [
+      "23749",
+      "Girls Archives.",
+      "4iAzYOFlBDA9cIJtwWF97h",
+      "6793339708",
+      "407244782",
+      "UCvxRTtOaZuGIWt9tlapDSuA"
+    ],
+    "animethemesVideo": null,
+    "firstSeen": "2026-12-29T20:25:56.000Z"
   }
 }
