@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 279,
-  "animeThemesChecked": 165,
+  "resultCount": 280,
+  "animeThemesChecked": 166,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 38,
   "algoliaResponses": 18,
   "hitArrays": 36,
-  "rawHits": 279,
-  "uniqueHits": 279,
-  "normalized": 279,
-  "withSpotify": 246,
-  "withApple": 248,
-  "withDetailUrl": 249,
-  "resolvedSpotify": 246,
-  "recordThumbnails": 279,
+  "rawHits": 280,
+  "uniqueHits": 280,
+  "normalized": 280,
+  "withSpotify": 247,
+  "withApple": 249,
+  "withDetailUrl": 250,
+  "resolvedSpotify": 247,
+  "recordThumbnails": 280,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -146,6 +146,91 @@
         "1495777901",
         "79516522",
         "UCx1RJPwnIFqpHQkM8fzw8Cw"
+      ]
+    },
+    {
+      "id": "28579",
+      "anime": "Grotesqqque",
+      "song": "TERASE",
+      "artist": "GROTESQQQUE",
+      "artistDisplay": "GROTESQQQUE & Mika Ichinose",
+      "artistDisplayCount": 2,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "1 (Netflix ver.)"
+      ],
+      "spotify": "https://open.spotify.com/track/4yqTrAYKML3N48E4RZXfru",
+      "apple": "https://geo.music.apple.com/album/6817670434?i=6817670656&at=1001l384j&ct=website-grotesqqque-ed-ep-1-netflix-ver&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/d8cb01922ee600b5d05a77cbac27a6c583865624@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/grotesqqque-ending-ep-1-netflix-ver",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "TERASE"
+      ],
+      "animeCandidates": [
+        "Grotesqqque",
+        "GROTESQQQUE-グロテスク-",
+        "Æliens",
+        "Yoroshiku★Shoujo",
+        "Nocturn: En Cette Nuit Grotesque",
+        "GROTESQQQUE",
+        "GTQ123",
+        "ÆLIENS (エリィアンズ)",
+        "AELIENS",
+        "Yoroshiku★Shoujo (夜露死駆★少女)",
+        "4649Girl",
+        "Yoroshiku★Girl",
+        "Evening Dew Heads to Its Death★Girl",
+        "Nocturne: Kono Grotesque na Yoru ni (ノクターン～このグロテスクな夜に～)",
+        "NOCTURNE: NUIT GROTESQUE",
+        "NOCTURN: EN CETTE NUIT GROTESQUE"
+      ],
+      "artistCandidates": [
+        "24115",
+        "GROTESQQQUE",
+        "1In8PNOPWYnzc6PCjisqCn",
+        "6791445853",
+        "403964042",
+        "UCFQQnp5AUG5oPscUdhC5q1A",
+        "25540",
+        "Mika Ichinose",
+        "一ノ瀬みか",
+        "0MVOHHDO1LA2XtowO6pVMw",
+        "1508716229",
+        "406241072",
+        "UCrVWSI_RyqwqunM4NIjNjKA"
       ]
     },
     {
@@ -286,71 +371,6 @@
         "38SSXRJMNQC3QLVrKcBm5I",
         "433344702"
       ]
-    },
-    {
-      "id": "28085",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Kumo o Nuke Kazashimo e Watashi dake",
-      "artist": "Yorushika",
-      "artistDisplay": "Yorushika",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
-      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kumo o Nuke Kazashimo e Watashi dake",
-        "雲を抜け風下へ私だけ",
-        "Beyond the Clouds, Only Me Downwind"
-      ],
-      "animeCandidates": [
-        "The Apothecary Diaries Season 3",
-        "Kusuriya no Hitorigoto 3rd Season",
-        "The Pharmacist's Monologue",
-        "Drugstore Soliloquy",
-        "薬屋のひとりごと 第3期"
-      ],
-      "artistCandidates": [
-        "3396",
-        "Yorushika",
-        "ヨルシカ",
-        "4UK2Lzi6fBfUi9rpDt6cik",
-        "1250709916",
-        "67898492",
-        "UCabLXblrQG4cO8F9qdd4Xsw"
-      ]
     }
   ],
   "errors": [],
@@ -374,6 +394,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/7e5043a7dbf5fe3add5bebdb9db378f6efb91f41@2xl.jpeg"
+    },
+    {
+      "id": "28579",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/d8cb01922ee600b5d05a77cbac27a6c583865624.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LqHV0ywik7SwtpnSSxocIVa^s:kC",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/d8cb01922ee600b5d05a77cbac27a6c583865624@2xl.jpg"
     },
     {
       "id": "28572",
@@ -464,26 +494,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
-    },
-    {
-      "id": "27900",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L79$IS3CO@}a1c,DniJ73A{},tKO",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg"
     }
   ],
-  "expectedHits": 279,
+  "expectedHits": 280,
   "expectedPages": 18,
   "receivedPages": 18,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -491,7 +511,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -499,7 +519,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -507,7 +527,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -515,7 +535,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -523,7 +543,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -531,7 +551,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -539,7 +559,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -547,7 +567,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -555,7 +575,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -563,7 +583,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -571,7 +591,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -579,7 +599,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -587,7 +607,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -595,7 +615,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -603,7 +623,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -611,7 +631,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -619,7 +639,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -627,7 +647,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -635,7 +655,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -643,7 +663,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -651,7 +671,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -659,7 +679,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -667,7 +687,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -675,7 +695,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -683,7 +703,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -691,7 +711,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -699,7 +719,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -707,7 +727,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -715,7 +735,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -723,7 +743,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -731,7 +751,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -739,7 +759,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -747,7 +767,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -755,15 +775,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 17,
-      "nbHits": 279,
+      "nbHits": 280,
       "hitsPerPage": 16,
       "nbPages": 18,
-      "count": 7
+      "count": 8
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29005,
+      "nbHits": 29006,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -896,6 +916,92 @@
         "79516522",
         "UCx1RJPwnIFqpHQkM8fzw8Cw"
       ]
+    },
+    {
+      "id": "28579",
+      "anime": "Grotesqqque",
+      "song": "TERASE",
+      "artist": "GROTESQQQUE",
+      "artistDisplay": "GROTESQQQUE & Mika Ichinose",
+      "artistDisplayCount": 2,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "1 (Netflix ver.)"
+      ],
+      "spotify": "https://open.spotify.com/track/4yqTrAYKML3N48E4RZXfru",
+      "apple": "https://geo.music.apple.com/album/6817670434?i=6817670656&at=1001l384j&ct=website-grotesqqque-ed-ep-1-netflix-ver&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/d8cb01922ee600b5d05a77cbac27a6c583865624@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/grotesqqque-ending-ep-1-netflix-ver",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "TERASE"
+      ],
+      "animeCandidates": [
+        "Grotesqqque",
+        "GROTESQQQUE-グロテスク-",
+        "Æliens",
+        "Yoroshiku★Shoujo",
+        "Nocturn: En Cette Nuit Grotesque",
+        "GROTESQQQUE",
+        "GTQ123",
+        "ÆLIENS (エリィアンズ)",
+        "AELIENS",
+        "Yoroshiku★Shoujo (夜露死駆★少女)",
+        "4649Girl",
+        "Yoroshiku★Girl",
+        "Evening Dew Heads to Its Death★Girl",
+        "Nocturne: Kono Grotesque na Yoru ni (ノクターン～このグロテスクな夜に～)",
+        "NOCTURNE: NUIT GROTESQUE",
+        "NOCTURN: EN CETTE NUIT GROTESQUE"
+      ],
+      "artistCandidates": [
+        "24115",
+        "GROTESQQQUE",
+        "1In8PNOPWYnzc6PCjisqCn",
+        "6791445853",
+        "403964042",
+        "UCFQQnp5AUG5oPscUdhC5q1A",
+        "25540",
+        "Mika Ichinose",
+        "一ノ瀬みか",
+        "0MVOHHDO1LA2XtowO6pVMw",
+        "1508716229",
+        "406241072",
+        "UCrVWSI_RyqwqunM4NIjNjKA"
+      ],
+      "animethemesVideo": null
     },
     {
       "id": "28572",
@@ -2668,70 +2774,6 @@
         "1659156116",
         "193022797",
         "UCOK1WCN-6ucanL1nO0ZmimA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "artist": "East of Eden",
-      "artistDisplay": "East of Eden",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
-      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ghost Sequence"
-      ],
-      "animeCandidates": [
-        "A Certain Dark Side's Item",
-        "Toaru Anbu no Item",
-        "Toaru Anbu no Shoujo Kyousei",
-        "とある暗部の少女共棲",
-        "A Certain Dark Item"
-      ],
-      "artistCandidates": [
-        "23856",
-        "East of Eden",
-        "East Of Eden",
-        "3lvaevDiFzsr9cUrMV8HYn",
-        "1696602595",
-        "107676",
-        "UCrGFuEGlsGSGtVmqlYlyDQg"
       ],
       "animethemesVideo": null
     }
@@ -3265,6 +3307,13 @@
       "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-original-soundtrack"
     },
     {
+      "id": "28579",
+      "anime": "Grotesqqque",
+      "song": "TERASE",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/grotesqqque-ending-ep-1-netflix-ver"
+    },
+    {
       "id": "28572",
       "anime": "Welsh & Shedar",
       "song": "I'm in you",
@@ -3452,13 +3501,6 @@
       "song": "Yurete Skirt",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending"
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening"
     }
   ],
   "usableSamples": [
@@ -3588,6 +3630,92 @@
         "79516522",
         "UCx1RJPwnIFqpHQkM8fzw8Cw"
       ]
+    },
+    {
+      "id": "28579",
+      "anime": "Grotesqqque",
+      "song": "TERASE",
+      "artist": "GROTESQQQUE",
+      "artistDisplay": "GROTESQQQUE & Mika Ichinose",
+      "artistDisplayCount": 2,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "1 (Netflix ver.)"
+      ],
+      "spotify": "https://open.spotify.com/track/4yqTrAYKML3N48E4RZXfru",
+      "apple": "https://geo.music.apple.com/album/6817670434?i=6817670656&at=1001l384j&ct=website-grotesqqque-ed-ep-1-netflix-ver&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/d8cb01922ee600b5d05a77cbac27a6c583865624@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/grotesqqque-ending-ep-1-netflix-ver",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "TERASE"
+      ],
+      "animeCandidates": [
+        "Grotesqqque",
+        "GROTESQQQUE-グロテスク-",
+        "Æliens",
+        "Yoroshiku★Shoujo",
+        "Nocturn: En Cette Nuit Grotesque",
+        "GROTESQQQUE",
+        "GTQ123",
+        "ÆLIENS (エリィアンズ)",
+        "AELIENS",
+        "Yoroshiku★Shoujo (夜露死駆★少女)",
+        "4649Girl",
+        "Yoroshiku★Girl",
+        "Evening Dew Heads to Its Death★Girl",
+        "Nocturne: Kono Grotesque na Yoru ni (ノクターン～このグロテスクな夜に～)",
+        "NOCTURNE: NUIT GROTESQUE",
+        "NOCTURN: EN CETTE NUIT GROTESQUE"
+      ],
+      "artistCandidates": [
+        "24115",
+        "GROTESQQQUE",
+        "1In8PNOPWYnzc6PCjisqCn",
+        "6791445853",
+        "403964042",
+        "UCFQQnp5AUG5oPscUdhC5q1A",
+        "25540",
+        "Mika Ichinose",
+        "一ノ瀬みか",
+        "0MVOHHDO1LA2XtowO6pVMw",
+        "1508716229",
+        "406241072",
+        "UCrVWSI_RyqwqunM4NIjNjKA"
+      ],
+      "animethemesVideo": null
     },
     {
       "id": "28572",
@@ -5362,70 +5490,6 @@
         "UCOK1WCN-6ucanL1nO0ZmimA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "artist": "East of Eden",
-      "artistDisplay": "East of Eden",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
-      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ghost Sequence"
-      ],
-      "animeCandidates": [
-        "A Certain Dark Side's Item",
-        "Toaru Anbu no Item",
-        "Toaru Anbu no Shoujo Kyousei",
-        "とある暗部の少女共棲",
-        "A Certain Dark Item"
-      ],
-      "artistCandidates": [
-        "23856",
-        "East of Eden",
-        "East Of Eden",
-        "3lvaevDiFzsr9cUrMV8HYn",
-        "1696602595",
-        "107676",
-        "UCrGFuEGlsGSGtVmqlYlyDQg"
-      ],
-      "animethemesVideo": null
     }
   ],
   "platformSamples": [
@@ -5444,6 +5508,14 @@
       "kind": "OST",
       "spotify": "https://open.spotify.com/album/2TR7rXm5LdpyqkUvFOcz7R",
       "apple": "https://geo.music.apple.com/album/6850587598?at=1001l384j&ct=website-blue-box-season-2-ost&app=music"
+    },
+    {
+      "id": "28579",
+      "anime": "Grotesqqque",
+      "song": "TERASE",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/4yqTrAYKML3N48E4RZXfru",
+      "apple": "https://geo.music.apple.com/album/6817670434?i=6817670656&at=1001l384j&ct=website-grotesqqque-ed-ep-1-netflix-ver&app=music"
     },
     {
       "id": "28572",
@@ -5660,14 +5732,6 @@
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
       "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music"
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
-      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music"
     }
   ]
 }
