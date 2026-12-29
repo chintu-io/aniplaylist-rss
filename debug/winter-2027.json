@@ -6,22 +6,87 @@
   "resultCount": 145,
   "animeThemesChecked": 4,
   "animeThemesMatched": 0,
-  "animeThemesSeasonLinks": 6,
-  "jsonResponses": 22,
+  "animeThemesSeasonLinks": 7,
+  "jsonResponses": 29,
   "algoliaResponses": 10,
   "hitArrays": 20,
   "rawHits": 145,
   "uniqueHits": 145,
   "normalized": 145,
-  "withSpotify": 8,
-  "withApple": 8,
-  "withDetailUrl": 8,
-  "resolvedSpotify": 8,
+  "withSpotify": 9,
+  "withApple": 9,
+  "withDetailUrl": 9,
+  "resolvedSpotify": 9,
   "recordThumbnails": 145,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
+    {
+      "id": "28584",
+      "anime": "The Strongest Man, Born from Misfortune",
+      "song": "Luck Out",
+      "artist": "Shoya Chiba",
+      "artistDisplay": "Shoya Chiba",
+      "artistDisplayCount": 1,
+      "kind": "IMGS",
+      "kindLabel": "Image Song",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6MjfVcT38g5RuuAXRCxRxn",
+      "apple": "https://geo.music.apple.com/album/6774022383?i=6774022408&at=1001l384j&ct=website-the-strongest-man-born-from-imgs&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/931cefc04a09ca914551815414c3efbb2700b857@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-strongest-man-born-from-misfortune-image-song",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Luck Out",
+        "ラックアウト"
+      ],
+      "animeCandidates": [
+        "The Strongest Man, Born from Misfortune",
+        "Fuun kara no Saikyou Otoko",
+        "不運からの最強男"
+      ],
+      "artistCandidates": [
+        "12321",
+        "Shoya Chiba",
+        "千葉翔也",
+        "Shouya Chiba",
+        "7ksLasGjsOxPkSYVQMMKlm",
+        "1098156684",
+        "246776242",
+        "UCHSXCYM6fSUhw1fuaf_SOKg"
+      ]
+    },
     {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
@@ -274,80 +339,20 @@
         "62996",
         "UCfWELfxrSN1ryuNWZtXqR3g"
       ]
-    },
-    {
-      "id": "28075",
-      "anime": "Inherit the Winds",
-      "song": "Namida no Kawa",
-      "artist": "Hitsujibungaku",
-      "artistDisplay": "Hitsujibungaku & Quruli",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/7nTfLzbYOOti4DFHD0s7bG",
-      "apple": "https://geo.music.apple.com/album/6816009943?i=6816009946&at=1001l384j&ct=website-inherit-the-winds-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9002c8857d927eda5b925958cfd75d5176e38685@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-ending",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Namida no Kawa",
-        "涙の河"
-      ],
-      "animeCandidates": [
-        "Inherit the Winds",
-        "Kaze wo Tsugumono",
-        "風を継ぐもの",
-        "Kazetsugu"
-      ],
-      "artistCandidates": [
-        "7233",
-        "Hitsujibungaku",
-        "羊文学",
-        "6S8w5rLsEwjN21jQeRES0n",
-        "1281384242",
-        "13290779",
-        "UCnZK-AT0Yrx8uXcFRqUy87g",
-        "315",
-        "Quruli",
-        "26WuprsX7JRG69T0PXkze4",
-        "105025123",
-        "418290562",
-        "UCLIFRNQRDAaD5H4REYsRdmA"
-      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "28584",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/931cefc04a09ca914551815414c3efbb2700b857.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LZN+nE-jvfEO~8NFv~xb$jZ%V@o~",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/931cefc04a09ca914551815414c3efbb2700b857@2xl.jpg"
+    },
     {
       "id": "28320",
       "thumbnailType": "string",
@@ -457,16 +462,6 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/1c0d5de7c04a5a7372b1eba8a7d0dfaca873f8ca@2xl.jpg"
-    },
-    {
-      "id": "us_3606",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/b0434dbd79dc205c1f788c134fbb6987f19b2d2d.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L9KmYXiVMUTUVAXw%l#O0*R1Vq?I",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/b0434dbd79dc205c1f788c134fbb6987f19b2d2d@2xl.jpg"
     }
   ],
   "expectedHits": 145,
@@ -484,7 +479,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29006,
+      "nbHits": 29008,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -500,7 +495,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29006,
+      "nbHits": 29008,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -516,7 +511,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29006,
+      "nbHits": 29008,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -532,7 +527,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29006,
+      "nbHits": 29008,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -548,7 +543,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29006,
+      "nbHits": 29008,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -564,7 +559,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29006,
+      "nbHits": 29008,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -580,7 +575,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29006,
+      "nbHits": 29008,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -596,7 +591,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29006,
+      "nbHits": 29008,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -612,7 +607,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29006,
+      "nbHits": 29008,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -628,13 +623,78 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29006,
+      "nbHits": 29008,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "28584",
+      "anime": "The Strongest Man, Born from Misfortune",
+      "song": "Luck Out",
+      "artist": "Shoya Chiba",
+      "artistDisplay": "Shoya Chiba",
+      "artistDisplayCount": 1,
+      "kind": "IMGS",
+      "kindLabel": "Image Song",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6MjfVcT38g5RuuAXRCxRxn",
+      "apple": "https://geo.music.apple.com/album/6774022383?i=6774022408&at=1001l384j&ct=website-the-strongest-man-born-from-imgs&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/931cefc04a09ca914551815414c3efbb2700b857@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-strongest-man-born-from-misfortune-image-song",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Luck Out",
+        "ラックアウト"
+      ],
+      "animeCandidates": [
+        "The Strongest Man, Born from Misfortune",
+        "Fuun kara no Saikyou Otoko",
+        "不運からの最強男"
+      ],
+      "artistCandidates": [
+        "12321",
+        "Shoya Chiba",
+        "千葉翔也",
+        "Shouya Chiba",
+        "7ksLasGjsOxPkSYVQMMKlm",
+        "1098156684",
+        "246776242",
+        "UCHSXCYM6fSUhw1fuaf_SOKg"
+      ]
+    },
     {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
@@ -2376,70 +2436,17 @@
         "Ren Gochou",
         "五鳥 蓮"
       ]
-    },
-    {
-      "id": "us_3579",
-      "anime": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
-      "song": "Gu-Pan",
-      "artist": "Pilaf Alien",
-      "artistDisplay": "Pilaf Alien",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a1a6adb81cf93a9f6aa9a35b8ae274b0a48b69a6@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Gu-Pan"
-      ],
-      "animeCandidates": [
-        "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
-        "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
-        "Mashle 3rd Season",
-        "マッシュル-MASHLE- 続編 三魔対争神覚者最終試験編"
-      ],
-      "artistCandidates": [
-        "19727",
-        "Pilaf Alien",
-        "ピラフ星人",
-        "Pilaf Seijin",
-        "7LCvObtg5MA10WBd4DiK1E",
-        "1734364866",
-        "256950812",
-        "UCFfk80ABZlG0C0zDIXHPACA"
-      ]
     }
   ],
   "sourceMetadataSamples": [],
   "detailUrlSamples": [
+    {
+      "id": "28584",
+      "anime": "The Strongest Man, Born from Misfortune",
+      "song": "Luck Out",
+      "kind": "IMGS",
+      "detailUrl": "https://aniplaylist.com/play/the-strongest-man-born-from-misfortune-image-song"
+    },
     {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
@@ -2498,6 +2505,71 @@
     }
   ],
   "usableSamples": [
+    {
+      "id": "28584",
+      "anime": "The Strongest Man, Born from Misfortune",
+      "song": "Luck Out",
+      "artist": "Shoya Chiba",
+      "artistDisplay": "Shoya Chiba",
+      "artistDisplayCount": 1,
+      "kind": "IMGS",
+      "kindLabel": "Image Song",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6MjfVcT38g5RuuAXRCxRxn",
+      "apple": "https://geo.music.apple.com/album/6774022383?i=6774022408&at=1001l384j&ct=website-the-strongest-man-born-from-imgs&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/931cefc04a09ca914551815414c3efbb2700b857@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/the-strongest-man-born-from-misfortune-image-song",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Luck Out",
+        "ラックアウト"
+      ],
+      "animeCandidates": [
+        "The Strongest Man, Born from Misfortune",
+        "Fuun kara no Saikyou Otoko",
+        "不運からの最強男"
+      ],
+      "artistCandidates": [
+        "12321",
+        "Shoya Chiba",
+        "千葉翔也",
+        "Shouya Chiba",
+        "7ksLasGjsOxPkSYVQMMKlm",
+        "1098156684",
+        "246776242",
+        "UCHSXCYM6fSUhw1fuaf_SOKg"
+      ]
+    },
     {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
@@ -3020,6 +3092,14 @@
     }
   ],
   "platformSamples": [
+    {
+      "id": "28584",
+      "anime": "The Strongest Man, Born from Misfortune",
+      "song": "Luck Out",
+      "kind": "IMGS",
+      "spotify": "https://open.spotify.com/track/6MjfVcT38g5RuuAXRCxRxn",
+      "apple": "https://geo.music.apple.com/album/6774022383?i=6774022408&at=1001l384j&ct=website-the-strongest-man-born-from-imgs&app=music"
+    },
     {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
