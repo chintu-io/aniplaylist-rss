@@ -3,21 +3,21 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 281,
+  "resultCount": 278,
   "animeThemesChecked": 166,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 38,
   "algoliaResponses": 18,
   "hitArrays": 36,
-  "rawHits": 281,
-  "uniqueHits": 281,
-  "normalized": 281,
+  "rawHits": 278,
+  "uniqueHits": 278,
+  "normalized": 278,
   "withSpotify": 251,
   "withApple": 253,
   "withDetailUrl": 254,
   "resolvedSpotify": 251,
-  "recordThumbnails": 281,
+  "recordThumbnails": 278,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
@@ -225,8 +225,8 @@
       "anime": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
       "song": "Original Soundtrack",
       "artist": "Moe Hyuuga",
-      "artistDisplay": "Moe Hyuuga, Natsuki Hamada & Moe Hyuga,/Natsuki Hamada",
-      "artistDisplayCount": 3,
+      "artistDisplay": "Moe Hyuuga & Natsuki Hamada",
+      "artistDisplayCount": 2,
       "kind": "OST",
       "kindLabel": "OST",
       "episodes": [],
@@ -453,26 +453,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg"
     },
     {
-      "id": "us_3623",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52.webp",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LHIDLx0J9F=y0J-5x[wz1H}at2I:",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52@2xl.webp"
-    },
-    {
-      "id": "us_3624",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52.webp",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LHIDLx0J9F=y0J-5x[wz1H}at2I:",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52@2xl.webp"
-    },
-    {
       "id": "27821",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/62f935a021ce799e1890dd2bacab33a446e03999.jpeg",
@@ -481,16 +461,36 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/62f935a021ce799e1890dd2bacab33a446e03999@2xl.jpeg"
+    },
+    {
+      "id": "28074",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L89i}Or_0L]}R3s:%4Io18s7};Em",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
+    },
+    {
+      "id": "27900",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L79$IS3CO@}a1c,DniJ73A{},tKO",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg"
     }
   ],
-  "expectedHits": 281,
+  "expectedHits": 278,
   "expectedPages": 18,
   "receivedPages": 18,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -498,7 +498,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -506,7 +506,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -514,7 +514,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -522,7 +522,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -530,7 +530,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -538,7 +538,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -546,7 +546,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -554,7 +554,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -562,7 +562,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -570,7 +570,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -578,7 +578,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -586,7 +586,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -594,7 +594,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -602,7 +602,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -610,7 +610,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -618,7 +618,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -626,7 +626,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -634,7 +634,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -642,7 +642,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -650,7 +650,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -658,7 +658,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -666,7 +666,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -674,7 +674,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -682,7 +682,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -690,7 +690,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -698,7 +698,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -706,7 +706,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -714,7 +714,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -722,7 +722,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -730,7 +730,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -738,7 +738,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -746,7 +746,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -754,7 +754,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -762,15 +762,15 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 17,
-      "nbHits": 281,
+      "nbHits": 278,
       "hitsPerPage": 16,
       "nbPages": 18,
-      "count": 9
+      "count": 6
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29011,
+      "nbHits": 29015,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -981,8 +981,8 @@
       "anime": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
       "song": "Original Soundtrack",
       "artist": "Moe Hyuuga",
-      "artistDisplay": "Moe Hyuuga, Natsuki Hamada & Moe Hyuga,/Natsuki Hamada",
-      "artistDisplayCount": 3,
+      "artistDisplay": "Moe Hyuuga & Natsuki Hamada",
+      "artistDisplayCount": 2,
       "kind": "OST",
       "kindLabel": "OST",
       "episodes": [],
@@ -1397,121 +1397,6 @@
         "UCabLXblrQG4cO8F9qdd4Xsw"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "us_3623",
-      "anime": "Nia Liston: The Merciless Maiden",
-      "song": "White Dawn",
-      "artist": "Shirakami Fubuki",
-      "artistDisplay": "Shirakami Fubuki",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52@2xl.webp",
-      "detailUrl": "",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "White Dawn"
-      ],
-      "animeCandidates": [
-        "Nia Liston: The Merciless Maiden",
-        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
-        "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
-      ],
-      "artistCandidates": [
-        "12486",
-        "Shirakami Fubuki",
-        "白上フブキ",
-        "2GR0oaCTOgws9PfuheMw0k",
-        "1478692485",
-        "194340007",
-        "UCYOX2W_9yOSgG_KTJLwCepQ",
-        "119363432"
-      ]
-    },
-    {
-      "id": "us_3624",
-      "anime": "Nia Liston: The Merciless Maiden",
-      "song": "Crazy Love",
-      "artist": "YAYOI",
-      "artistDisplay": "YAYOI",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52@2xl.webp",
-      "detailUrl": "",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Crazy Love"
-      ],
-      "animeCandidates": [
-        "Nia Liston: The Merciless Maiden",
-        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
-        "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
-      ],
-      "artistCandidates": [
-        "26414",
-        "YAYOI",
-        "ヤヨイ"
-      ]
     },
     {
       "id": "27821",
@@ -2741,6 +2626,135 @@
         "UChmAdYjOdnnrSA2kBMKdoYw"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28544",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Original Soundtrack",
+      "artist": "Tomoki Kikuya",
+      "artistDisplay": "Tomoki Kikuya",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/3gAAQZwPQtSV3tHuwp1vnL",
+      "apple": "https://geo.music.apple.com/album/6848022226?at=1001l384j&ct=website-even-the-student-council-has-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/272499eeaf18c7a907bf87fa5b1c972dc4132aae@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "TVアニメ「生徒会にも穴はある！」オリジナルサウンドトラック"
+      ],
+      "animeCandidates": [
+        "Even the Student Council Has Its Holes!",
+        "Seitokai ni mo Ana wa Aru!",
+        "生徒会にも穴はある！",
+        "There Is Also a Hole in the Student Organization!"
+      ],
+      "artistCandidates": [
+        "4476",
+        "Tomoki Kikuya",
+        "菊谷知樹",
+        "7uvQhdA2z9b5Azlk46U4I0",
+        "266649199",
+        "7166596",
+        "UCj2Jo7mHXjld4_CQGWbYAqw"
+      ]
+    },
+    {
+      "id": "27950",
+      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "song": "Mada Uso ni Naranai",
+      "artist": "Reini",
+      "artistDisplay": "Reini",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
+      "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/54b260fc0380de62dd13287fe93e292832fe21fa@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Mada Uso ni Naranai",
+        "まだ嘘にならない"
+      ],
+      "animeCandidates": [
+        "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+        "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+        "どうも、好きな人に惚れ薬を依頼された魔女です。",
+        "I'm a Witch Who's Crush Requested a Love Potion",
+        "Horemajo",
+        "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!"
+      ],
+      "artistCandidates": [
+        "24219",
+        "Reini",
+        "レイニ",
+        "1KExYvDuSlZMhkM6mLzjM6",
+        "1752611254",
+        "271898872",
+        "UC2PTQOPrZautcQGly-U6Uqw"
+      ],
+      "animethemesVideo": null
     }
   ],
   "sourceMetadataSamples": [
@@ -3673,8 +3687,8 @@
       "anime": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
       "song": "Original Soundtrack",
       "artist": "Moe Hyuuga",
-      "artistDisplay": "Moe Hyuuga, Natsuki Hamada & Moe Hyuga,/Natsuki Hamada",
-      "artistDisplayCount": 3,
+      "artistDisplay": "Moe Hyuuga & Natsuki Hamada",
+      "artistDisplayCount": 2,
       "kind": "OST",
       "kindLabel": "OST",
       "episodes": [],

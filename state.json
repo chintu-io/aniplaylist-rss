@@ -19130,7 +19130,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -19263,7 +19262,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -19329,7 +19327,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -19397,7 +19394,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -24497,8 +24493,8 @@
     "anime": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
     "song": "Original Soundtrack",
     "artist": "Moe Hyuuga",
-    "artistDisplay": "Moe Hyuuga, Natsuki Hamada & Moe Hyuga,/Natsuki Hamada",
-    "artistDisplayCount": 3,
+    "artistDisplay": "Moe Hyuuga & Natsuki Hamada",
+    "artistDisplayCount": 2,
     "kind": "OST",
     "kindLabel": "OST",
     "episodes": [],
