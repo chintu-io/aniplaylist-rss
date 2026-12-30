@@ -23,67 +23,6 @@
   "mismatchedDetailPages": 0,
   "sample": [
     {
-      "id": "28578",
-      "anime": "Spirit Circle",
-      "song": "ZendaiMimon",
-      "artist": "Girls Archives.",
-      "artistDisplay": "Girls Archives.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
-      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "ZendaiMimon"
-      ],
-      "animeCandidates": [
-        "Spirit Circle",
-        "スピリットサークル"
-      ],
-      "artistCandidates": [
-        "23749",
-        "Girls Archives.",
-        "4iAzYOFlBDA9cIJtwWF97h",
-        "6793339708",
-        "407244782",
-        "UCvxRTtOaZuGIWt9tlapDSuA"
-      ]
-    },
-    {
       "id": "28584",
       "anime": "The Strongest Man, Born from Misfortune",
       "song": "Luck Out",
@@ -149,6 +88,67 @@
       ]
     },
     {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "artist": "Girls Archives.",
+      "artistDisplay": "Girls Archives.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "ZendaiMimon"
+      ],
+      "animeCandidates": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "artistCandidates": [
+        "23749",
+        "Girls Archives.",
+        "4iAzYOFlBDA9cIJtwWF97h",
+        "6793339708",
+        "407244782",
+        "UCvxRTtOaZuGIWt9tlapDSuA"
+      ]
+    },
+    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
@@ -210,68 +210,6 @@
         "1659320546",
         "221568625",
         "UCBX8q1IAtEBE5-ZGVdS1HbA"
-      ]
-    },
-    {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "artist": "Hitsujibungaku",
-      "artistDisplay": "Hitsujibungaku",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
-      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sugar"
-      ],
-      "animeCandidates": [
-        "ghost / Yoru no Hate",
-        "ghost／夜の果て",
-        "Ghost: Yoru no Hate"
-      ],
-      "artistCandidates": [
-        "7233",
-        "Hitsujibungaku",
-        "羊文学",
-        "6S8w5rLsEwjN21jQeRES0n",
-        "1281384242",
-        "13290779",
-        "UCnZK-AT0Yrx8uXcFRqUy87g"
       ]
     },
     {
@@ -338,20 +276,72 @@
         "4897530",
         "UCE7UTii69j5WCDZSWgkIjiw"
       ]
+    },
+    {
+      "id": "26568",
+      "anime": "Sekiro: No Defeat (TV)",
+      "song": "Blu",
+      "artist": "Ryuichi Sakamoto",
+      "artistDisplay": "Ryuichi Sakamoto",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/2sKNqfBuZ9Z1Q9JIF3e1D8",
+      "apple": "https://geo.music.apple.com/album/1630170366?i=1630170663&at=1001l384j&ct=website-sekiro-no-defeat-tv-ed&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/8385c9683956fb1f980335f446cdf6a51a4476b4@2xl.webp",
+      "detailUrl": "https://aniplaylist.com/play/sekiro-no-defeat-tv-ending",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Blu"
+      ],
+      "animeCandidates": [
+        "Sekiro: No Defeat (TV)",
+        "SEKIRO: NO DEFEAT",
+        "Sekiro: No Defeat"
+      ],
+      "artistCandidates": [
+        "3337",
+        "Ryuichi Sakamoto",
+        "坂本 龍一",
+        "1tcgfoMTT1szjUeaikxRjA",
+        "271593168",
+        "62996",
+        "UCfWELfxrSN1ryuNWZtXqR3g"
+      ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
-    {
-      "id": "28578",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L7IgQ3v}01IU00$j~BM{Q7xZ=Xni",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg"
-    },
     {
       "id": "28584",
       "thumbnailType": "string",
@@ -363,6 +353,16 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/931cefc04a09ca914551815414c3efbb2700b857@2xl.jpg"
     },
     {
+      "id": "28578",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "L7IgQ3v}01IU00$j~BM{Q7xZ=Xni",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg"
+    },
+    {
       "id": "28320",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05.jpg",
@@ -371,16 +371,6 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/a407e77b0063d7b4034042b7f57314bfb22a7c05@2xl.jpg"
-    },
-    {
-      "id": "28302",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LBP?O88wUxE1_M4Tmlv#00Mc8^M{",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg"
     },
     {
       "id": "27894",
@@ -421,6 +411,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/eff3c11c29034611350289f7982b84784c96c1c6@2xl.jpeg"
+    },
+    {
+      "id": "28302",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LBP?O88wUxE1_M4Tmlv#00Mc8^M{",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg"
     },
     {
       "id": "28518",
@@ -478,7 +478,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -494,7 +494,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -510,7 +510,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -526,7 +526,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -542,7 +542,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -558,7 +558,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -574,7 +574,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -590,7 +590,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -606,7 +606,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -622,75 +622,13 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
-    {
-      "id": "28578",
-      "anime": "Spirit Circle",
-      "song": "ZendaiMimon",
-      "artist": "Girls Archives.",
-      "artistDisplay": "Girls Archives.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
-      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "ZendaiMimon"
-      ],
-      "animeCandidates": [
-        "Spirit Circle",
-        "スピリットサークル"
-      ],
-      "artistCandidates": [
-        "23749",
-        "Girls Archives.",
-        "4iAzYOFlBDA9cIJtwWF97h",
-        "6793339708",
-        "407244782",
-        "UCvxRTtOaZuGIWt9tlapDSuA"
-      ],
-      "animethemesVideo": null
-    },
     {
       "id": "28584",
       "anime": "The Strongest Man, Born from Misfortune",
@@ -757,6 +695,68 @@
       ]
     },
     {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "artist": "Girls Archives.",
+      "artistDisplay": "Girls Archives.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "ZendaiMimon"
+      ],
+      "animeCandidates": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "artistCandidates": [
+        "23749",
+        "Girls Archives.",
+        "4iAzYOFlBDA9cIJtwWF97h",
+        "6793339708",
+        "407244782",
+        "UCvxRTtOaZuGIWt9tlapDSuA"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
@@ -820,68 +820,6 @@
         "UCBX8q1IAtEBE5-ZGVdS1HbA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "artist": "Hitsujibungaku",
-      "artistDisplay": "Hitsujibungaku",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
-      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sugar"
-      ],
-      "animeCandidates": [
-        "ghost / Yoru no Hate",
-        "ghost／夜の果て",
-        "Ghost: Yoru no Hate"
-      ],
-      "artistCandidates": [
-        "7233",
-        "Hitsujibungaku",
-        "羊文学",
-        "6S8w5rLsEwjN21jQeRES0n",
-        "1281384242",
-        "13290779",
-        "UCnZK-AT0Yrx8uXcFRqUy87g"
-      ]
     },
     {
       "id": "27894",
@@ -1146,6 +1084,68 @@
         "219771500",
         "4897530",
         "UCE7UTii69j5WCDZSWgkIjiw"
+      ]
+    },
+    {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "artist": "Hitsujibungaku",
+      "artistDisplay": "Hitsujibungaku",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
+      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Sugar"
+      ],
+      "animeCandidates": [
+        "ghost / Yoru no Hate",
+        "ghost／夜の果て",
+        "Ghost: Yoru no Hate"
+      ],
+      "artistCandidates": [
+        "7233",
+        "Hitsujibungaku",
+        "羊文学",
+        "6S8w5rLsEwjN21jQeRES0n",
+        "1281384242",
+        "13290779",
+        "UCnZK-AT0Yrx8uXcFRqUy87g"
       ]
     },
     {
@@ -2446,13 +2446,6 @@
   "sourceMetadataSamples": [],
   "detailUrlSamples": [
     {
-      "id": "28578",
-      "anime": "Spirit Circle",
-      "song": "ZendaiMimon",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening"
-    },
-    {
       "id": "28584",
       "anime": "The Strongest Man, Born from Misfortune",
       "song": "Luck Out",
@@ -2460,18 +2453,18 @@
       "detailUrl": "https://aniplaylist.com/play/the-strongest-man-born-from-misfortune-image-song"
     },
     {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "kind": "OP",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening"
+    },
+    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-opening"
-    },
-    {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "kind": "IN",
-      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar"
     },
     {
       "id": "27894",
@@ -2502,6 +2495,13 @@
       "detailUrl": "https://aniplaylist.com/play/inherit-the-winds-original-soundtrack-jokyoku-reimei"
     },
     {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "kind": "IN",
+      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar"
+    },
+    {
       "id": "28518",
       "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
       "song": "Shelter",
@@ -2517,68 +2517,6 @@
     }
   ],
   "usableSamples": [
-    {
-      "id": "28578",
-      "anime": "Spirit Circle",
-      "song": "ZendaiMimon",
-      "artist": "Girls Archives.",
-      "artistDisplay": "Girls Archives.",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
-      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "ZendaiMimon"
-      ],
-      "animeCandidates": [
-        "Spirit Circle",
-        "スピリットサークル"
-      ],
-      "artistCandidates": [
-        "23749",
-        "Girls Archives.",
-        "4iAzYOFlBDA9cIJtwWF97h",
-        "6793339708",
-        "407244782",
-        "UCvxRTtOaZuGIWt9tlapDSuA"
-      ],
-      "animethemesVideo": null
-    },
     {
       "id": "28584",
       "anime": "The Strongest Man, Born from Misfortune",
@@ -2645,6 +2583,68 @@
       ]
     },
     {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "artist": "Girls Archives.",
+      "artistDisplay": "Girls Archives.",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/9bfc938c18547fc70f2ff1f527f00832740295ec@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/spirit-circle-opening",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "ZendaiMimon"
+      ],
+      "animeCandidates": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "artistCandidates": [
+        "23749",
+        "Girls Archives.",
+        "4iAzYOFlBDA9cIJtwWF97h",
+        "6793339708",
+        "407244782",
+        "UCvxRTtOaZuGIWt9tlapDSuA"
+      ],
+      "animethemesVideo": null
+    },
+    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
@@ -2708,68 +2708,6 @@
         "UCBX8q1IAtEBE5-ZGVdS1HbA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "artist": "Hitsujibungaku",
-      "artistDisplay": "Hitsujibungaku",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
-      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Sugar"
-      ],
-      "animeCandidates": [
-        "ghost / Yoru no Hate",
-        "ghost／夜の果て",
-        "Ghost: Yoru no Hate"
-      ],
-      "artistCandidates": [
-        "7233",
-        "Hitsujibungaku",
-        "羊文学",
-        "6S8w5rLsEwjN21jQeRES0n",
-        "1281384242",
-        "13290779",
-        "UCnZK-AT0Yrx8uXcFRqUy87g"
-      ]
     },
     {
       "id": "27894",
@@ -3037,6 +2975,68 @@
       ]
     },
     {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "artist": "Hitsujibungaku",
+      "artistDisplay": "Hitsujibungaku",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
+      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/19c1d310b3d949c8178808b3e9cdc02462a5c1c8@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/ghost-yoru-no-hate-insert-song-sugar",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Sugar"
+      ],
+      "animeCandidates": [
+        "ghost / Yoru no Hate",
+        "ghost／夜の果て",
+        "Ghost: Yoru no Hate"
+      ],
+      "artistCandidates": [
+        "7233",
+        "Hitsujibungaku",
+        "羊文学",
+        "6S8w5rLsEwjN21jQeRES0n",
+        "1281384242",
+        "13290779",
+        "UCnZK-AT0Yrx8uXcFRqUy87g"
+      ]
+    },
+    {
       "id": "28518",
       "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
       "song": "Shelter",
@@ -3167,14 +3167,6 @@
   ],
   "platformSamples": [
     {
-      "id": "28578",
-      "anime": "Spirit Circle",
-      "song": "ZendaiMimon",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
-      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music"
-    },
-    {
       "id": "28584",
       "anime": "The Strongest Man, Born from Misfortune",
       "song": "Luck Out",
@@ -3183,20 +3175,20 @@
       "apple": "https://geo.music.apple.com/album/6774022383?i=6774022408&at=1001l384j&ct=website-the-strongest-man-born-from-imgs&app=music"
     },
     {
+      "id": "28578",
+      "anime": "Spirit Circle",
+      "song": "ZendaiMimon",
+      "kind": "OP",
+      "spotify": "https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx",
+      "apple": "https://geo.music.apple.com/album/6842517168?i=6842517334&at=1001l384j&ct=website-spirit-circle-op&app=music"
+    },
+    {
       "id": "28320",
       "anime": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "song": "Sai",
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/2ZzN1oocqTeqzwIdio9N3Z",
       "apple": "https://geo.music.apple.com/album/6824361324?i=6824361327&at=1001l384j&ct=website-otherworldly-munchkin-lets-sp-op&app=music"
-    },
-    {
-      "id": "28302",
-      "anime": "ghost / Yoru no Hate",
-      "song": "Sugar",
-      "kind": "IN",
-      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
-      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music"
     },
     {
       "id": "27894",
@@ -3229,6 +3221,14 @@
       "kind": "OST",
       "spotify": "https://open.spotify.com/album/4PGsYpXx7jjqfio1qlWc8N",
       "apple": "https://geo.music.apple.com/album/6828269476?at=1001l384j&ct=website-inherit-the-winds-ost&app=music"
+    },
+    {
+      "id": "28302",
+      "anime": "ghost / Yoru no Hate",
+      "song": "Sugar",
+      "kind": "IN",
+      "spotify": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf",
+      "apple": "https://geo.music.apple.com/album/6829592820?i=6829592821&at=1001l384j&ct=website-ghost-yoru-no-hate-in&app=music"
     },
     {
       "id": "28518",

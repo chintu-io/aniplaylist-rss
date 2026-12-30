@@ -9203,9 +9203,9 @@
     "artist": "Tsunomaki Watame",
     "kind": "OP",
     "spotify": "https://open.spotify.com/track/0PNkniK6K47YBy4QpmM1nG",
-    "apple": "https://geo.music.apple.com/album/6813373403?i=6813373404&at=1001l384j&ct=website-nia-liston-the-merciless-maid-op&app=music",
+    "apple": "https://geo.music.apple.com/album/6813373403?i=6813373404&at=1001l384j&ct=website-nia-liston-the-merciless-mai-op1&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/de376ae890066838bfa7ac09ebf8952a7c85ddf0@2xl.jpeg",
-    "detailUrl": "https://aniplaylist.com/play/nia-liston-the-merciless-maiden-opening",
+    "detailUrl": "https://aniplaylist.com/play/nia-liston-the-merciless-maiden-opening-1",
     "rawKeys": [
       "id",
       "alert_id",
@@ -9221,6 +9221,7 @@
       "platforms",
       "preview_url",
       "song_key",
+      "song_number",
       "song_type",
       "song_type_short",
       "anime_titles",
@@ -15178,7 +15179,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -15243,7 +15243,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -15810,9 +15809,9 @@
     "kindLabel": "Ending",
     "episodes": [],
     "spotify": "https://open.spotify.com/track/4yKMH87vthfpjr9YI1u45e",
-    "apple": "https://geo.music.apple.com/album/6816815403?i=6816815404&at=1001l384j&ct=website-nia-liston-the-merciless-maid-ed&app=music",
+    "apple": "https://geo.music.apple.com/album/6816815403?i=6816815404&at=1001l384j&ct=website-nia-liston-the-merciless-mai-ed1&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7fe96388a92df48009817ca6e9e6e34a111f7a51@2xl.jpeg",
-    "detailUrl": "https://aniplaylist.com/play/nia-liston-the-merciless-maiden-ending",
+    "detailUrl": "https://aniplaylist.com/play/nia-liston-the-merciless-maiden-ending-1",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -15829,6 +15828,7 @@
       "platforms",
       "preview_url",
       "song_key",
+      "song_number",
       "song_type",
       "song_type_short",
       "anime_titles",
@@ -19767,8 +19767,8 @@
     "anime": "Super Psychic Policeman Chojo",
     "song": "That's! Choujou",
     "artist": "M!LK",
-    "artistDisplay": "M!LK",
-    "artistDisplayCount": 1,
+    "artistDisplay": "M!LK & M!lk",
+    "artistDisplayCount": 2,
     "kind": "OP",
     "kindLabel": "Opening",
     "episodes": [],
@@ -19801,7 +19801,6 @@
       "display_artists",
       "label",
       "short_link",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -19822,7 +19821,10 @@
       "4jhJ8cnJ9vYKyCh289nuwQ",
       "1356706755",
       "14307405",
-      "UChbU0n7P86fWdZtlzCNCeGg"
+      "UChbU0n7P86fWdZtlzCNCeGg",
+      "26413",
+      "M!lk",
+      "330049701"
     ],
     "animethemesVideo": null,
     "firstSeen": "2026-10-25T17:54:40.000Z"
@@ -23779,8 +23781,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -23850,8 +23850,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -23915,8 +23913,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -23984,8 +23980,6 @@
       "display_artists",
       "label",
       "short_link",
-      "status",
-      "tags",
       "other_link_ids",
       "unreleased",
       "objectID"
@@ -24443,9 +24437,9 @@
     "kindLabel": "OST",
     "episodes": [],
     "spotify": "https://open.spotify.com/album/6vrseofyWLML3AtzsMIAZe",
-    "apple": "https://music.apple.com/nz/album/6845858181?at=1001l384j&ct=website-super-psychic-policeman-choj-ost&app=music",
+    "apple": "https://geo.music.apple.com/album/6845858181?at=1001l384j&ct=website-super-psychic-policeman-choj-ost&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/886bb72c1b43b870f2785bca293b1f95b65e77f5@2xl.jpeg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-original-soundtrack",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -24471,8 +24465,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
-      "web",
+      "other_link_ids",
       "unreleased",
       "objectID"
     ],
@@ -24491,7 +24486,9 @@
       "Keiji Inai",
       "井内啓二",
       "1vTocDHu5XNwdgDU1WtS34",
-      "576321604"
+      "576321604",
+      "12775599",
+      "UCpf8XSePVcOoB8qoRRp-4UA"
     ],
     "firstSeen": "2026-12-29T12:21:46.000Z"
   },
@@ -24500,15 +24497,15 @@
     "anime": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
     "song": "Original Soundtrack",
     "artist": "Moe Hyuuga",
-    "artistDisplay": "Moe Hyuuga & Natsuki Hamada",
-    "artistDisplayCount": 2,
+    "artistDisplay": "Moe Hyuuga, Natsuki Hamada & Moe Hyuga,/Natsuki Hamada",
+    "artistDisplayCount": 3,
     "kind": "OST",
     "kindLabel": "OST",
     "episodes": [],
     "spotify": "https://open.spotify.com/album/2FfsncIXqYJBgtgGqfEZHX",
-    "apple": "https://music.apple.com/nz/album/6841303286?at=1001l384j&ct=website-even-though-im-a-super-timid-ost&app=music",
+    "apple": "https://geo.music.apple.com/album/6841303286?at=1001l384j&ct=website-even-though-im-a-super-timid-ost&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a7b2c3dea080fbe2dd104c76870479a4debe7799@2xl.jpeg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-original-soundtrack",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -24534,8 +24531,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
-      "web",
+      "other_link_ids",
       "unreleased",
       "objectID"
     ],
@@ -24557,10 +24555,15 @@
       "Moe Hyuga",
       "04QvpXYgIK8cK18pYatnpU",
       "1263805285",
+      "UCjR0LloMUJggoFvFvllxadA",
       "16798",
       "Natsuki Hamada",
       "濱田菜月",
-      "3ZvSlRFeD4vvfOHe0164MS"
+      "3ZvSlRFeD4vvfOHe0164MS",
+      "UCgZz-OA6kLadkZcfGzR1XmQ",
+      "26412",
+      "Moe Hyuga,/Natsuki Hamada",
+      "432314622"
     ],
     "firstSeen": "2026-12-29T12:21:46.000Z"
   },
@@ -24641,9 +24644,9 @@
     "kindLabel": "OST",
     "episodes": [],
     "spotify": "https://open.spotify.com/album/2ZoEspAeaql9YHrYKsSPm5",
-    "apple": "https://music.apple.com/nz/album/6841320177?at=1001l384j&ct=website-im-looking-for-a-zombie-ost&app=music",
+    "apple": "https://geo.music.apple.com/album/6841320177?at=1001l384j&ct=website-im-looking-for-a-zombie-ost&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/f3ed2565f4a485cc8c1d5ee742374900079545e8@2xl.jpeg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/im-looking-for-a-zombie-original-soundtrack",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -24669,8 +24672,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
-      "web",
+      "other_link_ids",
       "unreleased",
       "objectID"
     ],
@@ -24689,7 +24693,9 @@
       "Kenta Higashiohji",
       "東大路憲太",
       "0Ah8cRG8q40ykSGAfxGU3d",
-      "1133464992"
+      "1133464992",
+      "10656671",
+      "UCeryybIzZKFgP1-LruhE-KA"
     ],
     "firstSeen": "2026-12-29T20:25:56.000Z"
   },
@@ -24706,9 +24712,9 @@
       "12"
     ],
     "spotify": "https://open.spotify.com/track/0d1dLujYqtDwAbnqQLwOPE",
-    "apple": "https://music.apple.com/nz/album/6845858181?i=6845858446&at=1001l384j&ct=website-super-psychic-policeman-in-ep-12&app=music",
+    "apple": "https://geo.music.apple.com/album/6845858181?i=6845858446&at=1001l384j&ct=website-super-psychic-policeman-in-ep-12&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-insert-song-ep-12-makecha-dame",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -24735,8 +24741,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
-      "web",
+      "other_link_ids",
       "unreleased",
       "objectID"
     ],
@@ -24755,7 +24762,8 @@
       "佐藤厚仁",
       "3mcb3G5OvLI8RLB1FkMfdK",
       "42Dt8hA98rMy67CU6niuPj",
-      "6842272940"
+      "6842272940",
+      "56074652"
     ],
     "firstSeen": "2026-12-29T20:25:56.000Z"
   },
@@ -24772,9 +24780,9 @@
       "10"
     ],
     "spotify": "https://open.spotify.com/track/3GFhjfUmOgVkJOuYpzAGrh",
-    "apple": "https://music.apple.com/nz/album/6845858181?i=6845858444&at=1001l384j&ct=website-super-psychic-policeman-ed-ep-10&app=music",
+    "apple": "https://geo.music.apple.com/album/6845858181?i=6845858444&at=1001l384j&ct=website-super-psychic-policeman-ed-ep-10&app=music",
     "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
-    "detailUrl": "",
+    "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-ending-ep-10",
     "season": "Fall 2026",
     "rawKeys": [
       "id",
@@ -24801,8 +24809,9 @@
       "display_artists",
       "label",
       "short_link",
+      "status",
       "tags",
-      "web",
+      "other_link_ids",
       "unreleased",
       "objectID"
     ],
@@ -24820,7 +24829,8 @@
       "佐藤厚仁",
       "3mcb3G5OvLI8RLB1FkMfdK",
       "42Dt8hA98rMy67CU6niuPj",
-      "6842272940"
+      "6842272940",
+      "56074652"
     ],
     "animethemesVideo": null,
     "firstSeen": "2026-12-29T20:25:56.000Z"

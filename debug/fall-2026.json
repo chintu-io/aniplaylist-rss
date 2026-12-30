@@ -3,124 +3,39 @@
   "url": "https://aniplaylist.com/?seasons=Fall%202026",
   "pageLoaded": true,
   "scrapeValidated": true,
-  "resultCount": 279,
+  "resultCount": 281,
   "animeThemesChecked": 166,
   "animeThemesMatched": 0,
   "animeThemesSeasonLinks": 75,
   "jsonResponses": 38,
   "algoliaResponses": 18,
   "hitArrays": 36,
-  "rawHits": 279,
-  "uniqueHits": 279,
-  "normalized": 279,
+  "rawHits": 281,
+  "uniqueHits": 281,
+  "normalized": 281,
   "withSpotify": 251,
   "withApple": 253,
-  "withDetailUrl": 249,
+  "withDetailUrl": 254,
   "resolvedSpotify": 251,
-  "recordThumbnails": 279,
+  "recordThumbnails": 281,
   "detailImagesResolved": 0,
   "unavailableDetailPages": 0,
   "mismatchedDetailPages": 0,
   "sample": [
     {
-      "id": "28579",
-      "anime": "Grotesqqque",
-      "song": "TERASE",
-      "artist": "GROTESQQQUE",
-      "artistDisplay": "GROTESQQQUE & Mika Ichinose",
-      "artistDisplayCount": 2,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [
-        "1 Netflix ver."
-      ],
-      "spotify": "https://open.spotify.com/track/4yqTrAYKML3N48E4RZXfru",
-      "apple": "https://geo.music.apple.com/album/6817670434?i=6817670656&at=1001l384j&ct=website-grotesqqque-ed-ep-1-netflix-ver&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/d8cb01922ee600b5d05a77cbac27a6c583865624@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/grotesqqque-ending-ep-1-netflix-ver",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "TERASE"
-      ],
-      "animeCandidates": [
-        "Grotesqqque",
-        "GROTESQQQUE-グロテスク-",
-        "Æliens",
-        "Yoroshiku★Shoujo",
-        "Nocturn: En Cette Nuit Grotesque",
-        "GROTESQQQUE",
-        "GTQ123",
-        "ÆLIENS (エリィアンズ)",
-        "AELIENS",
-        "Yoroshiku★Shoujo (夜露死駆★少女)",
-        "4649Girl",
-        "Yoroshiku★Girl",
-        "Evening Dew Heads to Its Death★Girl",
-        "Nocturne: Kono Grotesque na Yoru ni (ノクターン～このグロテスクな夜に～)",
-        "NOCTURNE: NUIT GROTESQUE",
-        "NOCTURN: EN CETTE NUIT GROTESQUE"
-      ],
-      "artistCandidates": [
-        "24115",
-        "GROTESQQQUE",
-        "1In8PNOPWYnzc6PCjisqCn",
-        "6791445853",
-        "403964042",
-        "UCFQQnp5AUG5oPscUdhC5q1A",
-        "25540",
-        "Mika Ichinose",
-        "一ノ瀬みか",
-        "0MVOHHDO1LA2XtowO6pVMw",
-        "1508716229",
-        "406241072",
-        "UCrVWSI_RyqwqunM4NIjNjKA"
-      ]
-    },
-    {
-      "id": "28577",
-      "anime": "Blue Box Season 2",
+      "id": "28587",
+      "anime": "#I'm Looking For a Zombie",
       "song": "Original Soundtrack",
-      "artist": "Takashi Ohmama",
-      "artistDisplay": "Takashi Ohmama",
+      "artist": "Kenta Higashiohji",
+      "artistDisplay": "Kenta Higashiohji",
       "artistDisplayCount": 1,
       "kind": "OST",
       "kindLabel": "OST",
       "episodes": [],
-      "spotify": "https://open.spotify.com/album/2TR7rXm5LdpyqkUvFOcz7R",
-      "apple": "https://geo.music.apple.com/album/6850587598?at=1001l384j&ct=website-blue-box-season-2-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/7e5043a7dbf5fe3add5bebdb9db378f6efb91f41@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-original-soundtrack",
+      "spotify": "https://open.spotify.com/album/2ZoEspAeaql9YHrYKsSPm5",
+      "apple": "https://geo.music.apple.com/album/6841320177?at=1001l384j&ct=website-im-looking-for-a-zombie-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/f3ed2565f4a485cc8c1d5ee742374900079545e8@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/im-looking-for-a-zombie-original-soundtrack",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -154,40 +69,40 @@
       ],
       "titleCandidates": [
         "Original Soundtrack",
-        "アオのハコ season 2 オリジナル・サウンドトラック",
-        "Blue Box Season 2 Original Sound Track"
+        "TVアニメ「#ゾンビさがしてます」オリジナルサウンドト"
       ],
       "animeCandidates": [
-        "Blue Box Season 2",
-        "アオのハコ Season2",
-        "Ao no Hako Season 2"
+        "#I'm Looking For a Zombie",
+        "#Zombie Sagashitemasu",
+        "#ゾンビさがしてます",
+        "#I'm Looking for Zombie"
       ],
       "artistCandidates": [
-        "3085",
-        "Takashi Ohmama",
-        "大間々昂",
-        "6QnCjiIm1AvYTRQNRGYgOO",
-        "1495777901",
-        "79516522",
-        "UCx1RJPwnIFqpHQkM8fzw8Cw"
+        "7157",
+        "Kenta Higashiohji",
+        "東大路憲太",
+        "0Ah8cRG8q40ykSGAfxGU3d",
+        "1133464992",
+        "10656671",
+        "UCeryybIzZKFgP1-LruhE-KA"
       ]
     },
     {
-      "id": "28572",
-      "anime": "Welsh & Shedar",
-      "song": "I'm in you",
-      "artist": "Hironobu Kageyama",
-      "artistDisplay": "Hironobu Kageyama",
+      "id": "28586",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Makecha Dame",
+      "artist": "Atsuhito Sato",
+      "artistDisplay": "Atsuhito Sato",
       "artistDisplayCount": 1,
       "kind": "IN",
-      "kindLabel": "Insert (ep 7)",
+      "kindLabel": "Insert (ep 12)",
       "episodes": [
-        "7"
+        "12"
       ],
-      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
-      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you",
+      "spotify": "https://open.spotify.com/track/0d1dLujYqtDwAbnqQLwOPE",
+      "apple": "https://geo.music.apple.com/album/6845858181?i=6845858446&at=1001l384j&ct=website-super-psychic-policeman-in-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-insert-song-ep-12-makecha-dame",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -221,37 +136,104 @@
         "objectID"
       ],
       "titleCandidates": [
-        "I'm in you"
+        "Makecha Dame",
+        "負けちゃダメ"
       ],
       "animeCandidates": [
-        "Welsh & Shedar",
-        "Aoki Denshou Welsh & Shedar",
-        "蒼き伝承 ウェルシュ＆シェダー"
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
       ],
       "artistCandidates": [
-        "2",
-        "Hironobu Kageyama",
-        "影山ヒロノブ",
-        "6qTKdHuHW9MFnjfV3JYmz8",
-        "334391255",
-        "9780734",
-        "UCaSg7S3Cnjg1Hcw28yPQi0w"
+        "26368",
+        "Atsuhito Sato",
+        "佐藤厚仁",
+        "3mcb3G5OvLI8RLB1FkMfdK",
+        "42Dt8hA98rMy67CU6niuPj",
+        "6842272940",
+        "56074652"
       ]
     },
     {
-      "id": "28085",
-      "anime": "The Apothecary Diaries Season 3",
-      "song": "Kumo o Nuke Kazashimo e Watashi dake",
-      "artist": "Yorushika",
-      "artistDisplay": "Yorushika",
+      "id": "28585",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "READY!!",
+      "artist": "Atsuhito Sato",
+      "artistDisplay": "Atsuhito Sato",
       "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "10"
+      ],
+      "spotify": "https://open.spotify.com/track/3GFhjfUmOgVkJOuYpzAGrh",
+      "apple": "https://geo.music.apple.com/album/6845858181?i=6845858444&at=1001l384j&ct=website-super-psychic-policeman-ed-ep-10&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-ending-ep-10",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "READY!!"
+      ],
+      "animeCandidates": [
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
+      ],
+      "artistCandidates": [
+        "26368",
+        "Atsuhito Sato",
+        "佐藤厚仁",
+        "3mcb3G5OvLI8RLB1FkMfdK",
+        "42Dt8hA98rMy67CU6niuPj",
+        "6842272940",
+        "56074652"
+      ]
+    },
+    {
+      "id": "28582",
+      "anime": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "song": "Original Soundtrack",
+      "artist": "Moe Hyuuga",
+      "artistDisplay": "Moe Hyuuga, Natsuki Hamada & Moe Hyuga,/Natsuki Hamada",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx",
-      "apple": "https://geo.music.apple.com/album/6817316270?i=6817316271&at=1001l384j&ct=website-the-apothecary-diaries-season-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/the-apothecary-diaries-season-3-opening",
+      "spotify": "https://open.spotify.com/album/2FfsncIXqYJBgtgGqfEZHX",
+      "apple": "https://geo.music.apple.com/album/6841303286?at=1001l384j&ct=website-even-though-im-a-super-timid-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a7b2c3dea080fbe2dd104c76870479a4debe7799@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-original-soundtrack",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -277,46 +259,55 @@
         "display_artists",
         "label",
         "short_link",
+        "status",
+        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "Kumo o Nuke Kazashimo e Watashi dake",
-        "雲を抜け風下へ私だけ",
-        "Beyond the Clouds, Only Me Downwind"
+        "Original Soundtrack",
+        "TVアニメ「弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった」オリジナルサウンドトラック"
       ],
       "animeCandidates": [
-        "The Apothecary Diaries Season 3",
-        "Kusuriya no Hitorigoto 3rd Season",
-        "The Pharmacist's Monologue",
-        "Drugstore Soliloquy",
-        "薬屋のひとりごと 第3期"
+        "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+        "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+        "Even Though I'm a Super Timid Noble Girl",
+        "I Accepted the Bet From My Cunning Fiancé",
+        "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった"
       ],
       "artistCandidates": [
-        "3396",
-        "Yorushika",
-        "ヨルシカ",
-        "4UK2Lzi6fBfUi9rpDt6cik",
-        "1250709916",
-        "67898492",
-        "UCabLXblrQG4cO8F9qdd4Xsw"
+        "1004",
+        "Moe Hyuuga",
+        "日向萌",
+        "Moe Hyuga",
+        "04QvpXYgIK8cK18pYatnpU",
+        "1263805285",
+        "UCjR0LloMUJggoFvFvllxadA",
+        "16798",
+        "Natsuki Hamada",
+        "濱田菜月",
+        "3ZvSlRFeD4vvfOHe0164MS",
+        "UCgZz-OA6kLadkZcfGzR1XmQ",
+        "26412",
+        "Moe Hyuga,/Natsuki Hamada",
+        "432314622"
       ]
     },
     {
-      "id": "27821",
-      "anime": "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-      "song": "SPIN",
-      "artist": "Kroi",
-      "artistDisplay": "Kroi",
+      "id": "28583",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Original Soundtrack",
+      "artist": "Keiji Inai",
+      "artistDisplay": "Keiji Inai",
       "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
+      "kind": "OST",
+      "kindLabel": "OST",
       "episodes": [],
-      "spotify": "https://open.spotify.com/track/4ZXGrwziSkZg7vu9MojiYn",
-      "apple": "https://music.apple.com/nz/album/6810484114?i=6810484116&at=1001l384j&ct=website-steel-ball-run-jojos-bizarre-ad-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/62f935a021ce799e1890dd2bacab33a446e03999@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage-opening",
+      "spotify": "https://open.spotify.com/album/6vrseofyWLML3AtzsMIAZe",
+      "apple": "https://geo.music.apple.com/album/6845858181?at=1001l384j&ct=website-super-psychic-policeman-choj-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/886bb72c1b43b870f2785bca293b1f95b65e77f5@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-original-soundtrack",
       "season": "Fall 2026",
       "rawKeys": [
         "id",
@@ -342,37 +333,85 @@
         "display_artists",
         "label",
         "short_link",
-        "products",
+        "status",
+        "tags",
         "other_link_ids",
         "unreleased",
         "objectID"
       ],
       "titleCandidates": [
-        "SPIN"
+        "Original Soundtrack",
+        "TVアニメ「超巡！超条先輩」オリジナル・サウンドトラック",
+        "TV Anime \"Super Psychic Policeman Chojo\" Original Soundtrack"
       ],
       "animeCandidates": [
-        "Steel Ball Run: JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-        "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd - 3rd STAGE",
-        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd - 3rd STAGE",
-        "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
-        "SBR",
-        "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
-        "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE",
-        "สตีล บอล รัน: โจโจ้ ล่าข้ามศตวรรษ ด่านที่ 2-3"
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
       ],
       "artistCandidates": [
-        "14747",
-        "Kroi",
-        "4S8J8Nct8lHsbzAeNJXcJa",
-        "1439157589",
-        "52711252",
-        "UCssoAGLly9DaABecIZoht_g"
+        "1081",
+        "Keiji Inai",
+        "井内啓二",
+        "1vTocDHu5XNwdgDU1WtS34",
+        "576321604",
+        "12775599",
+        "UCpf8XSePVcOoB8qoRRp-4UA"
       ]
     }
   ],
   "errors": [],
   "thumbnailFieldSamples": [
+    {
+      "id": "28587",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/f3ed2565f4a485cc8c1d5ee742374900079545e8.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LHH--~U[~p,-;0xZItax~WVqt7R*",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/f3ed2565f4a485cc8c1d5ee742374900079545e8@2xl.jpeg"
+    },
+    {
+      "id": "28586",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LKLqnb~V9ZsC~qRjjZoe?vadoebc",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg"
+    },
+    {
+      "id": "28585",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LKLqnb~V9ZsC~qRjjZoe?vadoebc",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg"
+    },
+    {
+      "id": "28582",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/a7b2c3dea080fbe2dd104c76870479a4debe7799.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LFM5qkvM%M00}QD$T|,[osrqMynm",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/a7b2c3dea080fbe2dd104c76870479a4debe7799@2xl.jpeg"
+    },
+    {
+      "id": "28583",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/886bb72c1b43b870f2785bca293b1f95b65e77f5.jpeg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LKLqnb~V9ZsC~qRjjZoe?vadoebc",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/886bb72c1b43b870f2785bca293b1f95b65e77f5@2xl.jpeg"
+    },
     {
       "id": "28579",
       "thumbnailType": "string",
@@ -414,6 +453,26 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82@2xl.jpg"
     },
     {
+      "id": "us_3623",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52.webp",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LHIDLx0J9F=y0J-5x[wz1H}at2I:",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52@2xl.webp"
+    },
+    {
+      "id": "us_3624",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52.webp",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LHIDLx0J9F=y0J-5x[wz1H}at2I:",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52@2xl.webp"
+    },
+    {
       "id": "27821",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/62f935a021ce799e1890dd2bacab33a446e03999.jpeg",
@@ -422,86 +481,16 @@
       "blurImageType": "number",
       "blur_image": 0,
       "resolved": "https://cdn.aniplaylist.com/thumbnails/62f935a021ce799e1890dd2bacab33a446e03999@2xl.jpeg"
-    },
-    {
-      "id": "28074",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L89i}Or_0L]}R3s:%4Io18s7};Em",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
-    },
-    {
-      "id": "28561",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/1f118cc98f589fd9fa0126553a99b68d07d9f7dc.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LBMFbf9Yaxj@cbj?WBWBs;oMafay",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/1f118cc98f589fd9fa0126553a99b68d07d9f7dc@2xl.jpeg"
-    },
-    {
-      "id": "27900",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b.jpeg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L79$IS3CO@}a1c,DniJ73A{},tKO",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b@2xl.jpeg"
-    },
-    {
-      "id": "28357",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L7BM=4-;004:01IU_2?a~qjbIBR+",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
-    },
-    {
-      "id": "27870",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LoM7[Yo~%fMy?wNGM{oJxuWBV@of",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg"
-    },
-    {
-      "id": "28358",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "L7BM=4-;004:01IU_2?a~qjbIBR+",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/fd7fd71231feeb62beeb7469e6f9c3c70481982c@2xl.jpg"
-    },
-    {
-      "id": "28084",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LoM7[Yo~%fMy?wNGM{oJxuWBV@of",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/4986198d09ffd9e1b8718e7273c89f0fbfce8873@2xl.jpg"
     }
   ],
-  "expectedHits": 279,
+  "expectedHits": 281,
   "expectedPages": 18,
   "receivedPages": 18,
   "hitMeta": [
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -509,7 +498,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -517,7 +506,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 1,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -525,7 +514,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -533,7 +522,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 2,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -541,7 +530,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -549,7 +538,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 3,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -557,7 +546,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -565,7 +554,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 4,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -573,7 +562,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -581,7 +570,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 5,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -589,7 +578,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -597,7 +586,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 6,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -605,7 +594,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -613,7 +602,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 7,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -621,7 +610,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -629,7 +618,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 8,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -637,7 +626,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -645,7 +634,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 9,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -653,7 +642,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -661,7 +650,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 10,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -669,7 +658,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -677,7 +666,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 11,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -685,7 +674,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -693,7 +682,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 12,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -701,7 +690,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -709,7 +698,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 13,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -717,7 +706,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -725,7 +714,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 14,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -733,7 +722,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -741,7 +730,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 15,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -749,7 +738,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -757,7 +746,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 16,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
       "count": 16
@@ -765,7 +754,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -773,21 +762,359 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 17,
-      "nbHits": 279,
+      "nbHits": 281,
       "hitsPerPage": 16,
       "nbPages": 18,
-      "count": 7
+      "count": 9
     },
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29009,
+      "nbHits": 29011,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
     }
   ],
   "normalizedSamples": [
+    {
+      "id": "28587",
+      "anime": "#I'm Looking For a Zombie",
+      "song": "Original Soundtrack",
+      "artist": "Kenta Higashiohji",
+      "artistDisplay": "Kenta Higashiohji",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2ZoEspAeaql9YHrYKsSPm5",
+      "apple": "https://geo.music.apple.com/album/6841320177?at=1001l384j&ct=website-im-looking-for-a-zombie-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/f3ed2565f4a485cc8c1d5ee742374900079545e8@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/im-looking-for-a-zombie-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "TVアニメ「#ゾンビさがしてます」オリジナルサウンドト"
+      ],
+      "animeCandidates": [
+        "#I'm Looking For a Zombie",
+        "#Zombie Sagashitemasu",
+        "#ゾンビさがしてます",
+        "#I'm Looking for Zombie"
+      ],
+      "artistCandidates": [
+        "7157",
+        "Kenta Higashiohji",
+        "東大路憲太",
+        "0Ah8cRG8q40ykSGAfxGU3d",
+        "1133464992",
+        "10656671",
+        "UCeryybIzZKFgP1-LruhE-KA"
+      ]
+    },
+    {
+      "id": "28586",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Makecha Dame",
+      "artist": "Atsuhito Sato",
+      "artistDisplay": "Atsuhito Sato",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 12)",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/0d1dLujYqtDwAbnqQLwOPE",
+      "apple": "https://geo.music.apple.com/album/6845858181?i=6845858446&at=1001l384j&ct=website-super-psychic-policeman-in-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-insert-song-ep-12-makecha-dame",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Makecha Dame",
+        "負けちゃダメ"
+      ],
+      "animeCandidates": [
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
+      ],
+      "artistCandidates": [
+        "26368",
+        "Atsuhito Sato",
+        "佐藤厚仁",
+        "3mcb3G5OvLI8RLB1FkMfdK",
+        "42Dt8hA98rMy67CU6niuPj",
+        "6842272940",
+        "56074652"
+      ]
+    },
+    {
+      "id": "28585",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "READY!!",
+      "artist": "Atsuhito Sato",
+      "artistDisplay": "Atsuhito Sato",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "10"
+      ],
+      "spotify": "https://open.spotify.com/track/3GFhjfUmOgVkJOuYpzAGrh",
+      "apple": "https://geo.music.apple.com/album/6845858181?i=6845858444&at=1001l384j&ct=website-super-psychic-policeman-ed-ep-10&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-ending-ep-10",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "READY!!"
+      ],
+      "animeCandidates": [
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
+      ],
+      "artistCandidates": [
+        "26368",
+        "Atsuhito Sato",
+        "佐藤厚仁",
+        "3mcb3G5OvLI8RLB1FkMfdK",
+        "42Dt8hA98rMy67CU6niuPj",
+        "6842272940",
+        "56074652"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28582",
+      "anime": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "song": "Original Soundtrack",
+      "artist": "Moe Hyuuga",
+      "artistDisplay": "Moe Hyuuga, Natsuki Hamada & Moe Hyuga,/Natsuki Hamada",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2FfsncIXqYJBgtgGqfEZHX",
+      "apple": "https://geo.music.apple.com/album/6841303286?at=1001l384j&ct=website-even-though-im-a-super-timid-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a7b2c3dea080fbe2dd104c76870479a4debe7799@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "TVアニメ「弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった」オリジナルサウンドトラック"
+      ],
+      "animeCandidates": [
+        "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+        "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+        "Even Though I'm a Super Timid Noble Girl",
+        "I Accepted the Bet From My Cunning Fiancé",
+        "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった"
+      ],
+      "artistCandidates": [
+        "1004",
+        "Moe Hyuuga",
+        "日向萌",
+        "Moe Hyuga",
+        "04QvpXYgIK8cK18pYatnpU",
+        "1263805285",
+        "UCjR0LloMUJggoFvFvllxadA",
+        "16798",
+        "Natsuki Hamada",
+        "濱田菜月",
+        "3ZvSlRFeD4vvfOHe0164MS",
+        "UCgZz-OA6kLadkZcfGzR1XmQ",
+        "26412",
+        "Moe Hyuga,/Natsuki Hamada",
+        "432314622"
+      ]
+    },
+    {
+      "id": "28583",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Original Soundtrack",
+      "artist": "Keiji Inai",
+      "artistDisplay": "Keiji Inai",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/6vrseofyWLML3AtzsMIAZe",
+      "apple": "https://geo.music.apple.com/album/6845858181?at=1001l384j&ct=website-super-psychic-policeman-choj-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/886bb72c1b43b870f2785bca293b1f95b65e77f5@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "TVアニメ「超巡！超条先輩」オリジナル・サウンドトラック",
+        "TV Anime \"Super Psychic Policeman Chojo\" Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
+      ],
+      "artistCandidates": [
+        "1081",
+        "Keiji Inai",
+        "井内啓二",
+        "1vTocDHu5XNwdgDU1WtS34",
+        "576321604",
+        "12775599",
+        "UCpf8XSePVcOoB8qoRRp-4UA"
+      ]
+    },
     {
       "id": "28579",
       "anime": "Grotesqqque",
@@ -1070,6 +1397,121 @@
         "UCabLXblrQG4cO8F9qdd4Xsw"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "us_3623",
+      "anime": "Nia Liston: The Merciless Maiden",
+      "song": "White Dawn",
+      "artist": "Shirakami Fubuki",
+      "artistDisplay": "Shirakami Fubuki",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52@2xl.webp",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "White Dawn"
+      ],
+      "animeCandidates": [
+        "Nia Liston: The Merciless Maiden",
+        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+        "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
+      ],
+      "artistCandidates": [
+        "12486",
+        "Shirakami Fubuki",
+        "白上フブキ",
+        "2GR0oaCTOgws9PfuheMw0k",
+        "1478692485",
+        "194340007",
+        "UCYOX2W_9yOSgG_KTJLwCepQ",
+        "119363432"
+      ]
+    },
+    {
+      "id": "us_3624",
+      "anime": "Nia Liston: The Merciless Maiden",
+      "song": "Crazy Love",
+      "artist": "YAYOI",
+      "artistDisplay": "YAYOI",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/633a1a213dda0b55d6e3bda2518ac52e88700a52@2xl.webp",
+      "detailUrl": "",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_number",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Crazy Love"
+      ],
+      "animeCandidates": [
+        "Nia Liston: The Merciless Maiden",
+        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+        "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
+      ],
+      "artistCandidates": [
+        "26414",
+        "YAYOI",
+        "ヤヨイ"
+      ]
     },
     {
       "id": "27821",
@@ -1202,80 +1644,6 @@
         "1466037690",
         "147335922",
         "UCe0GU9CHeC3hbvgYmzXc7OA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28561",
-      "anime": "Suikoden: The Anime",
-      "song": "Mangan Zenseki hao Nyannyan",
-      "artist": "Koji Nakamura",
-      "artistDisplay": "Koji Nakamura & Nanami (CV: Ayumi Hinohara)",
-      "artistDisplayCount": 2,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [
-        "12"
-      ],
-      "spotify": "https://open.spotify.com/track/74xl9KaTj7lWgDU7B2gNQl",
-      "apple": "https://geo.music.apple.com/album/6846917136?i=6846917137&at=1001l384j&ct=website-suikoden-the-anime-op-ep-12&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1f118cc98f589fd9fa0126553a99b68d07d9f7dc@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/suikoden-the-anime-opening-ep-12",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Mangan Zenseki hao Nyannyan",
-        "まんがんぜんせきhao娘々"
-      ],
-      "animeCandidates": [
-        "Suikoden: The Anime",
-        "幻想水滸伝",
-        "Gensou Suikoden"
-      ],
-      "artistCandidates": [
-        "8177",
-        "Koji Nakamura",
-        "中村弘二",
-        "1gXCdzLEaK18Qis2j0eQ0N",
-        "844208422",
-        "6433554",
-        "UCxvJrj2FqcUv8nN683SUkYg",
-        "26313",
-        "Nanami (CV: Ayumi Hinohara)",
-        "ナナミ (CV. 日原あゆみ)",
-        "Nanami (CV. Ayumi Hinohara)",
-        "38SSXRJMNQC3QLVrKcBm5I",
-        "433344702"
       ],
       "animethemesVideo": null
     },
@@ -1783,71 +2151,6 @@
         "UCNrMzBJs0ZNlRApq80pqrbA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28544",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Original Soundtrack",
-      "artist": "Tomoki Kikuya",
-      "artistDisplay": "Tomoki Kikuya",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/3gAAQZwPQtSV3tHuwp1vnL",
-      "apple": "https://geo.music.apple.com/album/6848022226?at=1001l384j&ct=website-even-the-student-council-has-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/272499eeaf18c7a907bf87fa5b1c972dc4132aae@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "TVアニメ「生徒会にも穴はある！」オリジナルサウンドトラック"
-      ],
-      "animeCandidates": [
-        "Even the Student Council Has Its Holes!",
-        "Seitokai ni mo Ana wa Aru!",
-        "生徒会にも穴はある！",
-        "There Is Also a Hole in the Student Organization!"
-      ],
-      "artistCandidates": [
-        "4476",
-        "Tomoki Kikuya",
-        "菊谷知樹",
-        "7uvQhdA2z9b5Azlk46U4I0",
-        "266649199",
-        "7166596",
-        "UCj2Jo7mHXjld4_CQGWbYAqw"
-      ]
     },
     {
       "id": "28045",
@@ -2436,328 +2739,6 @@
         "1097659633",
         "10665133",
         "UChmAdYjOdnnrSA2kBMKdoYw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "27950",
-      "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-      "song": "Mada Uso ni Naranai",
-      "artist": "Reini",
-      "artistDisplay": "Reini",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
-      "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/54b260fc0380de62dd13287fe93e292832fe21fa@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Mada Uso ni Naranai",
-        "まだ嘘にならない"
-      ],
-      "animeCandidates": [
-        "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-        "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-        "どうも、好きな人に惚れ薬を依頼された魔女です。",
-        "I'm a Witch Who's Crush Requested a Love Potion",
-        "Horemajo",
-        "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!"
-      ],
-      "artistCandidates": [
-        "24219",
-        "Reini",
-        "レイニ",
-        "1KExYvDuSlZMhkM6mLzjM6",
-        "1752611254",
-        "271898872",
-        "UC2PTQOPrZautcQGly-U6Uqw"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28545",
-      "anime": "FX Fighter Kurumi-chan",
-      "song": "Original Soundtrack",
-      "artist": "Takuro Iga",
-      "artistDisplay": "Takuro Iga",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/37YDWJVQQgHdrowN6KmLlI",
-      "apple": "https://geo.music.apple.com/album/6838614146?at=1001l384j&ct=website-fx-fighter-kurumi-chan-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/269d3fc77938b68413029bdee4fbff73b0173b92@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "TVアニメ「FX戦士くるみちゃん」オリジナルサウンドトラック"
-      ],
-      "animeCandidates": [
-        "FX Fighter Kurumi-chan",
-        "FX Senshi Kurumi-chan",
-        "FX戦士くるみちゃん"
-      ],
-      "artistCandidates": [
-        "2217",
-        "Takuro Iga",
-        "伊賀拓郎",
-        "2zAkhP8zXyacAYfcd1qSkb",
-        "1510185273",
-        "13418613",
-        "UCttuvpLXfWxJXprnlQgEqiA"
-      ]
-    },
-    {
-      "id": "28076",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Kanpeki no Peki",
-      "artist": "VK Blanka",
-      "artistDisplay": "VK Blanka",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0rEmGrzWPhMd41cLn89sza",
-      "apple": "https://geo.music.apple.com/album/6817167001?i=6817167002&at=1001l384j&ct=website-dragon-ball-super-beerus-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ijT6Q0TmyJ0GtQYHJZec5H8Y6GgFj5o1SPxUIk5b@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kanpeki no Peki",
-        "完璧のペキ",
-        "Kan Peki No Peki"
-      ],
-      "animeCandidates": [
-        "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス"
-      ],
-      "artistCandidates": [
-        "498",
-        "VK Blanka",
-        "Vickeblanka",
-        "0PYPjvZaOa7bsCq26JOX8d",
-        "894895986",
-        "50322192",
-        "UCg2rvXE9x3zg01ZxyIt9DpA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28271",
-      "anime": "A Wild Last Boss Appeared! Season 2",
-      "song": "Yurete Skirt",
-      "artist": "Chakura",
-      "artistDisplay": "Chakura",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
-      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/60219ecdffcc07ed67b55a7397d1d7038c0a95c4@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Yurete Skirt",
-        "揺れてスカート"
-      ],
-      "animeCandidates": [
-        "A Wild Last Boss Appeared! Season 2",
-        "野生のラスボスが現れた！ 第2期",
-        "Yasei no Last Boss ga Arawareta! 2nd Season",
-        "อุบัติการณ์ลาสบอสสุดแกร่ง ซีซัน 2"
-      ],
-      "artistCandidates": [
-        "24213",
-        "Chakura",
-        "ちゃくら",
-        "4y8KqtQgzRVDnQ072O7Vqr",
-        "1659156116",
-        "193022797",
-        "UCOK1WCN-6ucanL1nO0ZmimA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "artist": "East of Eden",
-      "artistDisplay": "East of Eden",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
-      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ghost Sequence"
-      ],
-      "animeCandidates": [
-        "A Certain Dark Side's Item",
-        "Toaru Anbu no Item",
-        "Toaru Anbu no Shoujo Kyousei",
-        "とある暗部の少女共棲",
-        "A Certain Dark Item"
-      ],
-      "artistCandidates": [
-        "23856",
-        "East of Eden",
-        "East Of Eden",
-        "3lvaevDiFzsr9cUrMV8HYn",
-        "1696602595",
-        "107676",
-        "UCrGFuEGlsGSGtVmqlYlyDQg"
       ],
       "animethemesVideo": null
     }
@@ -3277,6 +3258,41 @@
   ],
   "detailUrlSamples": [
     {
+      "id": "28587",
+      "anime": "#I'm Looking For a Zombie",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/im-looking-for-a-zombie-original-soundtrack"
+    },
+    {
+      "id": "28586",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Makecha Dame",
+      "kind": "IN",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-insert-song-ep-12-makecha-dame"
+    },
+    {
+      "id": "28585",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "READY!!",
+      "kind": "ED",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-ending-ep-10"
+    },
+    {
+      "id": "28582",
+      "anime": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-original-soundtrack"
+    },
+    {
+      "id": "28583",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-original-soundtrack"
+    },
+    {
       "id": "28579",
       "anime": "Grotesqqque",
       "song": "TERASE",
@@ -3317,13 +3333,6 @@
       "song": "Onogami",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening"
-    },
-    {
-      "id": "28561",
-      "anime": "Suikoden: The Anime",
-      "song": "Mangan Zenseki hao Nyannyan",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/suikoden-the-anime-opening-ep-12"
     },
     {
       "id": "27900",
@@ -3380,13 +3389,6 @@
       "song": "Anata no Hana no Iro",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-opening"
-    },
-    {
-      "id": "28544",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-original-soundtrack"
     },
     {
       "id": "28045",
@@ -3452,42 +3454,359 @@
       "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-opening"
     },
     {
+      "id": "28544",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-original-soundtrack"
+    },
+    {
       "id": "27950",
       "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
       "song": "Mada Uso ni Naranai",
       "kind": "ED",
       "detailUrl": "https://aniplaylist.com/play/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ending"
-    },
-    {
-      "id": "28545",
-      "anime": "FX Fighter Kurumi-chan",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-original-soundtrack"
-    },
-    {
-      "id": "28076",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Kanpeki no Peki",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-ending"
-    },
-    {
-      "id": "28271",
-      "anime": "A Wild Last Boss Appeared! Season 2",
-      "song": "Yurete Skirt",
-      "kind": "ED",
-      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending"
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "kind": "OP",
-      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening"
     }
   ],
   "usableSamples": [
+    {
+      "id": "28587",
+      "anime": "#I'm Looking For a Zombie",
+      "song": "Original Soundtrack",
+      "artist": "Kenta Higashiohji",
+      "artistDisplay": "Kenta Higashiohji",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2ZoEspAeaql9YHrYKsSPm5",
+      "apple": "https://geo.music.apple.com/album/6841320177?at=1001l384j&ct=website-im-looking-for-a-zombie-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/f3ed2565f4a485cc8c1d5ee742374900079545e8@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/im-looking-for-a-zombie-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "TVアニメ「#ゾンビさがしてます」オリジナルサウンドト"
+      ],
+      "animeCandidates": [
+        "#I'm Looking For a Zombie",
+        "#Zombie Sagashitemasu",
+        "#ゾンビさがしてます",
+        "#I'm Looking for Zombie"
+      ],
+      "artistCandidates": [
+        "7157",
+        "Kenta Higashiohji",
+        "東大路憲太",
+        "0Ah8cRG8q40ykSGAfxGU3d",
+        "1133464992",
+        "10656671",
+        "UCeryybIzZKFgP1-LruhE-KA"
+      ]
+    },
+    {
+      "id": "28586",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Makecha Dame",
+      "artist": "Atsuhito Sato",
+      "artistDisplay": "Atsuhito Sato",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 12)",
+      "episodes": [
+        "12"
+      ],
+      "spotify": "https://open.spotify.com/track/0d1dLujYqtDwAbnqQLwOPE",
+      "apple": "https://geo.music.apple.com/album/6845858181?i=6845858446&at=1001l384j&ct=website-super-psychic-policeman-in-ep-12&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-insert-song-ep-12-makecha-dame",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Makecha Dame",
+        "負けちゃダメ"
+      ],
+      "animeCandidates": [
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
+      ],
+      "artistCandidates": [
+        "26368",
+        "Atsuhito Sato",
+        "佐藤厚仁",
+        "3mcb3G5OvLI8RLB1FkMfdK",
+        "42Dt8hA98rMy67CU6niuPj",
+        "6842272940",
+        "56074652"
+      ]
+    },
+    {
+      "id": "28585",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "READY!!",
+      "artist": "Atsuhito Sato",
+      "artistDisplay": "Atsuhito Sato",
+      "artistDisplayCount": 1,
+      "kind": "ED",
+      "kindLabel": "Ending",
+      "episodes": [
+        "10"
+      ],
+      "spotify": "https://open.spotify.com/track/3GFhjfUmOgVkJOuYpzAGrh",
+      "apple": "https://geo.music.apple.com/album/6845858181?i=6845858444&at=1001l384j&ct=website-super-psychic-policeman-ed-ep-10&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/692b4d3cc49df638a87a3f3f8704286d2dada375@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-ending-ep-10",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "READY!!"
+      ],
+      "animeCandidates": [
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
+      ],
+      "artistCandidates": [
+        "26368",
+        "Atsuhito Sato",
+        "佐藤厚仁",
+        "3mcb3G5OvLI8RLB1FkMfdK",
+        "42Dt8hA98rMy67CU6niuPj",
+        "6842272940",
+        "56074652"
+      ],
+      "animethemesVideo": null
+    },
+    {
+      "id": "28582",
+      "anime": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "song": "Original Soundtrack",
+      "artist": "Moe Hyuuga",
+      "artistDisplay": "Moe Hyuuga, Natsuki Hamada & Moe Hyuga,/Natsuki Hamada",
+      "artistDisplayCount": 3,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/2FfsncIXqYJBgtgGqfEZHX",
+      "apple": "https://geo.music.apple.com/album/6841303286?at=1001l384j&ct=website-even-though-im-a-super-timid-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/a7b2c3dea080fbe2dd104c76870479a4debe7799@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "TVアニメ「弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった」オリジナルサウンドトラック"
+      ],
+      "animeCandidates": [
+        "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+        "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+        "Even Though I'm a Super Timid Noble Girl",
+        "I Accepted the Bet From My Cunning Fiancé",
+        "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった"
+      ],
+      "artistCandidates": [
+        "1004",
+        "Moe Hyuuga",
+        "日向萌",
+        "Moe Hyuga",
+        "04QvpXYgIK8cK18pYatnpU",
+        "1263805285",
+        "UCjR0LloMUJggoFvFvllxadA",
+        "16798",
+        "Natsuki Hamada",
+        "濱田菜月",
+        "3ZvSlRFeD4vvfOHe0164MS",
+        "UCgZz-OA6kLadkZcfGzR1XmQ",
+        "26412",
+        "Moe Hyuga,/Natsuki Hamada",
+        "432314622"
+      ]
+    },
+    {
+      "id": "28583",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Original Soundtrack",
+      "artist": "Keiji Inai",
+      "artistDisplay": "Keiji Inai",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/6vrseofyWLML3AtzsMIAZe",
+      "apple": "https://geo.music.apple.com/album/6845858181?at=1001l384j&ct=website-super-psychic-policeman-choj-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/886bb72c1b43b870f2785bca293b1f95b65e77f5@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/super-psychic-policeman-chojo-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "TVアニメ「超巡！超条先輩」オリジナル・サウンドトラック",
+        "TV Anime \"Super Psychic Policeman Chojo\" Original Soundtrack"
+      ],
+      "animeCandidates": [
+        "Super Psychic Policeman Chojo",
+        "Choujun! Choujou-senpai",
+        "超巡!超条先輩"
+      ],
+      "artistCandidates": [
+        "1081",
+        "Keiji Inai",
+        "井内啓二",
+        "1vTocDHu5XNwdgDU1WtS34",
+        "576321604",
+        "12775599",
+        "UCpf8XSePVcOoB8qoRRp-4UA"
+      ]
+    },
     {
       "id": "28579",
       "anime": "Grotesqqque",
@@ -3902,80 +4221,6 @@
         "1466037690",
         "147335922",
         "UCe0GU9CHeC3hbvgYmzXc7OA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28561",
-      "anime": "Suikoden: The Anime",
-      "song": "Mangan Zenseki hao Nyannyan",
-      "artist": "Koji Nakamura",
-      "artistDisplay": "Koji Nakamura & Nanami (CV: Ayumi Hinohara)",
-      "artistDisplayCount": 2,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [
-        "12"
-      ],
-      "spotify": "https://open.spotify.com/track/74xl9KaTj7lWgDU7B2gNQl",
-      "apple": "https://geo.music.apple.com/album/6846917136?i=6846917137&at=1001l384j&ct=website-suikoden-the-anime-op-ep-12&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1f118cc98f589fd9fa0126553a99b68d07d9f7dc@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/suikoden-the-anime-opening-ep-12",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Mangan Zenseki hao Nyannyan",
-        "まんがんぜんせきhao娘々"
-      ],
-      "animeCandidates": [
-        "Suikoden: The Anime",
-        "幻想水滸伝",
-        "Gensou Suikoden"
-      ],
-      "artistCandidates": [
-        "8177",
-        "Koji Nakamura",
-        "中村弘二",
-        "1gXCdzLEaK18Qis2j0eQ0N",
-        "844208422",
-        "6433554",
-        "UCxvJrj2FqcUv8nN683SUkYg",
-        "26313",
-        "Nanami (CV: Ayumi Hinohara)",
-        "ナナミ (CV. 日原あゆみ)",
-        "Nanami (CV. Ayumi Hinohara)",
-        "38SSXRJMNQC3QLVrKcBm5I",
-        "433344702"
       ],
       "animethemesVideo": null
     },
@@ -4483,71 +4728,6 @@
         "UCNrMzBJs0ZNlRApq80pqrbA"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28544",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Original Soundtrack",
-      "artist": "Tomoki Kikuya",
-      "artistDisplay": "Tomoki Kikuya",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/3gAAQZwPQtSV3tHuwp1vnL",
-      "apple": "https://geo.music.apple.com/album/6848022226?at=1001l384j&ct=website-even-the-student-council-has-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/272499eeaf18c7a907bf87fa5b1c972dc4132aae@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "TVアニメ「生徒会にも穴はある！」オリジナルサウンドトラック"
-      ],
-      "animeCandidates": [
-        "Even the Student Council Has Its Holes!",
-        "Seitokai ni mo Ana wa Aru!",
-        "生徒会にも穴はある！",
-        "There Is Also a Hole in the Student Organization!"
-      ],
-      "artistCandidates": [
-        "4476",
-        "Tomoki Kikuya",
-        "菊谷知樹",
-        "7uvQhdA2z9b5Azlk46U4I0",
-        "266649199",
-        "7166596",
-        "UCj2Jo7mHXjld4_CQGWbYAqw"
-      ]
     },
     {
       "id": "28045",
@@ -5140,6 +5320,69 @@
       "animethemesVideo": null
     },
     {
+      "id": "28544",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Original Soundtrack",
+      "artist": "Tomoki Kikuya",
+      "artistDisplay": "Tomoki Kikuya",
+      "artistDisplayCount": 1,
+      "kind": "OST",
+      "kindLabel": "OST",
+      "episodes": [],
+      "spotify": "https://open.spotify.com/album/3gAAQZwPQtSV3tHuwp1vnL",
+      "apple": "https://geo.music.apple.com/album/6848022226?at=1001l384j&ct=website-even-the-student-council-has-ost&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/272499eeaf18c7a907bf87fa5b1c972dc4132aae@2xl.jpeg",
+      "detailUrl": "https://aniplaylist.com/play/even-the-student-council-has-its-holes-original-soundtrack",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "Original Soundtrack",
+        "TVアニメ「生徒会にも穴はある！」オリジナルサウンドトラック"
+      ],
+      "animeCandidates": [
+        "Even the Student Council Has Its Holes!",
+        "Seitokai ni mo Ana wa Aru!",
+        "生徒会にも穴はある！",
+        "There Is Also a Hole in the Student Organization!"
+      ],
+      "artistCandidates": [
+        "4476",
+        "Tomoki Kikuya",
+        "菊谷知樹",
+        "7uvQhdA2z9b5Azlk46U4I0",
+        "266649199",
+        "7166596",
+        "UCj2Jo7mHXjld4_CQGWbYAqw"
+      ]
+    },
+    {
       "id": "27950",
       "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
       "song": "Mada Uso ni Naranai",
@@ -5204,265 +5447,49 @@
         "UC2PTQOPrZautcQGly-U6Uqw"
       ],
       "animethemesVideo": null
-    },
-    {
-      "id": "28545",
-      "anime": "FX Fighter Kurumi-chan",
-      "song": "Original Soundtrack",
-      "artist": "Takuro Iga",
-      "artistDisplay": "Takuro Iga",
-      "artistDisplayCount": 1,
-      "kind": "OST",
-      "kindLabel": "OST",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/album/37YDWJVQQgHdrowN6KmLlI",
-      "apple": "https://geo.music.apple.com/album/6838614146?at=1001l384j&ct=website-fx-fighter-kurumi-chan-ost&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/269d3fc77938b68413029bdee4fbff73b0173b92@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/fx-fighter-kurumi-chan-original-soundtrack",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Original Soundtrack",
-        "TVアニメ「FX戦士くるみちゃん」オリジナルサウンドトラック"
-      ],
-      "animeCandidates": [
-        "FX Fighter Kurumi-chan",
-        "FX Senshi Kurumi-chan",
-        "FX戦士くるみちゃん"
-      ],
-      "artistCandidates": [
-        "2217",
-        "Takuro Iga",
-        "伊賀拓郎",
-        "2zAkhP8zXyacAYfcd1qSkb",
-        "1510185273",
-        "13418613",
-        "UCttuvpLXfWxJXprnlQgEqiA"
-      ]
-    },
-    {
-      "id": "28076",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Kanpeki no Peki",
-      "artist": "VK Blanka",
-      "artistDisplay": "VK Blanka",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/0rEmGrzWPhMd41cLn89sza",
-      "apple": "https://geo.music.apple.com/album/6817167001?i=6817167002&at=1001l384j&ct=website-dragon-ball-super-beerus-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/ijT6Q0TmyJ0GtQYHJZec5H8Y6GgFj5o1SPxUIk5b@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Kanpeki no Peki",
-        "完璧のペキ",
-        "Kan Peki No Peki"
-      ],
-      "animeCandidates": [
-        "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス"
-      ],
-      "artistCandidates": [
-        "498",
-        "VK Blanka",
-        "Vickeblanka",
-        "0PYPjvZaOa7bsCq26JOX8d",
-        "894895986",
-        "50322192",
-        "UCg2rvXE9x3zg01ZxyIt9DpA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28271",
-      "anime": "A Wild Last Boss Appeared! Season 2",
-      "song": "Yurete Skirt",
-      "artist": "Chakura",
-      "artistDisplay": "Chakura",
-      "artistDisplayCount": 1,
-      "kind": "ED",
-      "kindLabel": "Ending",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
-      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/60219ecdffcc07ed67b55a7397d1d7038c0a95c4@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/a-wild-last-boss-appeared-season-2-ending",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Yurete Skirt",
-        "揺れてスカート"
-      ],
-      "animeCandidates": [
-        "A Wild Last Boss Appeared! Season 2",
-        "野生のラスボスが現れた！ 第2期",
-        "Yasei no Last Boss ga Arawareta! 2nd Season",
-        "อุบัติการณ์ลาสบอสสุดแกร่ง ซีซัน 2"
-      ],
-      "artistCandidates": [
-        "24213",
-        "Chakura",
-        "ちゃくら",
-        "4y8KqtQgzRVDnQ072O7Vqr",
-        "1659156116",
-        "193022797",
-        "UCOK1WCN-6ucanL1nO0ZmimA"
-      ],
-      "animethemesVideo": null
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "artist": "East of Eden",
-      "artistDisplay": "East of Eden",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
-      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/149bcc1a48bb3887e934cf4c4599834c97140043@2xl.jpeg",
-      "detailUrl": "https://aniplaylist.com/play/a-certain-dark-sides-item-opening",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "Ghost Sequence"
-      ],
-      "animeCandidates": [
-        "A Certain Dark Side's Item",
-        "Toaru Anbu no Item",
-        "Toaru Anbu no Shoujo Kyousei",
-        "とある暗部の少女共棲",
-        "A Certain Dark Item"
-      ],
-      "artistCandidates": [
-        "23856",
-        "East of Eden",
-        "East Of Eden",
-        "3lvaevDiFzsr9cUrMV8HYn",
-        "1696602595",
-        "107676",
-        "UCrGFuEGlsGSGtVmqlYlyDQg"
-      ],
-      "animethemesVideo": null
     }
   ],
   "platformSamples": [
+    {
+      "id": "28587",
+      "anime": "#I'm Looking For a Zombie",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/2ZoEspAeaql9YHrYKsSPm5",
+      "apple": "https://geo.music.apple.com/album/6841320177?at=1001l384j&ct=website-im-looking-for-a-zombie-ost&app=music"
+    },
+    {
+      "id": "28586",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Makecha Dame",
+      "kind": "IN",
+      "spotify": "https://open.spotify.com/track/0d1dLujYqtDwAbnqQLwOPE",
+      "apple": "https://geo.music.apple.com/album/6845858181?i=6845858446&at=1001l384j&ct=website-super-psychic-policeman-in-ep-12&app=music"
+    },
+    {
+      "id": "28585",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "READY!!",
+      "kind": "ED",
+      "spotify": "https://open.spotify.com/track/3GFhjfUmOgVkJOuYpzAGrh",
+      "apple": "https://geo.music.apple.com/album/6845858181?i=6845858444&at=1001l384j&ct=website-super-psychic-policeman-ed-ep-10&app=music"
+    },
+    {
+      "id": "28582",
+      "anime": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/2FfsncIXqYJBgtgGqfEZHX",
+      "apple": "https://geo.music.apple.com/album/6841303286?at=1001l384j&ct=website-even-though-im-a-super-timid-ost&app=music"
+    },
+    {
+      "id": "28583",
+      "anime": "Super Psychic Policeman Chojo",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/6vrseofyWLML3AtzsMIAZe",
+      "apple": "https://geo.music.apple.com/album/6845858181?at=1001l384j&ct=website-super-psychic-policeman-choj-ost&app=music"
+    },
     {
       "id": "28579",
       "anime": "Grotesqqque",
@@ -5510,14 +5537,6 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/3MZtGZ6btTkifywl6aPPUe",
       "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music"
-    },
-    {
-      "id": "28561",
-      "anime": "Suikoden: The Anime",
-      "song": "Mangan Zenseki hao Nyannyan",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/74xl9KaTj7lWgDU7B2gNQl",
-      "apple": "https://geo.music.apple.com/album/6846917136?i=6846917137&at=1001l384j&ct=website-suikoden-the-anime-op-ep-12&app=music"
     },
     {
       "id": "27900",
@@ -5582,14 +5601,6 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/5olE0a1gwfOdU8umbRgPSo",
       "apple": "https://geo.music.apple.com/album/6813318544?i=6813320397&at=1001l384j&ct=website-blue-box-season-2-op&app=music"
-    },
-    {
-      "id": "28544",
-      "anime": "Even the Student Council Has Its Holes!",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/3gAAQZwPQtSV3tHuwp1vnL",
-      "apple": "https://geo.music.apple.com/album/6848022226?at=1001l384j&ct=website-even-the-student-council-has-ost&app=music"
     },
     {
       "id": "28045",
@@ -5664,44 +5675,20 @@
       "apple": "https://geo.music.apple.com/album/6833426443?i=6833426625&at=1001l384j&ct=website-even-the-student-council-has-op&app=music"
     },
     {
+      "id": "28544",
+      "anime": "Even the Student Council Has Its Holes!",
+      "song": "Original Soundtrack",
+      "kind": "OST",
+      "spotify": "https://open.spotify.com/album/3gAAQZwPQtSV3tHuwp1vnL",
+      "apple": "https://geo.music.apple.com/album/6848022226?at=1001l384j&ct=website-even-the-student-council-has-ost&app=music"
+    },
+    {
       "id": "27950",
       "anime": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
       "song": "Mada Uso ni Naranai",
       "kind": "ED",
       "spotify": "https://open.spotify.com/track/0FywZqXNdY1PLgPNtsLjzW",
       "apple": "https://geo.music.apple.com/album/6812632348?i=6812632350&at=1001l384j&ct=website-hello-i-am-a-witch-and-my-cru-ed&app=music"
-    },
-    {
-      "id": "28545",
-      "anime": "FX Fighter Kurumi-chan",
-      "song": "Original Soundtrack",
-      "kind": "OST",
-      "spotify": "https://open.spotify.com/album/37YDWJVQQgHdrowN6KmLlI",
-      "apple": "https://geo.music.apple.com/album/6838614146?at=1001l384j&ct=website-fx-fighter-kurumi-chan-ost&app=music"
-    },
-    {
-      "id": "28076",
-      "anime": "Dragon Ball Super: Beerus",
-      "song": "Kanpeki no Peki",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/0rEmGrzWPhMd41cLn89sza",
-      "apple": "https://geo.music.apple.com/album/6817167001?i=6817167002&at=1001l384j&ct=website-dragon-ball-super-beerus-ed&app=music"
-    },
-    {
-      "id": "28271",
-      "anime": "A Wild Last Boss Appeared! Season 2",
-      "song": "Yurete Skirt",
-      "kind": "ED",
-      "spotify": "https://open.spotify.com/track/6jgu52TvyHqGGmUGWaWBwq",
-      "apple": "https://geo.music.apple.com/album/6825694381?i=6825694614&at=1001l384j&ct=website-a-wild-last-boss-appeared-sea-ed&app=music"
-    },
-    {
-      "id": "28119",
-      "anime": "A Certain Dark Side's Item",
-      "song": "Ghost Sequence",
-      "kind": "OP",
-      "spotify": "https://open.spotify.com/track/6RbfCXkDGeOaU3a1C0PuQQ",
-      "apple": "https://geo.music.apple.com/album/6819949615?i=6819949616&at=1001l384j&ct=website-a-certain-dark-sides-item-op&app=music"
     }
   ]
 }
