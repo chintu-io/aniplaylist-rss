@@ -433,16 +433,6 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/7e5043a7dbf5fe3add5bebdb9db378f6efb91f41@2xl.jpeg"
     },
     {
-      "id": "28572",
-      "thumbnailType": "string",
-      "thumbnail": "thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe.jpg",
-      "thumbnailHashType": "string",
-      "thumbnail_hash": "LDGkqV}=004.00ElRQxH4TMx?bxv",
-      "blurImageType": "number",
-      "blur_image": 0,
-      "resolved": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg"
-    },
-    {
       "id": "28085",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/5c4587ba14a65988c15aca7d5493cebd00dc3a82.jpg",
@@ -473,6 +463,16 @@
       "resolved": "https://cdn.aniplaylist.com/thumbnails/8b6045b09d2727e85efea9b4b613527e82f295e0@2xl.jpeg"
     },
     {
+      "id": "28572",
+      "thumbnailType": "string",
+      "thumbnail": "thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe.jpg",
+      "thumbnailHashType": "string",
+      "thumbnail_hash": "LDGkqV}=004.00ElRQxH4TMx?bxv",
+      "blurImageType": "number",
+      "blur_image": 0,
+      "resolved": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg"
+    },
+    {
       "id": "27900",
       "thumbnailType": "string",
       "thumbnail": "thumbnails/319bb5372941206224d54435dd7c5bfcc04ef60b.jpeg",
@@ -498,7 +498,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -514,7 +514,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -530,7 +530,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -546,7 +546,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -562,7 +562,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -578,7 +578,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -594,7 +594,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -610,7 +610,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -626,7 +626,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -642,7 +642,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -658,7 +658,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -674,7 +674,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -690,7 +690,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -706,7 +706,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -722,7 +722,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -738,7 +738,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -754,7 +754,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -770,7 +770,7 @@
     {
       "url": "https://p4b7ht5p18-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(4.26.0)%3B%20Browser%20(lite)&x-algolia-api-key=cd90c9c918df8b42327310ade1f599bd&x-algolia-application-id=P4B7HT5P18",
       "page": 0,
-      "nbHits": 29015,
+      "nbHits": 29016,
       "hitsPerPage": 0,
       "nbPages": 0,
       "count": 0
@@ -1267,72 +1267,6 @@
       ]
     },
     {
-      "id": "28572",
-      "anime": "Welsh & Shedar",
-      "song": "I'm in you",
-      "artist": "Hironobu Kageyama",
-      "artistDisplay": "Hironobu Kageyama",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 7)",
-      "episodes": [
-        "7"
-      ],
-      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
-      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "I'm in you"
-      ],
-      "animeCandidates": [
-        "Welsh & Shedar",
-        "Aoki Denshou Welsh & Shedar",
-        "蒼き伝承 ウェルシュ＆シェダー"
-      ],
-      "artistCandidates": [
-        "2",
-        "Hironobu Kageyama",
-        "影山ヒロノブ",
-        "6qTKdHuHW9MFnjfV3JYmz8",
-        "334391255",
-        "9780734",
-        "UCaSg7S3Cnjg1Hcw28yPQi0w"
-      ]
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -1531,6 +1465,72 @@
         "UCe0GU9CHeC3hbvgYmzXc7OA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28572",
+      "anime": "Welsh & Shedar",
+      "song": "I'm in you",
+      "artist": "Hironobu Kageyama",
+      "artistDisplay": "Hironobu Kageyama",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 7)",
+      "episodes": [
+        "7"
+      ],
+      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
+      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "I'm in you"
+      ],
+      "animeCandidates": [
+        "Welsh & Shedar",
+        "Aoki Denshou Welsh & Shedar",
+        "蒼き伝承 ウェルシュ＆シェダー"
+      ],
+      "artistCandidates": [
+        "2",
+        "Hironobu Kageyama",
+        "影山ヒロノブ",
+        "6qTKdHuHW9MFnjfV3JYmz8",
+        "334391255",
+        "9780734",
+        "UCaSg7S3Cnjg1Hcw28yPQi0w"
+      ]
     },
     {
       "id": "27900",
@@ -3321,13 +3321,6 @@
       "detailUrl": "https://aniplaylist.com/play/blue-box-season-2-original-soundtrack"
     },
     {
-      "id": "28572",
-      "anime": "Welsh & Shedar",
-      "song": "I'm in you",
-      "kind": "IN",
-      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you"
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -3347,6 +3340,13 @@
       "song": "Onogami",
       "kind": "OP",
       "detailUrl": "https://aniplaylist.com/play/dragon-ball-super-beerus-opening"
+    },
+    {
+      "id": "28572",
+      "anime": "Welsh & Shedar",
+      "song": "I'm in you",
+      "kind": "IN",
+      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you"
     },
     {
       "id": "27900",
@@ -3973,72 +3973,6 @@
       ]
     },
     {
-      "id": "28572",
-      "anime": "Welsh & Shedar",
-      "song": "I'm in you",
-      "artist": "Hironobu Kageyama",
-      "artistDisplay": "Hironobu Kageyama",
-      "artistDisplayCount": 1,
-      "kind": "IN",
-      "kindLabel": "Insert (ep 7)",
-      "episodes": [
-        "7"
-      ],
-      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
-      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg",
-      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you",
-      "season": "Fall 2026",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "links",
-        "platforms",
-        "preview_url",
-        "song_key",
-        "episodes",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "label",
-        "short_link",
-        "status",
-        "tags",
-        "other_link_ids",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "I'm in you"
-      ],
-      "animeCandidates": [
-        "Welsh & Shedar",
-        "Aoki Denshou Welsh & Shedar",
-        "蒼き伝承 ウェルシュ＆シェダー"
-      ],
-      "artistCandidates": [
-        "2",
-        "Hironobu Kageyama",
-        "影山ヒロノブ",
-        "6qTKdHuHW9MFnjfV3JYmz8",
-        "334391255",
-        "9780734",
-        "UCaSg7S3Cnjg1Hcw28yPQi0w"
-      ]
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -4237,6 +4171,72 @@
         "UCe0GU9CHeC3hbvgYmzXc7OA"
       ],
       "animethemesVideo": null
+    },
+    {
+      "id": "28572",
+      "anime": "Welsh & Shedar",
+      "song": "I'm in you",
+      "artist": "Hironobu Kageyama",
+      "artistDisplay": "Hironobu Kageyama",
+      "artistDisplayCount": 1,
+      "kind": "IN",
+      "kindLabel": "Insert (ep 7)",
+      "episodes": [
+        "7"
+      ],
+      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
+      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/655c3f21e24a54af50e5f742af8370ee8597a9fe@2xl.jpg",
+      "detailUrl": "https://aniplaylist.com/play/welsh-shedar-insert-song-ep-7-im-in-you",
+      "season": "Fall 2026",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "links",
+        "platforms",
+        "preview_url",
+        "song_key",
+        "episodes",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "label",
+        "short_link",
+        "status",
+        "tags",
+        "other_link_ids",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "I'm in you"
+      ],
+      "animeCandidates": [
+        "Welsh & Shedar",
+        "Aoki Denshou Welsh & Shedar",
+        "蒼き伝承 ウェルシュ＆シェダー"
+      ],
+      "artistCandidates": [
+        "2",
+        "Hironobu Kageyama",
+        "影山ヒロノブ",
+        "6qTKdHuHW9MFnjfV3JYmz8",
+        "334391255",
+        "9780734",
+        "UCaSg7S3Cnjg1Hcw28yPQi0w"
+      ]
     },
     {
       "id": "27900",
@@ -5521,14 +5521,6 @@
       "apple": "https://geo.music.apple.com/album/6850587598?at=1001l384j&ct=website-blue-box-season-2-ost&app=music"
     },
     {
-      "id": "28572",
-      "anime": "Welsh & Shedar",
-      "song": "I'm in you",
-      "kind": "IN",
-      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
-      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music"
-    },
-    {
       "id": "28085",
       "anime": "The Apothecary Diaries Season 3",
       "song": "Kumo o Nuke Kazashimo e Watashi dake",
@@ -5551,6 +5543,14 @@
       "kind": "OP",
       "spotify": "https://open.spotify.com/track/3MZtGZ6btTkifywl6aPPUe",
       "apple": "https://geo.music.apple.com/album/6812575398?i=6812575399&at=1001l384j&ct=website-dragon-ball-super-beerus-op&app=music"
+    },
+    {
+      "id": "28572",
+      "anime": "Welsh & Shedar",
+      "song": "I'm in you",
+      "kind": "IN",
+      "spotify": "https://open.spotify.com/track/1ZUUKC2xUWCbdzG8QngIjm",
+      "apple": "https://geo.music.apple.com/album/6819287869?i=6819287870&at=1001l384j&ct=website-welsh-shedar-in-ep-7&app=music"
     },
     {
       "id": "27900",
