@@ -1729,6 +1729,59 @@
       ]
     },
     {
+      "id": "us_3562",
+      "anime": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+      "song": "honey mastered",
+      "artist": "Karen Araragi (CV: Eri Kitamura)",
+      "artistDisplay": "Karen Araragi (CV: Eri Kitamura)",
+      "artistDisplayCount": 1,
+      "kind": "OP",
+      "kindLabel": "Opening",
+      "episodes": [],
+      "spotify": "",
+      "apple": "",
+      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/3acce1e8a865c750e285303b6dca03c0ced96fa2@2xl.jpg",
+      "detailUrl": "",
+      "season": "Winter 2027",
+      "rawKeys": [
+        "id",
+        "alert_id",
+        "anime_id",
+        "type",
+        "score",
+        "titles",
+        "created_at",
+        "updated_at",
+        "season",
+        "artists",
+        "song_key",
+        "song_type",
+        "song_type_short",
+        "anime_titles",
+        "thumbnail",
+        "thumbnail_hash",
+        "blur_image",
+        "display_artists",
+        "short_link",
+        "tags",
+        "web",
+        "unreleased",
+        "objectID"
+      ],
+      "titleCandidates": [
+        "honey mastered"
+      ],
+      "animeCandidates": [
+        "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+        "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
+      ],
+      "artistCandidates": [
+        "26166",
+        "Karen Araragi (CV: Eri Kitamura)",
+        "阿良々木火憐（CV: 喜多村英梨）"
+      ]
+    },
+    {
       "id": "us_3600",
       "anime": "Suikoden: The Anime",
       "song": "Yakusoku no Basho",
@@ -2361,62 +2414,6 @@
         "26141",
         "Namidairo no Keshigomu",
         "なみだ色の消しごむ"
-      ]
-    },
-    {
-      "id": "us_3559",
-      "anime": "Crowned in a Hundred Days",
-      "song": "See no de Jump",
-      "artist": "LIGHTSUM",
-      "artistDisplay": "LIGHTSUM",
-      "artistDisplayCount": 1,
-      "kind": "OP",
-      "kindLabel": "Opening",
-      "episodes": [],
-      "spotify": "",
-      "apple": "",
-      "thumbnail": "https://cdn.aniplaylist.com/thumbnails/1c95e9d4401933984082f828454084f3bb2ea25b@2xl.jpg",
-      "detailUrl": "",
-      "season": "Winter 2027",
-      "rawKeys": [
-        "id",
-        "alert_id",
-        "anime_id",
-        "type",
-        "score",
-        "titles",
-        "created_at",
-        "updated_at",
-        "season",
-        "artists",
-        "song_key",
-        "song_number",
-        "song_type",
-        "song_type_short",
-        "anime_titles",
-        "thumbnail",
-        "thumbnail_hash",
-        "blur_image",
-        "display_artists",
-        "short_link",
-        "tags",
-        "web",
-        "unreleased",
-        "objectID"
-      ],
-      "titleCandidates": [
-        "See no de Jump",
-        "せーのでジャンプ"
-      ],
-      "animeCandidates": [
-        "Crowned in a Hundred Days",
-        "Bai Ri Cheng Wang",
-        "百日成王",
-        "俺が100日で王になる"
-      ],
-      "artistCandidates": [
-        "26140",
-        "LIGHTSUM"
       ]
     }
   ],
